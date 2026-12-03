@@ -86,11 +86,14 @@ def loan_file(cik, adsh):
 def step_edgar():
     """Download each trust's latest loan file plus one file a year back to its first filing. Slow on a first run (about 30 minutes)."""
     trusts = json.load(open(D + "/trusts.json")); os.makedirs(D + "/latest", exist_ok=True); os.makedirs(D + "/hist", exist_ok=True)
+    hf = D + "/latest_index.json"; have = json.load(open(hf)) if os.path.exists(hf) else {}     # which filing each saved loan file came from
+    for f in glob.glob(D + "/latest/*.xml"):                                                     # a trust that no longer files drops out
+        if os.path.basename(f)[:-4] not in trusts: os.remove(f)
     def work(cik):
         lf = "%s/latest/%s.xml" % (D, cik)
-        if not os.path.exists(lf):
+        if not os.path.exists(lf) or have.get(cik) != trusts[cik][0]:        # missing, or the trust has filed a newer loan file
             raw = loan_file(cik, trusts[cik][0])
-            if raw and b"absee/cmbs" in raw[:600]: open(lf, "wb").write(raw)
+            if raw and b"absee/cmbs" in raw[:600]: open(lf, "wb").write(raw); have[cik] = trusts[cik][0]
         done = "%s/hist/%s.done" % (D, cik)
         if os.path.exists(done) or not os.path.exists(lf): return
         s = get("https://data.sec.gov/submissions/CIK%010d.json" % int(cik), sec=True)
@@ -110,6 +113,7 @@ def step_edgar():
                 except Exception: pass
         w = csv.writer(open("%s/hist/%s.csv" % (D, cik), "w", newline="")); w.writerow(F); w.writerows(rows); open(done, "w").close()
     pmap(work, list(trusts), 8)
+    json.dump({k: v for k, v in have.items() if k in trusts}, open(hf, "w"))
     print("edgar: %d latest files, %d trust histories" % (len(glob.glob(D + "/latest/*.xml")), len(glob.glob(D + "/hist/*.done"))))
 
 # ---- 2. Build the property panel and match addresses to tax lots -----------
@@ -156,7 +160,9 @@ def step_panel():
 # ---- 3. ACRIS deeds and PLUTO building facts --------------------------------
 def step_city():
     """Pull recorded deeds (ACRIS) and building age and unit count (PLUTO) for every matched tax lot."""
-    P = pd.read_pickle(D + "/panel.pkl"); bbls = sorted(set(P.bbl))
+    P = pd.read_pickle(D + "/panel.pkl"); bbls = set(P.bbl)
+    if os.path.exists(D + "/predictions.csv"): bbls |= set(pd.read_csv(D + "/predictions.csv", dtype=str).bbl)   # keep watching logged buildings after their loan pays off
+    bbls = sorted(bbls)
     lf, df, bf = D + "/acris_legals.csv", D + "/acris_deeds.csv", D + "/acris_bbls_done.txt"
     done = set(open(bf).read().split()) if os.path.exists(bf) else set(); todo = [b for b in bbls if b not in done]
     if todo:
@@ -399,8 +405,32 @@ def step_app():
     print("app: %d loans | 80%%+ LTV reported %d, re-marked %d, above 100%% %d" % (len(d), S["REP80"], S["RE80"], S["RE100"]))
     print("test: %d buildings, %d events | median miss by building: index %d%% vs appraisal %d%% | by event: %d%% vs %d%% | index closer on %d buildings, %d events" % (S["BN"], S["EN"], S["BIDX"], S["BAPPR"], S["EIDX"], S["EAPPR"], S["BCL"], S["ECL"]))
 
+WATCH = ["NLOANS","NPROPS","NSALES","REP80","RE80","RE100","BN","EN","BIDX","BAPPR","LOGSCORED"]
+def compare():
+    """Print what changed since the previous run, so a bad download is noticed before it is published."""
+    a, b = D + "/summary_prev.json", D + "/summary.json"
+    if not (os.path.exists(a) and os.path.exists(b)): return
+    old, new = json.load(open(a)), json.load(open(b)); print("-- changes since the last run")
+    for k in WATCH:
+        if old.get(k) != new.get(k): print("   %-10s %s -> %s" % (k, old.get(k), new.get(k)))
+    num = lambda v: float(str(v).replace(",", "")) if v is not None else 0.0
+    for k in ("NLOANS","NSALES","NPROPS"):
+        if num(old.get(k)) and abs(num(new.get(k)) / num(old.get(k)) - 1) > 0.15: print("   CHECK: %s moved more than 15%%. Look at the data before publishing." % k)
+    if all(old.get(k) == new.get(k) for k in WATCH): print("   no change in the headline numbers")
+
+def refresh():
+    """Fetch new SEC filings and new deeds, rebuild everything, and report what changed. Does not publish."""
+    import shutil
+    if "@" not in CONTACT: sys.exit('A refresh contacts the SEC. Set your contact first, for example:  export SEC_CONTACT="Your Name you@school.edu"')
+    if os.path.exists(D + "/summary.json"): shutil.copy(D + "/summary.json", D + "/summary_prev.json")
+    for f in ("trusts.json", "acris_deeds.csv", "acris_bbls_done.txt"):                       # forces a new trust list and a full re-read of deeds
+        if os.path.exists(D + "/" + f): os.remove(D + "/" + f)
+    for name, fn in STEPS.items(): print("--", name); fn()
+    compare()
+
 STEPS = dict(trusts=step_trusts, edgar=step_edgar, panel=step_panel, city=step_city, index=step_index, screen=step_screen, owners=step_owners, app=step_app)
 if __name__ == "__main__":
     os.makedirs(D, exist_ok=True); arg = sys.argv[1] if len(sys.argv) > 1 else "all"
+    if arg == "refresh": refresh(); sys.exit()
     for name, fn in STEPS.items():
         if arg in ("all", name): print("--", name); fn()

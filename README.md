@@ -22,7 +22,7 @@ python pipeline.py all
 The package ships with the downloads already cached in `data/`, so this takes about 8 minutes.
 It writes one page to `docs/index.html`, plus its data in `docs/loans.json`. The page has two views: Overview (the project website) and The tool. Add `#tool` to the address to open the tool directly.
 
-To run one step: `python pipeline.py panel` (or `trusts`, `edgar`, `city`, `index`, `screen`, `owners`, `app`).
+To run one step: `python pipeline.py panel` (or `trusts`, `edgar`, `panel`, `city`, `index`, `screen`, `owners`, `app`).
 
 ## See the app
 ```
@@ -44,10 +44,25 @@ Open http://localhost:8000. Opening `index.html` by double-click will not load t
 | `app` | Re-marks loans, tests the index on sold buildings, writes the app | all of the above | seconds |
 
 ## Refreshing the data
-- Delete `data/trusts.json` to pick up the newest filings. Files already downloaded are kept.
-- The `trusts` and `edgar` steps contact the SEC, which asks for a name and email on each request. Set yours first:
-  `export SEC_CONTACT="Your Name you@school.edu"` (Windows: `set SEC_CONTACT=Your Name you@school.edu`)
-- The other steps need no contact and no setup.
+`python pipeline.py all` only rebuilds from what is already downloaded. To pull new data, run:
+```
+export SEC_CONTACT="Your Name you@school.edu"
+python pipeline.py refresh
+```
+(Windows: `set SEC_CONTACT=Your Name you@school.edu`.) The SEC asks for a real name and email on each request.
+
+A refresh:
+1. Fetches the current list of CMBS trusts and downloads the loan file for every trust that has filed a newer one.
+2. Re-reads the deed records for every building, including buildings in the prediction log whose loans have since paid off.
+3. Re-downloads the city sales file and rebuilds the index, the owners and the page.
+4. Prints what changed in the headline numbers since the last run.
+
+It takes about 10 to 15 minutes and does not publish anything. Before you publish:
+- Read the list of changes. A large jump usually means a bad download, not a real change.
+- If the `screen` step reports deeds waiting for a verdict, screen them with the prompt below and run `python pipeline.py app`.
+- Commit and push the `docs` and `data` folders. The public page updates a minute or two after the push.
+
+Monthly is the right pace: the SEC loan files and the city sales file both update monthly. The rent-stabilized unit counts come from a public compilation that ends in 2024, and a refresh does not extend them.
 
 ## The AI sale screen
 The test only counts deeds that look like real market sales. An AI model makes that call from the buyer and seller names, the price and the share transferred.
