@@ -3,8 +3,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Bank of America, National Association</originatorName>
     <originationDate>07-27-2026</originationDate>
     <originalLoanAmount>70000000.00</originalLoanAmount>
@@ -39,30 +39,41 @@
       <unitsBedsRoomsSecuritizationNumber>10286</unitsBedsRoomsSecuritizationNumber>
       <valuationSecuritizationAmount>235000000.00</valuationSecuritizationAmount>
       <physicalOccupancySecuritizationPercentage>0.9</physicalOccupancySecuritizationPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.88</mostRecentPhysicalOccupancyPercentage>
       <defeasanceOptionStartDate>09-06-2028</defeasanceOptionStartDate>
       <DefeasedStatusCode>N</DefeasedStatusCode>
       <financialsSecuritizationDate>05-31-2026</financialsSecuritizationDate>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>18272257.00</revenueSecuritizationAmount>
+      <mostRecentRevenueAmount>22498567.00</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>4293731.00</operatingExpensesSecuritizationAmount>
+      <operatingExpensesAmount>8420429.29</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>13978526.00</netOperatingIncomeSecuritizationAmount>
+      <mostRecentNetOperatingIncomeAmount>14078137.71</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>13871711.00</netCashFlowFlowSecuritizationAmount>
+      <mostRecentNetCashFlowAmount>13971321.71</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
+      <mostRecentDebtServiceAmount>10409568.00</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>1.34</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.3524</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>1.33</debtServiceCoverageNetCashFlowSecuritizationPercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.3421</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>69911527.68</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>69810845.42</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>453152.88</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0605</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>352470.62</scheduledInterestAmount>
-    <scheduledPrincipalAmount>100682.26</scheduledPrincipalAmount>
+    <scheduledInterestAmount>363695.11</scheduledInterestAmount>
+    <scheduledPrincipalAmount>89457.77</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
-    <reportPeriodEndActualBalanceAmount>69810845.42</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>69810845.42</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>69721387.65</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>69721387.65</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <hyperAmortizingDate>08-06-2036</hyperAmortizingDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
@@ -77,8 +88,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-001</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE AT OSO BLANCA</propertyName>
       <propertyAddress>8525 OSO BLANCA ROAD</propertyAddress>
@@ -96,10 +107,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-06-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.93</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.89</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1695075.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>580227.25</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>1114847.75</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>1103720.75</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>1084330.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.0281</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.0178</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -107,8 +128,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-002</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF CASA GRANDE</propertyName>
       <propertyAddress>242 NORTH CAMINO MERCADO</propertyAddress>
@@ -126,10 +147,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-06-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.9</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.9</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1449723.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>601005.69</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>848717.31</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>839816.31</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>867464.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>0.9783</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>0.9681</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -137,8 +168,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-003</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF COEUR DALENE</propertyName>
       <propertyAddress>750 WEST APPLEWAY AVENUE</propertyAddress>
@@ -156,10 +187,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-07-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.94</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.93</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1696430.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>688486.90</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>1007943.10</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>999042.10</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>867464.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.1619</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.1516</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -167,8 +208,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-004</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF SPRING VALLEY</propertyName>
       <propertyAddress>5220 SOUTH JONES BOULEVARD</propertyAddress>
@@ -186,10 +227,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-06-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.96</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.94</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1466110.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>534519.30</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>931590.70</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>922689.70</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>867464.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.0739</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.0636</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -197,8 +248,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-005</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF NORTH BRUNSWICK</propertyName>
       <propertyAddress>1224 AND 1256 HOW LANE</propertyAddress>
@@ -216,10 +267,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-12-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.89</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.86</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1596787.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>520826.61</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>1075960.39</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>1067059.39</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>867464.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.2403</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.23</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -227,8 +288,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-006</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF MARLBORO</propertyName>
       <propertyAddress>415 ROUTE 9</propertyAddress>
@@ -247,10 +308,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-12-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.92</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.86</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1518363.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>603351.00</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>915012.00</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>907223.00</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>759031.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.2055</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.1952</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -258,8 +329,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-007</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE AT W LAKE MEAD BLVD</propertyName>
       <propertyAddress>3083 WEST LAKE MEAD BOULEVARD</propertyAddress>
@@ -278,10 +349,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-06-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.92</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.86</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1081344.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>472461.00</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>608883.00</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>601094.00</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>759031.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>0.8021</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>0.7919</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -289,8 +370,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-008</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF LITTLE RIVER</propertyName>
       <propertyAddress>3195 HIGHWAY 9 EAST</propertyAddress>
@@ -308,10 +389,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-12-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.84</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.83</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1228520.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>405376.00</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>823144.00</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>816468.00</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>650598.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.2652</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.2549</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -319,8 +410,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-009</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF EAST BRUNSWICK</propertyName>
       <propertyAddress>397 STATE ROUTE 18</propertyAddress>
@@ -338,10 +429,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-12-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.86</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.88</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1373183.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>537969.00</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>835214.00</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>829651.00</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>542165.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.5405</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.5302</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -349,8 +450,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-010</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF FORESTVILLE RD</propertyName>
       <propertyAddress>4014 FORESTVILLE ROAD</propertyAddress>
@@ -368,10 +469,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-11-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.94</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.91</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>839014.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>159389.00</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>679625.00</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>675174.00</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>433732.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.5669</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.5566</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -379,8 +490,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-011</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL STORAGE OF NORTH MIAMI BEACH</propertyName>
       <propertyAddress>2100 &amp; 2144 NORTHEAST 162ND STREET AND 16190 NORTHEAST 21ST AVENUE</propertyAddress>
@@ -398,10 +509,19 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-06-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.89</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.8</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>0.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>0.00</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>0.00</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>0.00</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>0.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>0.00</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageCode>C</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -409,8 +529,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-012</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF DOWNTOWN JACKSONVILLE</propertyName>
       <propertyAddress>400 WEST ASHLEY STREET</propertyAddress>
@@ -428,10 +548,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-06-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.86</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.83</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>909827.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>442461.81</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>467365.19</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>462914.19</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>433732.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.0775</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.0672</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -439,8 +569,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-013</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF HAINES CITY</propertyName>
       <propertyAddress>3307 US HIGHWAY 17-92 WEST</propertyAddress>
@@ -458,10 +588,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-11-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.91</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.89</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1170387.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>366741.61</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>803645.39</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>799194.39</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>433732.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.8528</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.8425</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -469,8 +609,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-014</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL OF NORTH MIAMI BEACH</propertyName>
       <propertyAddress>2269 NORTHEAST 163RD STREET</propertyAddress>
@@ -488,10 +628,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-06-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.94</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.98</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>2192893.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>849591.79</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>1343301.21</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>1338850.21</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>433732.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>3.097</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>3.0868</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -499,8 +649,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-015</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF CEDAR RAPIDS</propertyName>
       <propertyAddress>1550 16TH AVENUE SOUTHWEST</propertyAddress>
@@ -518,10 +668,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>06-24-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.99</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.97</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>910120.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>350343.60</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>559776.40</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>556438.40</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>325299.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.7208</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.7105</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -529,8 +689,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-016</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF WEST WARNER ROBINS</propertyName>
       <propertyAddress>301 ROBINS WEST PARKWAY</propertyAddress>
@@ -548,10 +708,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-13-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.9</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.9</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>571001.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>108345.03</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>462655.97</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>459317.97</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>325299.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.4222</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.4119</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -559,8 +729,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-017</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE OF SALISBURY</propertyName>
       <propertyAddress>1326 NORTH SALISBURY BOULEVARD</propertyAddress>
@@ -578,10 +748,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-11-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.9</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.89</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>1324009.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>535429.27</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>788579.73</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>785241.73</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>325299.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>2.4241</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>2.4139</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -589,8 +769,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-018</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE AT HWY 13 &amp; PORTLAND AVE</propertyName>
       <propertyAddress>12200 PORTLAND AVENUE SOUTH</propertyAddress>
@@ -608,10 +788,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>06-24-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.84</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.82</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>599885.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>229318.55</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>370566.45</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>368341.45</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>216866.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.7087</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.6984</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -619,8 +809,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-019</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL MOVING &amp; STORAGE AT 36TH ST</propertyName>
       <propertyAddress>2476 NORTHWEST 36TH STREET</propertyAddress>
@@ -638,10 +828,20 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-06-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.94</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.93</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>875896.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>434585.88</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>441310.12</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>439085.12</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>216866.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>2.0349</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>2.0246</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -649,8 +849,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1-020</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>U-HAUL STORAGE OF SALISBURY</propertyName>
       <propertyAddress>1402 NORTH SALISBURY BOULEVARD AND 1530-1534 EDGEMORE AVENUE</propertyAddress>
@@ -668,10 +868,19 @@
       <valuationSourceSecuritizationCode>MAI</valuationSourceSecuritizationCode>
       <valuationSecuritizationDate>05-11-2026</valuationSecuritizationDate>
       <physicalOccupancySecuritizationPercentage>0.82</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.83</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentRevenueAmount>0.00</mostRecentRevenueAmount>
+      <operatingExpensesAmount>0.00</operatingExpensesAmount>
+      <mostRecentNetOperatingIncomeAmount>0.00</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetCashFlowAmount>0.00</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <netOperatingIncomeNetCashFlowCode>CREFC</netOperatingIncomeNetCashFlowCode>
+      <mostRecentDebtServiceAmount>0.00</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>0.00</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageCode>C</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-17-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
@@ -679,8 +888,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>2</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Barclays Capital Real Estate Inc.</originatorName>
     <originationDate>07-06-2026</originationDate>
     <originalLoanAmount>70000000.00</originalLoanAmount>
@@ -729,15 +938,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>70000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>399641.67</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>412963.06</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06851</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>399641.67</scheduledInterestAmount>
+    <scheduledInterestAmount>412963.06</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>70000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>70000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -751,8 +960,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>2-001</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>PISMO BEACH PREMIUM OUTLETS</propertyName>
       <propertyAddress>333 5 CITIES DRIVE</propertyAddress>
@@ -794,8 +1003,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>2-002</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>QUEENSTOWN PREMIUM OUTLETS</propertyName>
       <propertyAddress>441 OUTLET CENTER DRIVE</propertyAddress>
@@ -837,8 +1046,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>3</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Argentic Real Estate Finance 2 LLC</originatorName>
     <originationDate>07-31-2026</originationDate>
     <originalLoanAmount>50000000.00</originalLoanAmount>
@@ -901,15 +1110,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>50000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>263333.33</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>272111.11</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0632</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>263333.33</scheduledInterestAmount>
+    <scheduledInterestAmount>272111.11</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>50000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>50000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -923,8 +1132,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>4</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Bank of America, National Association</originatorName>
     <originationDate>06-29-2026</originationDate>
     <originalLoanAmount>40600000.00</originalLoanAmount>
@@ -992,15 +1201,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>40600000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>225296.17</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>232806.04</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06659</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>225296.17</scheduledInterestAmount>
+    <scheduledInterestAmount>232806.04</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>40600000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>40600000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1014,8 +1223,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>5</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>06-23-2026</originationDate>
     <originalLoanAmount>15000000.00</originalLoanAmount>
@@ -1083,15 +1292,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>15000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>83212.50</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>85986.25</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06657</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>83212.50</scheduledInterestAmount>
+    <scheduledInterestAmount>85986.25</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>15000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>15000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1105,8 +1314,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>5A</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>CREFI</originatorName>
     <originationDate>06-23-2026</originationDate>
     <originalLoanAmount>5000000.00</originalLoanAmount>
@@ -1136,15 +1345,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>5000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>27737.50</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>28662.08</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06657</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>27737.50</scheduledInterestAmount>
+    <scheduledInterestAmount>28662.08</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>5000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>5000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1157,8 +1366,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>5B</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>CREFI</originatorName>
     <originationDate>06-23-2026</originationDate>
     <originalLoanAmount>15000000.00</originalLoanAmount>
@@ -1188,15 +1397,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>15000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>83212.50</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>85986.25</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06657</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>83212.50</scheduledInterestAmount>
+    <scheduledInterestAmount>85986.25</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>15000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>15000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1209,8 +1418,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>6</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Morgan Stanley Bank, N.A.</originatorName>
     <originationDate>07-31-2026</originationDate>
     <originalLoanAmount>33187500.00</originalLoanAmount>
@@ -1278,15 +1487,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>33187500.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>188422.03</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>194702.77</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06813</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>188422.03</scheduledInterestAmount>
+    <scheduledInterestAmount>194702.77</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>33187500.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>33187500.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1300,8 +1509,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>7</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association</originatorName>
     <originationDate>06-05-2026</originationDate>
     <originalLoanAmount>30000000.00</originalLoanAmount>
@@ -1371,21 +1580,21 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>30000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>169017.50</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>174651.42</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.067607</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>169017.50</scheduledInterestAmount>
+    <scheduledInterestAmount>174651.42</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>30000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>30000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>09-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
-    <totalPrincipalInterestAdvancedOutstandingAmount>168923.75</totalPrincipalInterestAdvancedOutstandingAmount>
+    <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
     <totalTaxesInsuranceAdvancesOutstandingAmount>0</totalTaxesInsuranceAdvancesOutstandingAmount>
     <otherExpensesAdvancedOutstandingAmount>0</otherExpensesAdvancedOutstandingAmount>
-    <paymentStatusLoanCode>B</paymentStatusLoanCode>
+    <paymentStatusLoanCode>0</paymentStatusLoanCode>
     <nextInterestRatePercentage>0</nextInterestRatePercentage>
     <primaryServicerName>Trimont LLC</primaryServicerName>
     <assetSubjectDemandIndicator>false</assetSubjectDemandIndicator>
@@ -1393,8 +1602,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>8</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Morgan Stanley Bank, N.A.</originatorName>
     <originationDate>06-04-2026</originationDate>
     <originalLoanAmount>29000000.00</originalLoanAmount>
@@ -1455,15 +1664,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>29000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>135091.67</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>139594.72</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0559</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>135091.67</scheduledInterestAmount>
+    <scheduledInterestAmount>139594.72</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>29000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>29000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1477,8 +1686,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>9</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Bank of America, National Association</originatorName>
     <originationDate>07-01-2026</originationDate>
     <originalLoanAmount>29000000.00</originalLoanAmount>
@@ -1537,16 +1746,16 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>28953298.24</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>28924841.38</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>176094.55</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06119</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>147637.69</scheduledInterestAmount>
-    <scheduledPrincipalAmount>28456.86</scheduledPrincipalAmount>
+    <scheduledInterestAmount>152409.01</scheduledInterestAmount>
+    <scheduledPrincipalAmount>23685.54</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
-    <reportPeriodEndActualBalanceAmount>28924841.38</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>28924841.38</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>28901155.84</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>28901155.84</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1560,8 +1769,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>10</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Argentic Real Estate Finance 2 LLC</originatorName>
     <originationDate>05-05-2026</originationDate>
     <originalLoanAmount>27500000.00</originalLoanAmount>
@@ -1621,15 +1830,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>27500000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>153977.08</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>159109.65</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06719</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>153977.08</scheduledInterestAmount>
+    <scheduledInterestAmount>159109.65</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>27500000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>27500000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1643,8 +1852,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>11</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Argentic Real Estate Finance 2 LLC</originatorName>
     <originationDate>06-25-2026</originationDate>
     <originalLoanAmount>26000000.00</originalLoanAmount>
@@ -1712,16 +1921,16 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>25960039.09</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>25935358.87</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>160797.36</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06292</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>136117.14</scheduledInterestAmount>
-    <scheduledPrincipalAmount>24680.22</scheduledPrincipalAmount>
+    <scheduledInterestAmount>140520.66</scheduledInterestAmount>
+    <scheduledPrincipalAmount>20276.70</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
-    <reportPeriodEndActualBalanceAmount>25935358.88</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>25935358.87</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>25915082.18</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>25915082.17</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1735,8 +1944,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>12</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Argentic Real Estate Finance 2 LLC</originatorName>
     <originationDate>07-02-2026</originationDate>
     <originalLoanAmount>25000000.00</originalLoanAmount>
@@ -1805,15 +2014,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>25000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>141875.00</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>146604.17</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0681</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>141875.00</scheduledInterestAmount>
+    <scheduledInterestAmount>146604.17</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>25000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>25000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1827,8 +2036,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>13</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Morgan Stanley Bank, N.A.</originatorName>
     <originationDate>07-01-2026</originationDate>
     <originalLoanAmount>24900000.00</originalLoanAmount>
@@ -1891,15 +2100,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>24900000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>134667.50</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>139156.42</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0649</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>134667.50</scheduledInterestAmount>
+    <scheduledInterestAmount>139156.42</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>24900000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>24900000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1913,8 +2122,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>14</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Bank of America, National Association</originatorName>
     <originationDate>07-16-2026</originationDate>
     <originalLoanAmount>19000000.00</originalLoanAmount>
@@ -1974,15 +2183,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>19000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>112258.33</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>116000.28</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0709</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>112258.33</scheduledInterestAmount>
+    <scheduledInterestAmount>116000.28</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>19000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>19000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1996,8 +2205,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>15</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Morgan Stanley Bank, N.A.</originatorName>
     <originationDate>06-30-2026</originationDate>
     <originalLoanAmount>17250000.00</originalLoanAmount>
@@ -2046,15 +2255,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>17250000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>96456.25</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>99671.46</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0671</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>96456.25</scheduledInterestAmount>
+    <scheduledInterestAmount>99671.46</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>17250000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>17250000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2068,8 +2277,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>15-001</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>325 FIFTH AVE</propertyName>
       <propertyAddress>325 FIFTH AVENUE</propertyAddress>
@@ -2110,8 +2319,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>15-002</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>MCDONALDS HILLSIDE LEASED FEE</propertyName>
       <propertyAddress>181-25 HILLSIDE AVENUE</propertyAddress>
@@ -2140,8 +2349,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>16</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Barclays Capital Real Estate Inc.</originatorName>
     <originationDate>05-29-2026</originationDate>
     <originalLoanAmount>17000000.00</originalLoanAmount>
@@ -2209,15 +2418,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>17000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>96333.33</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>99544.44</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.068</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>96333.33</scheduledInterestAmount>
+    <scheduledInterestAmount>99544.44</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>17000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>17000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2231,8 +2440,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>17</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Bank of America, National Association</originatorName>
     <originationDate>06-18-2026</originationDate>
     <originalLoanAmount>15360000.00</originalLoanAmount>
@@ -2285,15 +2494,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>15360000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>78489.60</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>81105.92</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06132</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>78489.60</scheduledInterestAmount>
+    <scheduledInterestAmount>81105.92</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>15360000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>15360000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2307,8 +2516,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>17-001</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>MILL CREEK SELF STORAGE</propertyName>
       <propertyAddress>2932 ISAACS AVENUE</propertyAddress>
@@ -2342,8 +2551,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>17-002</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>STORAGE QUEST SELF STORAGE</propertyName>
       <propertyAddress>2340 MELROSE STREET</propertyAddress>
@@ -2377,8 +2586,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>17-003</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>EASTGATE SELF STORAGE</propertyName>
       <propertyAddress>2830, 2840, 2850 AND 2900 ISAACS AVENUE</propertyAddress>
@@ -2411,8 +2620,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>17-004</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>EASTSIDE MINI STORAGE</propertyName>
       <propertyAddress>2283 ISAACS AVENUE</propertyAddress>
@@ -2446,8 +2655,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>17-005</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>MELROSE MINI STORAGE</propertyName>
       <propertyAddress>2830 MELROSE STREET</propertyAddress>
@@ -2481,8 +2690,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>17-006</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <property>
       <propertyName>MAIN STREET SELF STORAGE</propertyName>
       <propertyAddress>1010 WEST MAIN STREET</propertyAddress>
@@ -2516,8 +2725,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>18</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Argentic Real Estate Finance 2 LLC</originatorName>
     <originationDate>11-20-2025</originationDate>
     <originalLoanAmount>14350000.00</originalLoanAmount>
@@ -2576,15 +2785,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>14350000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>76318.08</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>78862.02</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06382</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>76318.08</scheduledInterestAmount>
+    <scheduledInterestAmount>78862.02</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>14350000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>14350000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2598,8 +2807,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>19</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Bank of America, National Association</originatorName>
     <originationDate>07-16-2026</originationDate>
     <originalLoanAmount>14150000.00</originalLoanAmount>
@@ -2659,15 +2868,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>14150000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>83720.83</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>86511.53</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.071</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>83720.83</scheduledInterestAmount>
+    <scheduledInterestAmount>86511.53</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>14150000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>14150000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2681,8 +2890,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>20</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Bank of America, National Association</originatorName>
     <originationDate>07-16-2026</originationDate>
     <originalLoanAmount>13910000.00</originalLoanAmount>
@@ -2742,15 +2951,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>13910000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>77780.08</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>80372.75</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0671</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>77780.08</scheduledInterestAmount>
+    <scheduledInterestAmount>80372.75</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>13910000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>13910000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2764,8 +2973,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>21</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Argentic Real Estate Finance 2 LLC</originatorName>
     <originationDate>07-31-2026</originationDate>
     <originalLoanAmount>13300000.00</originalLoanAmount>
@@ -2833,16 +3042,16 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>13289636.45</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>13276572.27</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>92170.74</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.07143</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>79106.56</scheduledInterestAmount>
-    <scheduledPrincipalAmount>13064.18</scheduledPrincipalAmount>
+    <scheduledInterestAmount>81663.09</scheduledInterestAmount>
+    <scheduledPrincipalAmount>10507.65</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
-    <reportPeriodEndActualBalanceAmount>13276572.27</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>13276572.27</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>13266064.62</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>13266064.62</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2856,8 +3065,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>22</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Bank of America, National Association</originatorName>
     <originationDate>07-17-2026</originationDate>
     <originalLoanAmount>13000000.00</originalLoanAmount>
@@ -2918,15 +3127,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>13000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>71543.33</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>73928.11</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06604</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>71543.33</scheduledInterestAmount>
+    <scheduledInterestAmount>73928.11</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>13000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>13000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2940,8 +3149,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>23</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Morgan Stanley Bank, N.A.</originatorName>
     <originationDate>06-22-2026</originationDate>
     <originalLoanAmount>12000000.00</originalLoanAmount>
@@ -3010,15 +3219,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>12000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>65900.00</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>68096.67</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0659</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>65900.00</scheduledInterestAmount>
+    <scheduledInterestAmount>68096.67</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>12000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>12000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3032,8 +3241,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>24</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Argentic Real Estate Finance 2 LLC</originatorName>
     <originationDate>06-23-2026</originationDate>
     <originalLoanAmount>10000000.00</originalLoanAmount>
@@ -3094,15 +3303,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>10000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>55333.33</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>57177.78</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0664</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>55333.33</scheduledInterestAmount>
+    <scheduledInterestAmount>57177.78</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>10000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>10000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3116,8 +3325,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>25</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Bank of America, National Association</originatorName>
     <originationDate>07-17-2026</originationDate>
     <originalLoanAmount>9030000.00</originalLoanAmount>
@@ -3177,15 +3386,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>9030000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>49770.35</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>51429.36</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06614</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>49770.35</scheduledInterestAmount>
+    <scheduledInterestAmount>51429.36</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>9030000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>9030000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3199,8 +3408,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>26</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Morgan Stanley Bank, N.A.</originatorName>
     <originationDate>07-08-2026</originationDate>
     <originalLoanAmount>8750000.00</originalLoanAmount>
@@ -3269,15 +3478,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>8750000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>42510.42</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>43927.43</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.0583</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002204</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>42510.42</scheduledInterestAmount>
+    <scheduledInterestAmount>43927.43</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>8750000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>8750000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3291,8 +3500,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>27</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Wells Fargo Bank, National Association</originatorName>
     <originationDate>07-17-2026</originationDate>
     <originalLoanAmount>8750000.00</originalLoanAmount>
@@ -3354,15 +3563,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>8750000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>50101.04</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>51771.08</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06871</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>50101.04</scheduledInterestAmount>
+    <scheduledInterestAmount>51771.08</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>8750000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>8750000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-11-2026</paidThroughDate>
+    <paidThroughDate>11-11-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3376,8 +3585,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>28</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Argentic Real Estate Finance 2 LLC</originatorName>
     <originationDate>07-31-2026</originationDate>
     <originalLoanAmount>7000000.00</originalLoanAmount>
@@ -3436,16 +3645,16 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>6996615.09</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>6991693.28</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>50347.33</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.07791</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>45425.52</scheduledInterestAmount>
-    <scheduledPrincipalAmount>4921.81</scheduledPrincipalAmount>
+    <scheduledInterestAmount>46906.69</scheduledInterestAmount>
+    <scheduledPrincipalAmount>3440.64</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
-    <reportPeriodEndActualBalanceAmount>6991693.28</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>6991693.28</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>6988252.64</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>6988252.64</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3459,8 +3668,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>29</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Barclays Capital Real Estate Inc.</originatorName>
     <originationDate>06-24-2026</originationDate>
     <originalLoanAmount>6500000.00</originalLoanAmount>
@@ -3528,15 +3737,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>6500000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>34206.25</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>35346.46</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06315</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0006954</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>34206.25</scheduledInterestAmount>
+    <scheduledInterestAmount>35346.46</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>6500000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>6500000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3550,8 +3759,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>30</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Wells Fargo Bank, National Association</originatorName>
     <originationDate>07-31-2026</originationDate>
     <originalLoanAmount>6000000.00</originalLoanAmount>
@@ -3612,16 +3821,16 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>5996261.02</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>5991331.70</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>39962.48</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.07011</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>35033.16</scheduledInterestAmount>
-    <scheduledPrincipalAmount>4929.32</scheduledPrincipalAmount>
+    <scheduledInterestAmount>36171.17</scheduledInterestAmount>
+    <scheduledPrincipalAmount>3791.31</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
-    <reportPeriodEndActualBalanceAmount>5991331.70</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>5991331.70</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-11-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>5987540.39</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>5987540.39</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-11-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3635,8 +3844,8 @@
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>31</assetNumber>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Argentic Real Estate Finance 2 LLC</originatorName>
     <originationDate>04-29-2026</originationDate>
     <originalLoanAmount>5000000.00</originalLoanAmount>
@@ -3700,15 +3909,15 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>5000000.00</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>28504.17</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>29454.31</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.06841</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.0002079</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>28504.17</scheduledInterestAmount>
+    <scheduledInterestAmount>29454.31</scheduledInterestAmount>
     <scheduledPrincipalAmount>0.00</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00</unscheduledPrincipalCollectedAmount>
     <reportPeriodEndActualBalanceAmount>5000000.00</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>5000000.00</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>1</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0</totalPrincipalInterestAdvancedOutstandingAmount>

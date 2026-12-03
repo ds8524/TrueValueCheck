@@ -3,8 +3,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>9</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association</originatorName>
     <originationDate>06-08-2018</originationDate>
     <originalLoanAmount>43000000.00000000</originalLoanAmount>
@@ -99,10 +99,10 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>43000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>165815.17000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>171342.34000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04627400</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00011790</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>165815.17000000</scheduledInterestAmount>
+    <scheduledInterestAmount>171342.34000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
@@ -112,7 +112,7 @@
     <paidThroughDate>08-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
-    <totalPrincipalInterestAdvancedOutstandingAmount>183214.21000000</totalPrincipalInterestAdvancedOutstandingAmount>
+    <totalPrincipalInterestAdvancedOutstandingAmount>276323.09000000</totalPrincipalInterestAdvancedOutstandingAmount>
     <totalTaxesInsuranceAdvancesOutstandingAmount>0.00000000</totalTaxesInsuranceAdvancesOutstandingAmount>
     <otherExpensesAdvancedOutstandingAmount>0.00000000</otherExpensesAdvancedOutstandingAmount>
     <paymentStatusLoanCode>5</paymentStatusLoanCode>
@@ -137,8 +137,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>10</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association</originatorName>
     <originationDate>06-08-2018</originationDate>
     <originalLoanAmount>40000000.00000000</originalLoanAmount>
@@ -232,20 +232,20 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>40000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>179066.67000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>185035.56000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05372000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00011790</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>179066.67000000</scheduledInterestAmount>
+    <scheduledInterestAmount>185035.56000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>40000000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>40000000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>09-01-2025</paidThroughDate>
+    <paidThroughDate>10-01-2025</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
-    <totalPrincipalInterestAdvancedOutstandingAmount>2356065.30000000</totalPrincipalInterestAdvancedOutstandingAmount>
+    <totalPrincipalInterestAdvancedOutstandingAmount>2362030.02000000</totalPrincipalInterestAdvancedOutstandingAmount>
     <totalTaxesInsuranceAdvancesOutstandingAmount>0.00000000</totalTaxesInsuranceAdvancesOutstandingAmount>
     <otherExpensesAdvancedOutstandingAmount>0.00000000</otherExpensesAdvancedOutstandingAmount>
     <paymentStatusLoanCode>5</paymentStatusLoanCode>
@@ -268,10 +268,139 @@
   </assets>
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
+    <assetNumber>18</assetNumber>
+    <GroupID>1</GroupID>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
+    <originatorName>JPMorgan Chase Bank, National Association</originatorName>
+    <originationDate>06-28-2018</originationDate>
+    <originalLoanAmount>25000000.00000000</originalLoanAmount>
+    <originalTermLoanNumber>120</originalTermLoanNumber>
+    <maturityDate>07-01-2028</maturityDate>
+    <originalAmortizationTermNumber>0</originalAmortizationTermNumber>
+    <originalInterestRatePercentage>0.04700000</originalInterestRatePercentage>
+    <interestRateSecuritizationPercentage>0.04700000</interestRateSecuritizationPercentage>
+    <interestAccrualMethodCode>3</interestAccrualMethodCode>
+    <originalInterestRateTypeCode>1</originalInterestRateTypeCode>
+    <originalInterestOnlyTermNumber>120</originalInterestOnlyTermNumber>
+    <firstLoanPaymentDueDate>08-01-2018</firstLoanPaymentDueDate>
+    <underwritingIndicator>false</underwritingIndicator>
+    <paymentTypeCode>3</paymentTypeCode>
+    <periodicPrincipalAndInterestPaymentSecuritizationAmount>99276.62000000</periodicPrincipalAndInterestPaymentSecuritizationAmount>
+    <scheduledPrincipalBalanceSecuritizationAmount>25000000.00000000</scheduledPrincipalBalanceSecuritizationAmount>
+    <paymentFrequencyCode>1</paymentFrequencyCode>
+    <NumberPropertiesSecuritization>1</NumberPropertiesSecuritization>
+    <NumberProperties>1</NumberProperties>
+    <graceDaysAllowedNumber>0</graceDaysAllowedNumber>
+    <interestOnlyIndicator>false</interestOnlyIndicator>
+    <balloonIndicator>false</balloonIndicator>
+    <prepaymentPremiumIndicator>true</prepaymentPremiumIndicator>
+    <negativeAmortizationIndicator>false</negativeAmortizationIndicator>
+    <modifiedIndicator>false</modifiedIndicator>
+    <armMarginNumber>0</armMarginNumber>
+    <lifetimeRateCapPercentage>0.00000000</lifetimeRateCapPercentage>
+    <lifetimeRateFloorPercentage>0.00000000</lifetimeRateFloorPercentage>
+    <periodicRateIncreaseLimitPercentage>0.00000000</periodicRateIncreaseLimitPercentage>
+    <periodicRateDecreaseLimitPercentage>0.00000000</periodicRateDecreaseLimitPercentage>
+    <periodicPaymentAdjustmentMaximumAmount>0.00000000</periodicPaymentAdjustmentMaximumAmount>
+    <periodicPaymentAdjustmentMaximumPercent>0.00000000</periodicPaymentAdjustmentMaximumPercent>
+    <indexLookbackDaysNumber>0</indexLookbackDaysNumber>
+    <prepaymentLockOutEndDate>08-31-2020</prepaymentLockOutEndDate>
+    <yieldMaintenanceEndDate>04-30-2028</yieldMaintenanceEndDate>
+    <prepaymentPremiumsEndDate>04-30-2028</prepaymentPremiumsEndDate>
+    <maximumNegativeAmortizationAllowedPercentage>0.00000000</maximumNegativeAmortizationAllowedPercentage>
+    <maximumNegativeAmortizationAllowedAmount>0.00000000</maximumNegativeAmortizationAllowedAmount>
+    <negativeAmortizationDeferredInterestCapAmount>0.00000000</negativeAmortizationDeferredInterestCapAmount>
+    <deferredInterestCumulativeAmount>0.00000000</deferredInterestCumulativeAmount>
+    <deferredInterestCollectedAmount>0.00000000</deferredInterestCollectedAmount>
+    <property>
+      <propertyName>Overland Park Xchange</propertyName>
+      <propertyAddress>6800 West 115th Street</propertyAddress>
+      <propertyCity>Overland Park</propertyCity>
+      <propertyState>KS</propertyState>
+      <propertyZip>66211</propertyZip>
+      <propertyCounty>JOHNSON</propertyCounty>
+      <propertyTypeCode>OF</propertyTypeCode>
+      <netRentableSquareFeetNumber>733400</netRentableSquareFeetNumber>
+      <netRentableSquareFeetSecuritizationNumber>733400</netRentableSquareFeetSecuritizationNumber>
+      <unitsBedsRoomsNumber>0</unitsBedsRoomsNumber>
+      <unitsBedsRoomsSecuritizationNumber>0</unitsBedsRoomsSecuritizationNumber>
+      <yearBuiltNumber>1986</yearBuiltNumber>
+      <yearLastRenovated>2015</yearLastRenovated>
+      <valuationSecuritizationAmount>119700000.00000000</valuationSecuritizationAmount>
+      <valuationSecuritizationDate>06-13-2018</valuationSecuritizationDate>
+      <mostRecentValuationAmount>117700000.00000000</mostRecentValuationAmount>
+      <mostRecentValuationDate>06-13-2018</mostRecentValuationDate>
+      <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
+      <physicalOccupancySecuritizationPercentage>0.90100000</physicalOccupancySecuritizationPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.61720000</mostRecentPhysicalOccupancyPercentage>
+      <propertyStatusCode>6</propertyStatusCode>
+      <DefeasedStatusCode>N</DefeasedStatusCode>
+      <largestTenant>Select Quote Insurance Services</largestTenant>
+      <squareFeetLargestTenantNumber>204367</squareFeetLargestTenantNumber>
+      <leaseExpirationLargestTenantDate>07-31-2031</leaseExpirationLargestTenantDate>
+      <secondLargestTenant>United Healthcare Service  Inc.</secondLargestTenant>
+      <squareFeetSecondLargestTenantNumber>149181</squareFeetSecondLargestTenantNumber>
+      <leaseExpirationSecondLargestTenantDate>12-31-2026</leaseExpirationSecondLargestTenantDate>
+      <thirdLargestTenant>Cboe Services Company</thirdLargestTenant>
+      <squareFeetThirdLargestTenantNumber>58832</squareFeetThirdLargestTenantNumber>
+      <leaseExpirationThirdLargestTenantDate>06-30-2035</leaseExpirationThirdLargestTenantDate>
+      <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
+      <mostRecentRevenueAmount>4412513.00000000</mostRecentRevenueAmount>
+      <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
+      <operatingExpensesAmount>2087851.26000000</operatingExpensesAmount>
+      <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
+      <mostRecentNetOperatingIncomeAmount>2324661.74000000</mostRecentNetOperatingIncomeAmount>
+      <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
+      <mostRecentNetCashFlowAmount>1971948.74000000</mostRecentNetCashFlowAmount>
+      <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
+      <mostRecentDebtServiceAmount>1853366.71000000</mostRecentDebtServiceAmount>
+      <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.25000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.06000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
+      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
+      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+    </property>
+    <assetAddedIndicator>false</assetAddedIndicator>
+    <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>25000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <totalScheduledPrincipalInterestDueAmount>101180.56000000</totalScheduledPrincipalInterestDueAmount>
+    <reportPeriodInterestRatePercentage>0.04700000</reportPeriodInterestRatePercentage>
+    <servicerTrusteeFeeRatePercentage>0.00011790</servicerTrusteeFeeRatePercentage>
+    <scheduledInterestAmount>101180.56000000</scheduledInterestAmount>
+    <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
+    <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
+    <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
+    <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
+    <reportPeriodEndActualBalanceAmount>25000000.00000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>25000000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-01-2026</paidThroughDate>
+    <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
+    <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
+    <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
+    <totalTaxesInsuranceAdvancesOutstandingAmount>0.00000000</totalTaxesInsuranceAdvancesOutstandingAmount>
+    <otherExpensesAdvancedOutstandingAmount>0.00000000</otherExpensesAdvancedOutstandingAmount>
+    <armIndexRatePercentage>0.00000000</armIndexRatePercentage>
+    <nextInterestRatePercentage>0.00000000</nextInterestRatePercentage>
+    <primaryServicerName>KeyBank Real Estate Capital</primaryServicerName>
+    <assetSubjectDemandIndicator>false</assetSubjectDemandIndicator>
+    <repurchaseAmount>0.00000000</repurchaseAmount>
+    <realizedLossToTrustAmount>0.00000000</realizedLossToTrustAmount>
+    <prepaymentPremiumYieldMaintenanceReceivedAmount>0.00000000</prepaymentPremiumYieldMaintenanceReceivedAmount>
+    <postModificationInterestPercentage>0.00000000</postModificationInterestPercentage>
+    <postModificationPaymentAmount>0.00000000</postModificationPaymentAmount>
+    <postModificationAmortizationPeriodAmount>0.00000000</postModificationAmortizationPeriodAmount>
+  </assets>
+  <assets>
+    <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>25</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>08-15-2018</originationDate>
     <originalLoanAmount>19000000.00000000</originalLoanAmount>
@@ -331,52 +460,52 @@
       <mostRecentValuationDate>09-22-2025</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.87200000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.75030000</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.72350000</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
       <DefeasedStatusCode>N</DefeasedStatusCode>
       <largestTenant>Advanced Materials Technology</largestTenant>
-      <squareFeetLargestTenantNumber>29848</squareFeetLargestTenantNumber>
+      <squareFeetLargestTenantNumber>29937</squareFeetLargestTenantNumber>
       <leaseExpirationLargestTenantDate>01-31-2033</leaseExpirationLargestTenantDate>
       <secondLargestTenant>State of Delaware</secondLargestTenant>
       <squareFeetSecondLargestTenantNumber>24040</squareFeetSecondLargestTenantNumber>
-      <leaseExpirationSecondLargestTenantDate>02-28-2026</leaseExpirationSecondLargestTenantDate>
+      <leaseExpirationSecondLargestTenantDate>02-28-2029</leaseExpirationSecondLargestTenantDate>
       <thirdLargestTenant>Delaware Ophthalmology</thirdLargestTenant>
       <squareFeetThirdLargestTenantNumber>17875</squareFeetThirdLargestTenantNumber>
       <leaseExpirationThirdLargestTenantDate>12-31-2029</leaseExpirationThirdLargestTenantDate>
-      <mostRecentFinancialsStartDate>07-01-2025</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>6811212.00000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>6840994.00000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>3127331.18000000</operatingExpensesAmount>
+      <operatingExpensesAmount>3022009.00000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>3683880.82000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>3818985.00000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>3203783.82000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>3338888.00000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <mostRecentDebtServiceAmount>2581415.40000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.43000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.48000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.24000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.29000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2024</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>16777858.01000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>16705988.43000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>104801.05000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05240000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00011790</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>73263.31000000</scheduledInterestAmount>
+    <scheduledInterestAmount>75381.13000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>31537.74000000</scheduledPrincipalAmount>
-    <unscheduledPrincipalCollectedAmount>40331.84000000</unscheduledPrincipalCollectedAmount>
+    <scheduledPrincipalAmount>29419.92000000</scheduledPrincipalAmount>
+    <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>16705988.41000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>16705988.43000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>16676568.49000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>16676568.51000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -390,8 +519,6 @@
     <assetSubjectDemandIndicator>false</assetSubjectDemandIndicator>
     <repurchaseAmount>0.00000000</repurchaseAmount>
     <realizedLossToTrustAmount>0.00000000</realizedLossToTrustAmount>
-    <liquidationPrepaymentCode>1</liquidationPrepaymentCode>
-    <liquidationPrepaymentDate>10-06-2026</liquidationPrepaymentDate>
     <prepaymentPremiumYieldMaintenanceReceivedAmount>0.00000000</prepaymentPremiumYieldMaintenanceReceivedAmount>
     <workoutStrategyCode>8</workoutStrategyCode>
     <lastModificationDate>01-27-2026</lastModificationDate>
@@ -405,8 +532,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>15</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>10-29-2018</originationDate>
     <originalLoanAmount>34500000.00000000</originalLoanAmount>
@@ -498,24 +625,23 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>30764969.64000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>196270.06000000</totalScheduledPrincipalInterestDueAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>30712397.63000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <totalScheduledPrincipalInterestDueAmount>195843.36000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05605000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>143698.05000000</scheduledInterestAmount>
+    <scheduledInterestAmount>148234.24000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>52572.01000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>47609.12000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
-    <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>30812052.52000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>30712397.63000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>08-06-2026</paidThroughDate>
+    <otherPrincipalAdjustmentAmount>0.01000000</otherPrincipalAdjustmentAmount>
+    <reportPeriodEndActualBalanceAmount>30664788.50000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>30664788.50000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
-    <totalPrincipalInterestAdvancedOutstandingAmount>338434.03000000</totalPrincipalInterestAdvancedOutstandingAmount>
+    <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
     <totalTaxesInsuranceAdvancesOutstandingAmount>0.00000000</totalTaxesInsuranceAdvancesOutstandingAmount>
-    <otherExpensesAdvancedOutstandingAmount>2278.00000000</otherExpensesAdvancedOutstandingAmount>
-    <paymentStatusLoanCode>1</paymentStatusLoanCode>
+    <otherExpensesAdvancedOutstandingAmount>0.00000000</otherExpensesAdvancedOutstandingAmount>
     <armIndexRatePercentage>0.00000000</armIndexRatePercentage>
     <nextInterestRatePercentage>0.00000000</nextInterestRatePercentage>
     <primaryServicerName>KeyBank Real Estate Capital</primaryServicerName>
@@ -533,8 +659,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>1</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>08-30-2018</originationDate>
     <originalLoanAmount>80000000.00000000</originalLoanAmount>
@@ -590,8 +716,8 @@
       <yearLastRenovated>2017</yearLastRenovated>
       <valuationSecuritizationAmount>220000000.00000000</valuationSecuritizationAmount>
       <valuationSecuritizationDate>03-23-2018</valuationSecuritizationDate>
-      <mostRecentValuationAmount>80100000.00000000</mostRecentValuationAmount>
-      <mostRecentValuationDate>07-18-2024</mostRecentValuationDate>
+      <mostRecentValuationAmount>70000000.00000000</mostRecentValuationAmount>
+      <mostRecentValuationDate>06-01-2026</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.87900000</physicalOccupancySecuritizationPercentage>
       <mostRecentPhysicalOccupancyPercentage>0.49390000</mostRecentPhysicalOccupancyPercentage>
@@ -642,8 +768,8 @@
       <yearLastRenovated>2017</yearLastRenovated>
       <valuationSecuritizationAmount>175000000.00000000</valuationSecuritizationAmount>
       <valuationSecuritizationDate>03-23-2018</valuationSecuritizationDate>
-      <mostRecentValuationAmount>80200000.00000000</mostRecentValuationAmount>
-      <mostRecentValuationDate>07-18-2024</mostRecentValuationDate>
+      <mostRecentValuationAmount>71000000.00000000</mostRecentValuationAmount>
+      <mostRecentValuationDate>06-01-2026</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.96300000</physicalOccupancySecuritizationPercentage>
       <mostRecentPhysicalOccupancyPercentage>1.00000000</mostRecentPhysicalOccupancyPercentage>
@@ -694,8 +820,8 @@
       <yearLastRenovated>2017</yearLastRenovated>
       <valuationSecuritizationAmount>175000000.00000000</valuationSecuritizationAmount>
       <valuationSecuritizationDate>03-23-2018</valuationSecuritizationDate>
-      <mostRecentValuationAmount>66000000.00000000</mostRecentValuationAmount>
-      <mostRecentValuationDate>07-18-2024</mostRecentValuationDate>
+      <mostRecentValuationAmount>60000000.00000000</mostRecentValuationAmount>
+      <mostRecentValuationDate>06-01-2026</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>1.00000000</physicalOccupancySecuritizationPercentage>
       <mostRecentPhysicalOccupancyPercentage>0.82820000</mostRecentPhysicalOccupancyPercentage>
@@ -763,22 +889,22 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>72859793.43000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>245901.80000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>254098.53000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04050000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00014290</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>245901.80000000</scheduledInterestAmount>
+    <scheduledInterestAmount>254098.53000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>72859793.43000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>72859793.43000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
     <totalTaxesInsuranceAdvancesOutstandingAmount>0.00000000</totalTaxesInsuranceAdvancesOutstandingAmount>
-    <otherExpensesAdvancedOutstandingAmount>60144.00000000</otherExpensesAdvancedOutstandingAmount>
+    <otherExpensesAdvancedOutstandingAmount>118886.50000000</otherExpensesAdvancedOutstandingAmount>
     <paymentStatusLoanCode>4</paymentStatusLoanCode>
     <armIndexRatePercentage>0.00000000</armIndexRatePercentage>
     <nextInterestRatePercentage>0.00000000</nextInterestRatePercentage>
@@ -801,8 +927,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>2</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch/Wells Fargo Bank, National Association/Goldman Sachs Mortgage Company</originatorName>
     <originationDate>09-07-2018</originationDate>
     <originalLoanAmount>50400000.00000000</originalLoanAmount>
@@ -897,17 +1023,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>50400000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>173501.41000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>179284.79000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04130986</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>173501.41000000</scheduledInterestAmount>
+    <scheduledInterestAmount>179284.79000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>50400000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>50400000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -928,8 +1054,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>3</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMCB, WF, DBNY, MSBNA</originatorName>
     <originationDate>06-07-2018</originationDate>
     <originalLoanAmount>50000000.00000000</originalLoanAmount>
@@ -1024,17 +1150,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>50000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>171718.75000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>177442.71000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04121250</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00011790</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>171718.75000000</scheduledInterestAmount>
+    <scheduledInterestAmount>177442.71000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>50000000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>50000000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1055,8 +1181,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>4</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc./Cantor Commercial Real Estate Lending, L.P.</originatorName>
     <originationDate>10-10-2018</originationDate>
     <originalLoanAmount>50000000.00000000</originalLoanAmount>
@@ -1128,39 +1254,39 @@
       <squareFeetThirdLargestTenantNumber>6604</squareFeetThirdLargestTenantNumber>
       <leaseExpirationThirdLargestTenantDate>12-31-2031</leaseExpirationThirdLargestTenantDate>
       <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>6543631.03000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>10103759.95000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>905368.19000000</operatingExpensesAmount>
+      <operatingExpensesAmount>1622160.38000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>5638262.84000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>8481599.57000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>5550265.84000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>8349604.07000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
-      <mostRecentDebtServiceAmount>1539416.70000000</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceAmount>2317583.38000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
       <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>3.66000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>3.61000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>3.60000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>50000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>181250.00000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>187291.67000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04350000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00015040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>181250.00000000</scheduledInterestAmount>
+    <scheduledInterestAmount>187291.67000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>50000000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>50000000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1181,8 +1307,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>5</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc./Barclays Bank PLC/Cantor Commercial Real Estate Lending, L.P.</originatorName>
     <originationDate>09-26-2018</originationDate>
     <originalLoanAmount>50000000.00000000</originalLoanAmount>
@@ -1323,17 +1449,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>50000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>198125.00000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>204729.17000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04755000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00015040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>198125.00000000</scheduledInterestAmount>
+    <scheduledInterestAmount>204729.17000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>50000000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>50000000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1354,8 +1480,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>6</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association</originatorName>
     <originationDate>10-19-2018</originationDate>
     <originalLoanAmount>49000000.00000000</originalLoanAmount>
@@ -1428,40 +1554,40 @@
       <thirdLargestTenant>Raymours Furniture Company  Inc.</thirdLargestTenant>
       <squareFeetThirdLargestTenantNumber>32462</squareFeetThirdLargestTenantNumber>
       <leaseExpirationThirdLargestTenantDate>05-31-2030</leaseExpirationThirdLargestTenantDate>
-      <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsStartDate>01-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>12-31-2025</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>3537669.40000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>6580300.87000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>749138.58000000</operatingExpensesAmount>
+      <operatingExpensesAmount>1212844.73000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>2788530.82000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>5367456.14000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>2704222.82000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>5198840.14000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
-      <mostRecentDebtServiceAmount>1594466.28000000</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceAmount>3188932.56000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.75000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.68000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.70000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.63000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>46996286.92000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>46929885.12000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>265744.38000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05090000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>199342.58000000</scheduledInterestAmount>
+    <scheduledInterestAmount>205696.29000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>66401.80000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>60048.09000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>46929885.12000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>46929885.12000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>46869837.03000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>46869837.03000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1482,8 +1608,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>7</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-26-2018</originationDate>
     <originalLoanAmount>46000000.00000000</originalLoanAmount>
@@ -1542,52 +1668,52 @@
       <mostRecentValuationDate>08-07-2018</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.90900000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.93420000</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>1.00000000</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
       <DefeasedStatusCode>N</DefeasedStatusCode>
       <largestTenant>VFS Services USA  Inc.</largestTenant>
-      <squareFeetLargestTenantNumber>10634</squareFeetLargestTenantNumber>
+      <squareFeetLargestTenantNumber>10786</squareFeetLargestTenantNumber>
       <leaseExpirationLargestTenantDate>03-31-2033</leaseExpirationLargestTenantDate>
-      <secondLargestTenant>VFS Services USA  Inc.</secondLargestTenant>
+      <secondLargestTenant>Resource Furniture LLC</secondLargestTenant>
       <squareFeetSecondLargestTenantNumber>8498</squareFeetSecondLargestTenantNumber>
-      <leaseExpirationSecondLargestTenantDate>07-31-2032</leaseExpirationSecondLargestTenantDate>
-      <thirdLargestTenant>ZDG  LLC</thirdLargestTenant>
-      <squareFeetThirdLargestTenantNumber>7690</squareFeetThirdLargestTenantNumber>
-      <leaseExpirationThirdLargestTenantDate>08-31-2032</leaseExpirationThirdLargestTenantDate>
+      <leaseExpirationSecondLargestTenantDate>09-30-2037</leaseExpirationSecondLargestTenantDate>
+      <thirdLargestTenant>VFS Services USA  Inc.</thirdLargestTenant>
+      <squareFeetThirdLargestTenantNumber>8498</squareFeetThirdLargestTenantNumber>
+      <leaseExpirationThirdLargestTenantDate>07-31-2032</leaseExpirationThirdLargestTenantDate>
       <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>4366606.52000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>6656303.53000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>1584740.00000000</operatingExpensesAmount>
+      <operatingExpensesAmount>2246602.40000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>2781866.52000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>4409701.13000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>2684993.02000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>4264390.88000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
-      <mostRecentDebtServiceAmount>1489366.69000000</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceAmount>2242233.37000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.87000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.97000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.80000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.90000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>N</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>07-01-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>10-01-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>46000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>188216.67000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>194490.56000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04910000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00015210</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>188216.67000000</scheduledInterestAmount>
+    <scheduledInterestAmount>194490.56000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>46000000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>46000000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1608,8 +1734,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>8</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-27-2018</originationDate>
     <originalLoanAmount>45000000.00000000</originalLoanAmount>
@@ -1682,17 +1808,17 @@
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
       <mostRecentRevenueAmount>11951099.00000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>9090022.23000000</operatingExpensesAmount>
+      <operatingExpensesAmount>9099288.13000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>2861076.77000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>2851810.87000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>2383032.81000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>2373766.91000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <mostRecentDebtServiceAmount>2340562.50000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
       <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.22000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.02000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.01000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>03-31-2026</mostRecentAnnualLeaseRolloverReviewDate>
@@ -1700,17 +1826,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>45000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>192375.00000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>198787.50000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05130000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>192375.00000000</scheduledInterestAmount>
+    <scheduledInterestAmount>198787.50000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>45000000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>45000000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1734,8 +1860,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>11</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association/Citi Real Estate Funding Inc.</originatorName>
     <originationDate>05-11-2018</originationDate>
     <originalLoanAmount>40000000.00000000</originalLoanAmount>
@@ -1821,22 +1947,22 @@
       <mostRecentDebtServiceCoverageNetCashFlowpercentage>2.73000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>40000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>135766.67000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>140292.22000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04073000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>135766.67000000</scheduledInterestAmount>
+    <scheduledInterestAmount>140292.22000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>40000000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>40000000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <hyperAmortizingDate>06-01-2028</hyperAmortizingDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
@@ -1858,8 +1984,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>12</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>10-23-2018</originationDate>
     <originalLoanAmount>40000000.00000000</originalLoanAmount>
@@ -1919,7 +2045,7 @@
       <mostRecentValuationDate>08-01-2018</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.78000000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.71100000</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.75730000</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
       <DefeasedStatusCode>N</DefeasedStatusCode>
       <squareFeetLargestTenantNumber>0</squareFeetLargestTenantNumber>
@@ -1943,22 +2069,22 @@
       <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.45000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>35008971.96000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>34941524.98000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>222420.03000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05312000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>154973.05000000</scheduledInterestAmount>
+    <scheduledInterestAmount>159830.30000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>67446.98000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>62589.73000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>34941524.98000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>34941524.98000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>34878935.25000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>34878935.25000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -1979,8 +2105,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>13</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association</originatorName>
     <originationDate>10-25-2018</originationDate>
     <originalLoanAmount>38500000.00000000</originalLoanAmount>
@@ -2050,43 +2176,43 @@
       <secondLargestTenant>Panolam Industries International</secondLargestTenant>
       <squareFeetSecondLargestTenantNumber>78877</squareFeetSecondLargestTenantNumber>
       <leaseExpirationSecondLargestTenantDate>12-31-2029</leaseExpirationSecondLargestTenantDate>
-      <thirdLargestTenant>Emerald Gardens</thirdLargestTenant>
+      <thirdLargestTenant>Emerald Gardens PKI LLC</thirdLargestTenant>
       <squareFeetThirdLargestTenantNumber>0</squareFeetThirdLargestTenantNumber>
       <leaseExpirationThirdLargestTenantDate>11-06-2035</leaseExpirationThirdLargestTenantDate>
-      <mostRecentFinancialsStartDate>07-01-2025</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>4714147.01000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>4722391.15000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>1845312.43000000</operatingExpensesAmount>
+      <operatingExpensesAmount>1921419.18000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>2868834.58000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>2800971.97000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>2772651.58000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>2704788.97000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <mostRecentDebtServiceAmount>2494252.80000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.15000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.12000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.11000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.08000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>35642672.56000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>35584814.41000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>207854.40000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05050000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00033040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>149996.25000000</scheduledInterestAmount>
+    <scheduledInterestAmount>154744.52000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>57858.15000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>53109.88000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>35584814.41000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>35584814.41000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>35531704.53000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>35531704.53000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2107,8 +2233,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>14</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>09-10-2018</originationDate>
     <originalLoanAmount>36000000.00000000</originalLoanAmount>
@@ -2202,18 +2328,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>31045095.46000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>30981586.44000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>195528.29000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05103000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00015820</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>132019.27000000</scheduledInterestAmount>
+    <scheduledInterestAmount>131749.20000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>63509.02000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>63779.09000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>30981586.44000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>30981586.44000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>30917807.35000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>30917807.35000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2237,8 +2363,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>16</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-27-2018</originationDate>
     <originalLoanAmount>29700000.00000000</originalLoanAmount>
@@ -2297,46 +2423,46 @@
       <mostRecentValuationDate>12-01-2020</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.84300000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.82020000</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.80810000</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
       <DefeasedStatusCode>N</DefeasedStatusCode>
       <squareFeetLargestTenantNumber>0</squareFeetLargestTenantNumber>
       <squareFeetSecondLargestTenantNumber>0</squareFeetSecondLargestTenantNumber>
       <squareFeetThirdLargestTenantNumber>0</squareFeetThirdLargestTenantNumber>
-      <mostRecentFinancialsStartDate>07-01-2025</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsStartDate>10-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>10413386.59000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>10451204.91000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>6256579.42000000</operatingExpensesAmount>
+      <operatingExpensesAmount>6198633.14000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>4156807.17000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>4252571.77000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>3819135.17000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>3914899.77000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <mostRecentDebtServiceAmount>2044219.92000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>2.03000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>2.08000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.87000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.92000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>26123149.64000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>26074531.86000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>170351.66000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05592000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>121733.88000000</scheduledInterestAmount>
+    <scheduledInterestAmount>125557.56000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>48617.78000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>44794.10000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>26074531.86000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>26074531.86000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>26029737.76000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>26029737.76000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2363,8 +2489,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>17</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>10-05-2018</originationDate>
     <originalLoanAmount>25900000.00000000</originalLoanAmount>
@@ -2440,18 +2566,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>24334270.24000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>24302421.33000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>139629.45000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05315000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>107780.54000000</scheduledInterestAmount>
+    <scheduledInterestAmount>111227.46000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>31848.91000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>28401.99000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>24302421.33000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>24302421.33000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>24274019.34000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>24274019.34000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2475,8 +2601,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>19</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-20-2018</originationDate>
     <originalLoanAmount>25000000.00000000</originalLoanAmount>
@@ -2564,18 +2690,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>21735332.43000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>21691997.62000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>135891.10000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05110000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00011790</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>92556.29000000</scheduledInterestAmount>
+    <scheduledInterestAmount>95450.82000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>43334.81000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>40440.28000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>21691997.62000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>21691997.62000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>21651557.34000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>21651557.34000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2596,8 +2722,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>20</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>10-05-2018</originationDate>
     <originalLoanAmount>23700000.00000000</originalLoanAmount>
@@ -2685,18 +2811,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>21168644.17000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>21130619.15000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>132049.08000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05330000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>94024.06000000</scheduledInterestAmount>
+    <scheduledInterestAmount>96983.67000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>38025.02000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>35065.41000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>21130619.15000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>21130619.15000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>21095553.74000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>21095553.74000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -2717,8 +2843,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>21</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association</originatorName>
     <originationDate>10-17-2018</originationDate>
     <originalLoanAmount>21500000.00000000</originalLoanAmount>
@@ -3193,17 +3319,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>18386475.72000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>76104.69000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>78641.51000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04967000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>76104.69000000</scheduledInterestAmount>
+    <scheduledInterestAmount>78641.51000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>18386475.72000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>18386475.72000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3224,8 +3350,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>22</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association</originatorName>
     <originationDate>10-10-2018</originationDate>
     <originalLoanAmount>21000000.00000000</originalLoanAmount>
@@ -3312,18 +3438,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>18988720.53000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>18954558.15000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>110433.74000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04820000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>76271.36000000</scheduledInterestAmount>
+    <scheduledInterestAmount>78671.95000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>34162.38000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>31761.79000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>18954558.15000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>18954558.15000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>18922796.36000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>18922796.36000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3344,8 +3470,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>23</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>08-23-2018</originationDate>
     <originalLoanAmount>20800000.00000000</originalLoanAmount>
@@ -3567,18 +3693,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>19213735.82000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>19182492.91000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>113061.40000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05110000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>81818.49000000</scheduledInterestAmount>
+    <scheduledInterestAmount>84408.30000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>31242.91000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>28653.10000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>19182492.91000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>19182492.91000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>19153839.81000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>19153839.81000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3599,8 +3725,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>24</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association</originatorName>
     <originationDate>09-21-2018</originationDate>
     <originalLoanAmount>19800000.00000000</originalLoanAmount>
@@ -3673,22 +3799,22 @@
       <thirdLargestTenant>Five Below</thirdLargestTenant>
       <squareFeetThirdLargestTenantNumber>7200</squareFeetThirdLargestTenantNumber>
       <leaseExpirationThirdLargestTenantDate>01-31-2031</leaseExpirationThirdLargestTenantDate>
-      <mostRecentFinancialsStartDate>07-01-2025</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsStartDate>01-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>12-31-2025</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>4181346.47000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>4197399.47000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>1682838.87000000</operatingExpensesAmount>
+      <operatingExpensesAmount>1508099.33000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>2498507.60000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>2689300.14000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>2324853.60000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>2515646.14000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
       <mostRecentDebtServiceAmount>928870.25000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>2.69000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>2.90000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>2.50000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>2.71000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
@@ -3696,17 +3822,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>19800000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>76345.50000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>78890.35000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04627000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>76345.50000000</scheduledInterestAmount>
+    <scheduledInterestAmount>78890.35000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>19800000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>19800000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3727,8 +3853,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>26</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>10-17-2018</originationDate>
     <originalLoanAmount>18350000.00000000</originalLoanAmount>
@@ -3787,52 +3913,52 @@
       <mostRecentValuationDate>08-03-2018</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.89300000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.77420000</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.60600000</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
       <DefeasedStatusCode>N</DefeasedStatusCode>
-      <largestTenant>RGN-Novato II  LLC</largestTenant>
-      <squareFeetLargestTenantNumber>12889</squareFeetLargestTenantNumber>
-      <leaseExpirationLargestTenantDate>08-31-2026</leaseExpirationLargestTenantDate>
-      <secondLargestTenant>Hennessy Advisors</secondLargestTenant>
-      <squareFeetSecondLargestTenantNumber>12850</squareFeetSecondLargestTenantNumber>
-      <leaseExpirationSecondLargestTenantDate>07-31-2027</leaseExpirationSecondLargestTenantDate>
-      <thirdLargestTenant>Ramboll US Corporation</thirdLargestTenant>
-      <squareFeetThirdLargestTenantNumber>8000</squareFeetThirdLargestTenantNumber>
-      <leaseExpirationThirdLargestTenantDate>01-31-2028</leaseExpirationThirdLargestTenantDate>
+      <largestTenant>Hennessy Advisors</largestTenant>
+      <squareFeetLargestTenantNumber>14196</squareFeetLargestTenantNumber>
+      <leaseExpirationLargestTenantDate>07-31-2027</leaseExpirationLargestTenantDate>
+      <secondLargestTenant>Ramboll US Corporation</secondLargestTenant>
+      <squareFeetSecondLargestTenantNumber>8000</squareFeetSecondLargestTenantNumber>
+      <leaseExpirationSecondLargestTenantDate>01-31-2028</leaseExpirationSecondLargestTenantDate>
+      <thirdLargestTenant>Coldwell Banker Residential Br</thirdLargestTenant>
+      <squareFeetThirdLargestTenantNumber>4442</squareFeetThirdLargestTenantNumber>
+      <leaseExpirationThirdLargestTenantDate>02-29-2028</leaseExpirationThirdLargestTenantDate>
       <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>1129357.20000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>1702340.03000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>620360.01000000</operatingExpensesAmount>
+      <operatingExpensesAmount>985010.41000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>508997.19000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>717329.62000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>491489.19000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>691067.62000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
-      <mostRecentDebtServiceAmount>601514.10000000</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceAmount>902271.15000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>0.85000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>0.80000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>0.82000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>0.77000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-22-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>17608980.23000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>17584373.12000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>100252.35000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05155000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>75645.24000000</scheduledInterestAmount>
+    <scheduledInterestAmount>78057.52000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>24607.11000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>22194.83000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>17584373.12000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>17584373.12000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>17562178.29000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>17562178.29000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3853,8 +3979,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>28</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-26-2018</originationDate>
     <originalLoanAmount>17500000.00000000</originalLoanAmount>
@@ -3944,17 +4070,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>17500000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>74812.50000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>77306.25000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05130000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00040540</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>74812.50000000</scheduledInterestAmount>
+    <scheduledInterestAmount>77306.25000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>17500000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>17500000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -3975,8 +4101,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>30</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association</originatorName>
     <originationDate>10-05-2018</originationDate>
     <originalLoanAmount>15356000.00000000</originalLoanAmount>
@@ -4037,18 +4163,18 @@
       <mostRecentValuationDate>08-24-2018</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.97400000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.51120000</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.71440000</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
       <DefeasedStatusCode>N</DefeasedStatusCode>
       <largestTenant>TPark San Antonio LLC</largestTenant>
       <squareFeetLargestTenantNumber>46718</squareFeetLargestTenantNumber>
       <leaseExpirationLargestTenantDate>10-31-2036</leaseExpirationLargestTenantDate>
-      <secondLargestTenant>K&amp;G Men's Center Inc</secondLargestTenant>
-      <squareFeetSecondLargestTenantNumber>26250</squareFeetSecondLargestTenantNumber>
-      <leaseExpirationSecondLargestTenantDate>02-28-2030</leaseExpirationSecondLargestTenantDate>
-      <thirdLargestTenant>Deli Management  Inc.</thirdLargestTenant>
-      <squareFeetThirdLargestTenantNumber>4955</squareFeetThirdLargestTenantNumber>
-      <leaseExpirationThirdLargestTenantDate>03-31-2032</leaseExpirationThirdLargestTenantDate>
+      <secondLargestTenant>Parisina Retail Stores</secondLargestTenant>
+      <squareFeetSecondLargestTenantNumber>33735</squareFeetSecondLargestTenantNumber>
+      <leaseExpirationSecondLargestTenantDate>10-31-2027</leaseExpirationSecondLargestTenantDate>
+      <thirdLargestTenant>K&amp;G Men's Center Inc</thirdLargestTenant>
+      <squareFeetThirdLargestTenantNumber>26250</squareFeetThirdLargestTenantNumber>
+      <leaseExpirationThirdLargestTenantDate>02-28-2030</leaseExpirationThirdLargestTenantDate>
       <mostRecentFinancialsStartDate>07-01-2025</mostRecentFinancialsStartDate>
       <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
@@ -4072,17 +4198,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>15356000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>60208.32000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>62215.26000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04705000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>60208.32000000</scheduledInterestAmount>
+    <scheduledInterestAmount>62215.26000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>15356000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>15356000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -4103,8 +4229,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>31</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>10-03-2018</originationDate>
     <originalLoanAmount>14500000.00000000</originalLoanAmount>
@@ -4194,18 +4320,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>13385464.44000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>13363294.41000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>77440.84000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04955000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>55270.81000000</scheduledInterestAmount>
+    <scheduledInterestAmount>57018.58000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>22170.03000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>20422.26000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>13363294.41000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>13363294.41000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>13342872.15000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>13342872.15000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -4226,8 +4352,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>32</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>08-30-2018</originationDate>
     <originalLoanAmount>12750000.00000000</originalLoanAmount>
@@ -4322,17 +4448,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>12750000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>51297.50000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>53007.42000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04828000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>51297.50000000</scheduledInterestAmount>
+    <scheduledInterestAmount>53007.42000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>12750000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>12750000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -4359,8 +4485,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>34</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>09-21-2018</originationDate>
     <originalLoanAmount>9243750.00000000</originalLoanAmount>
@@ -4495,22 +4621,22 @@
       <mostRecentDebtServiceCoverageNetCashFlowpercentage>4.63000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>10-07-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>8032657.29000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>8016597.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>50132.14000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05090000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>34071.85000000</scheduledInterestAmount>
+    <scheduledInterestAmount>35137.19000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>16060.29000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>14994.95000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>8016597.00000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>8016597.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>8001602.05000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>8001602.05000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -4531,8 +4657,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>35</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>06-12-2018</originationDate>
     <originalLoanAmount>9100000.00000000</originalLoanAmount>
@@ -4624,21 +4750,21 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>8516422.98000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>8502933.49000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>48406.82000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04920000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>34917.33000000</scheduledInterestAmount>
+    <scheduledInterestAmount>36024.09000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>13489.49000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>12382.73000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>8630806.76000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>8502933.49000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>12-06-2025</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>8607074.66000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>8490550.76000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>02-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
-    <totalPrincipalInterestAdvancedOutstandingAmount>393389.31000000</totalPrincipalInterestAdvancedOutstandingAmount>
+    <totalPrincipalInterestAdvancedOutstandingAmount>354230.10000000</totalPrincipalInterestAdvancedOutstandingAmount>
     <totalTaxesInsuranceAdvancesOutstandingAmount>0.00000000</totalTaxesInsuranceAdvancesOutstandingAmount>
     <otherExpensesAdvancedOutstandingAmount>540213.59000000</otherExpensesAdvancedOutstandingAmount>
     <paymentStatusLoanCode>3</paymentStatusLoanCode>
@@ -4657,139 +4783,10 @@
   </assets>
   <assets>
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
-    <assetNumber>18</assetNumber>
-    <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
-    <originatorName>JPMorgan Chase Bank, National Association</originatorName>
-    <originationDate>06-28-2018</originationDate>
-    <originalLoanAmount>25000000.00000000</originalLoanAmount>
-    <originalTermLoanNumber>120</originalTermLoanNumber>
-    <maturityDate>07-01-2028</maturityDate>
-    <originalAmortizationTermNumber>0</originalAmortizationTermNumber>
-    <originalInterestRatePercentage>0.04700000</originalInterestRatePercentage>
-    <interestRateSecuritizationPercentage>0.04700000</interestRateSecuritizationPercentage>
-    <interestAccrualMethodCode>3</interestAccrualMethodCode>
-    <originalInterestRateTypeCode>1</originalInterestRateTypeCode>
-    <originalInterestOnlyTermNumber>120</originalInterestOnlyTermNumber>
-    <firstLoanPaymentDueDate>08-01-2018</firstLoanPaymentDueDate>
-    <underwritingIndicator>false</underwritingIndicator>
-    <paymentTypeCode>3</paymentTypeCode>
-    <periodicPrincipalAndInterestPaymentSecuritizationAmount>99276.62000000</periodicPrincipalAndInterestPaymentSecuritizationAmount>
-    <scheduledPrincipalBalanceSecuritizationAmount>25000000.00000000</scheduledPrincipalBalanceSecuritizationAmount>
-    <paymentFrequencyCode>1</paymentFrequencyCode>
-    <NumberPropertiesSecuritization>1</NumberPropertiesSecuritization>
-    <NumberProperties>1</NumberProperties>
-    <graceDaysAllowedNumber>0</graceDaysAllowedNumber>
-    <interestOnlyIndicator>false</interestOnlyIndicator>
-    <balloonIndicator>false</balloonIndicator>
-    <prepaymentPremiumIndicator>true</prepaymentPremiumIndicator>
-    <negativeAmortizationIndicator>false</negativeAmortizationIndicator>
-    <modifiedIndicator>false</modifiedIndicator>
-    <armMarginNumber>0</armMarginNumber>
-    <lifetimeRateCapPercentage>0.00000000</lifetimeRateCapPercentage>
-    <lifetimeRateFloorPercentage>0.00000000</lifetimeRateFloorPercentage>
-    <periodicRateIncreaseLimitPercentage>0.00000000</periodicRateIncreaseLimitPercentage>
-    <periodicRateDecreaseLimitPercentage>0.00000000</periodicRateDecreaseLimitPercentage>
-    <periodicPaymentAdjustmentMaximumAmount>0.00000000</periodicPaymentAdjustmentMaximumAmount>
-    <periodicPaymentAdjustmentMaximumPercent>0.00000000</periodicPaymentAdjustmentMaximumPercent>
-    <indexLookbackDaysNumber>0</indexLookbackDaysNumber>
-    <prepaymentLockOutEndDate>08-31-2020</prepaymentLockOutEndDate>
-    <yieldMaintenanceEndDate>04-30-2028</yieldMaintenanceEndDate>
-    <prepaymentPremiumsEndDate>04-30-2028</prepaymentPremiumsEndDate>
-    <maximumNegativeAmortizationAllowedPercentage>0.00000000</maximumNegativeAmortizationAllowedPercentage>
-    <maximumNegativeAmortizationAllowedAmount>0.00000000</maximumNegativeAmortizationAllowedAmount>
-    <negativeAmortizationDeferredInterestCapAmount>0.00000000</negativeAmortizationDeferredInterestCapAmount>
-    <deferredInterestCumulativeAmount>0.00000000</deferredInterestCumulativeAmount>
-    <deferredInterestCollectedAmount>0.00000000</deferredInterestCollectedAmount>
-    <property>
-      <propertyName>Overland Park Xchange</propertyName>
-      <propertyAddress>6800 West 115th Street</propertyAddress>
-      <propertyCity>Overland Park</propertyCity>
-      <propertyState>KS</propertyState>
-      <propertyZip>66211</propertyZip>
-      <propertyCounty>JOHNSON</propertyCounty>
-      <propertyTypeCode>OF</propertyTypeCode>
-      <netRentableSquareFeetNumber>733400</netRentableSquareFeetNumber>
-      <netRentableSquareFeetSecuritizationNumber>733400</netRentableSquareFeetSecuritizationNumber>
-      <unitsBedsRoomsNumber>0</unitsBedsRoomsNumber>
-      <unitsBedsRoomsSecuritizationNumber>0</unitsBedsRoomsSecuritizationNumber>
-      <yearBuiltNumber>1986</yearBuiltNumber>
-      <yearLastRenovated>2015</yearLastRenovated>
-      <valuationSecuritizationAmount>119700000.00000000</valuationSecuritizationAmount>
-      <valuationSecuritizationDate>06-13-2018</valuationSecuritizationDate>
-      <mostRecentValuationAmount>117700000.00000000</mostRecentValuationAmount>
-      <mostRecentValuationDate>06-13-2018</mostRecentValuationDate>
-      <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
-      <physicalOccupancySecuritizationPercentage>0.90100000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.61720000</mostRecentPhysicalOccupancyPercentage>
-      <propertyStatusCode>6</propertyStatusCode>
-      <DefeasedStatusCode>N</DefeasedStatusCode>
-      <largestTenant>Select Quote Insurance Services</largestTenant>
-      <squareFeetLargestTenantNumber>204367</squareFeetLargestTenantNumber>
-      <leaseExpirationLargestTenantDate>07-31-2031</leaseExpirationLargestTenantDate>
-      <secondLargestTenant>United Healthcare Service  Inc.</secondLargestTenant>
-      <squareFeetSecondLargestTenantNumber>149181</squareFeetSecondLargestTenantNumber>
-      <leaseExpirationSecondLargestTenantDate>12-31-2026</leaseExpirationSecondLargestTenantDate>
-      <thirdLargestTenant>Cboe Services Company</thirdLargestTenant>
-      <squareFeetThirdLargestTenantNumber>58832</squareFeetThirdLargestTenantNumber>
-      <leaseExpirationThirdLargestTenantDate>06-30-2035</leaseExpirationThirdLargestTenantDate>
-      <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
-      <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>4412513.00000000</mostRecentRevenueAmount>
-      <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>2087851.26000000</operatingExpensesAmount>
-      <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>2324661.74000000</mostRecentNetOperatingIncomeAmount>
-      <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>1971948.74000000</mostRecentNetCashFlowAmount>
-      <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
-      <mostRecentDebtServiceAmount>1853366.71000000</mostRecentDebtServiceAmount>
-      <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.25000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
-      <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.06000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
-      <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
-      <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
-    </property>
-    <assetAddedIndicator>false</assetAddedIndicator>
-    <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>25000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>97916.67000000</totalScheduledPrincipalInterestDueAmount>
-    <reportPeriodInterestRatePercentage>0.04700000</reportPeriodInterestRatePercentage>
-    <servicerTrusteeFeeRatePercentage>0.00011790</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>97916.67000000</scheduledInterestAmount>
-    <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
-    <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
-    <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>25000000.00000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>25000000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
-    <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
-    <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
-    <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
-    <totalTaxesInsuranceAdvancesOutstandingAmount>0.00000000</totalTaxesInsuranceAdvancesOutstandingAmount>
-    <otherExpensesAdvancedOutstandingAmount>0.00000000</otherExpensesAdvancedOutstandingAmount>
-    <armIndexRatePercentage>0.00000000</armIndexRatePercentage>
-    <nextInterestRatePercentage>0.00000000</nextInterestRatePercentage>
-    <primaryServicerName>KeyBank Real Estate Capital</primaryServicerName>
-    <assetSubjectDemandIndicator>false</assetSubjectDemandIndicator>
-    <repurchaseAmount>0.00000000</repurchaseAmount>
-    <realizedLossToTrustAmount>0.00000000</realizedLossToTrustAmount>
-    <prepaymentPremiumYieldMaintenanceReceivedAmount>0.00000000</prepaymentPremiumYieldMaintenanceReceivedAmount>
-    <postModificationInterestPercentage>0.00000000</postModificationInterestPercentage>
-    <postModificationPaymentAmount>0.00000000</postModificationPaymentAmount>
-    <postModificationAmortizationPeriodAmount>0.00000000</postModificationAmortizationPeriodAmount>
-  </assets>
-  <assets>
-    <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>36</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan Chase Bank, National Association</originatorName>
     <originationDate>09-26-2018</originationDate>
     <originalLoanAmount>9000000.00000000</originalLoanAmount>
@@ -4880,22 +4877,22 @@
       <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.05000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>9000000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>35940.00000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>37138.00000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04792000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>35940.00000000</scheduledInterestAmount>
+    <scheduledInterestAmount>37138.00000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>9000000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>9000000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -4922,8 +4919,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>37</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>09-14-2018</originationDate>
     <originalLoanAmount>9000000.00000000</originalLoanAmount>
@@ -4983,7 +4980,7 @@
       <mostRecentValuationDate>08-07-2018</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.97800000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.92980000</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.96930000</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
       <DefeasedStatusCode>N</DefeasedStatusCode>
       <squareFeetLargestTenantNumber>0</squareFeetLargestTenantNumber>
@@ -5007,22 +5004,22 @@
       <mostRecentDebtServiceCoverageNetCashFlowpercentage>2.27000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>12-31-2025</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>7773605.49000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>7757530.52000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>47486.81000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04849000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00040540</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>31411.84000000</scheduledInterestAmount>
+    <scheduledInterestAmount>32391.78000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>16074.97000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>15095.03000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>7757530.52000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>7757530.52000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>7742435.49000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>7742435.49000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -5043,8 +5040,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>38</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>10-22-2018</originationDate>
     <originalLoanAmount>8812000.00000000</originalLoanAmount>
@@ -5116,39 +5113,39 @@
       <squareFeetThirdLargestTenantNumber>15217</squareFeetThirdLargestTenantNumber>
       <leaseExpirationThirdLargestTenantDate>12-31-2029</leaseExpirationThirdLargestTenantDate>
       <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>648967.09000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>992677.30000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>228095.78000000</operatingExpensesAmount>
+      <operatingExpensesAmount>347685.71000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>420871.31000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>644991.59000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>398193.31000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>610974.59000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
-      <mostRecentDebtServiceAmount>295573.74000000</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceAmount>443360.61000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.42000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.45000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.35000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.38000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>7721294.93000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>7706521.09000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>49262.29000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05360000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>34488.45000000</scheduledInterestAmount>
+    <scheduledInterestAmount>35569.88000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>14773.84000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>13692.41000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>7706521.10000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>7706521.09000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>7692828.69000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>7692828.68000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -5169,8 +5166,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>39</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-27-2018</originationDate>
     <originalLoanAmount>8300000.00000000</originalLoanAmount>
@@ -5259,22 +5256,22 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>8300000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>35136.67000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>36307.89000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05080000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>35136.67000000</scheduledInterestAmount>
+    <scheduledInterestAmount>36307.89000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>8300000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>8300000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
     <totalTaxesInsuranceAdvancesOutstandingAmount>0.00000000</totalTaxesInsuranceAdvancesOutstandingAmount>
-    <otherExpensesAdvancedOutstandingAmount>10352.74000000</otherExpensesAdvancedOutstandingAmount>
+    <otherExpensesAdvancedOutstandingAmount>5602.74000000</otherExpensesAdvancedOutstandingAmount>
     <armIndexRatePercentage>0.00000000</armIndexRatePercentage>
     <nextInterestRatePercentage>0.00000000</nextInterestRatePercentage>
     <primaryServicerName>KeyBank Real Estate Capital</primaryServicerName>
@@ -5290,8 +5287,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>41</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>10-10-2018</originationDate>
     <originalLoanAmount>7600000.00000000</originalLoanAmount>
@@ -5384,23 +5381,23 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>7189274.47000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>7178899.79000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>42486.77000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05360000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00110540</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>32112.09000000</scheduledInterestAmount>
+    <scheduledInterestAmount>33134.61000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>10374.68000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>9352.16000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>7218001.34000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>7178899.79000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>7169547.63000000</reportPeriodEndScheduledLoanBalanceAmount>
     <paidThroughDate>06-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
-    <totalPrincipalInterestAdvancedOutstandingAmount>167444.90000000</totalPrincipalInterestAdvancedOutstandingAmount>
+    <totalPrincipalInterestAdvancedOutstandingAmount>209298.03000000</totalPrincipalInterestAdvancedOutstandingAmount>
     <totalTaxesInsuranceAdvancesOutstandingAmount>47175.21000000</totalTaxesInsuranceAdvancesOutstandingAmount>
-    <otherExpensesAdvancedOutstandingAmount>0.00000000</otherExpensesAdvancedOutstandingAmount>
+    <otherExpensesAdvancedOutstandingAmount>195.00000000</otherExpensesAdvancedOutstandingAmount>
     <paymentStatusLoanCode>3</paymentStatusLoanCode>
     <armIndexRatePercentage>0.00000000</armIndexRatePercentage>
     <nextInterestRatePercentage>0.00000000</nextInterestRatePercentage>
@@ -5419,8 +5416,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>42</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-20-2018</originationDate>
     <originalLoanAmount>7500000.00000000</originalLoanAmount>
@@ -5479,7 +5476,7 @@
       <mostRecentValuationDate>06-26-2018</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.87100000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.74950000</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.74050000</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
       <DefeasedStatusCode>N</DefeasedStatusCode>
       <squareFeetLargestTenantNumber>0</squareFeetLargestTenantNumber>
@@ -5524,7 +5521,7 @@
       <mostRecentValuationDate>06-26-2018</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.91000000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.78880000</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.85920000</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
       <DefeasedStatusCode>N</DefeasedStatusCode>
       <squareFeetLargestTenantNumber>0</squareFeetLargestTenantNumber>
@@ -5597,18 +5594,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>6533464.01000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>6520584.24000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>41137.00000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05190000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>28257.23000000</scheduledInterestAmount>
+    <scheduledInterestAmount>29141.58000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>12879.77000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>11995.42000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>6520584.24000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>6520584.24000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>6508588.82000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>6508588.82000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -5629,8 +5626,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>43</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-27-2018</originationDate>
     <originalLoanAmount>7000000.00000000</originalLoanAmount>
@@ -5719,18 +5716,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>6351596.53000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>6340584.34000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>38006.48000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05100000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>26994.29000000</scheduledInterestAmount>
+    <scheduledInterestAmount>27845.73000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>11012.19000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>10160.75000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>6340584.34000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>6340584.34000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>6330423.59000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>6330423.59000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -5751,8 +5748,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>44</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-21-2018</originationDate>
     <originalLoanAmount>6350000.00000000</originalLoanAmount>
@@ -5835,22 +5832,22 @@
       <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.35000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>N</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>10-01-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>6350000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>28522.08000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>29472.82000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05390000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>28522.08000000</scheduledInterestAmount>
+    <scheduledInterestAmount>29472.82000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>6350000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>6350000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -5871,8 +5868,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>45</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-21-2018</originationDate>
     <originalLoanAmount>5800000.00000000</originalLoanAmount>
@@ -5961,18 +5958,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>5549191.22000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>5541122.97000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>30958.66000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04950000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00043040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>22890.41000000</scheduledInterestAmount>
+    <scheduledInterestAmount>23619.04000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>8068.25000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>7339.62000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>5541122.97000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>5541122.97000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>5533783.35000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>5533783.35000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -5993,8 +5990,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>46</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>10-10-2018</originationDate>
     <originalLoanAmount>5000000.00000000</originalLoanAmount>
@@ -6063,39 +6060,39 @@
       <squareFeetSecondLargestTenantNumber>0</squareFeetSecondLargestTenantNumber>
       <squareFeetThirdLargestTenantNumber>0</squareFeetThirdLargestTenantNumber>
       <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>318051.06000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>481847.31000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
       <operatingExpensesAmount>0.00000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>318051.06000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>481847.31000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>296897.06000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>450116.31000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
-      <mostRecentDebtServiceAmount>166218.96000000</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceAmount>249328.44000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.91000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.93000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.79000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.81000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>4558145.61000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>4550498.29000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>27703.16000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05280000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>20055.84000000</scheduledInterestAmount>
+    <scheduledInterestAmount>20689.60000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>7647.32000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>7013.56000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>4550498.29000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>4550498.29000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>4543484.73000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>4543484.73000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -6116,8 +6113,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>47</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>09-26-2018</originationDate>
     <originalLoanAmount>4315000.00000000</originalLoanAmount>
@@ -6207,17 +6204,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>4315000.00000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>17198.87000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>17772.17000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04783000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>17198.87000000</scheduledInterestAmount>
+    <scheduledInterestAmount>17772.17000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>4315000.00000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>4315000.00000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -6238,8 +6235,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>48</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>10-04-2018</originationDate>
     <originalLoanAmount>4230000.00000000</originalLoanAmount>
@@ -6310,40 +6307,40 @@
       <thirdLargestTenant>Primos San Marcos</thirdLargestTenant>
       <squareFeetThirdLargestTenantNumber>1650</squareFeetThirdLargestTenantNumber>
       <leaseExpirationThirdLargestTenantDate>02-28-2030</leaseExpirationThirdLargestTenantDate>
-      <mostRecentFinancialsStartDate>01-01-2025</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>09-30-2025</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>519640.49000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>773611.03000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>189900.01000000</operatingExpensesAmount>
+      <operatingExpensesAmount>161419.95000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>329740.48000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>612191.08000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>313736.98000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>601522.08000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
-      <mostRecentDebtServiceAmount>211404.51000000</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceAmount>140936.34000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.56000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>4.34000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.48000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>4.27000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>3959978.33000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>3953978.84000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>23489.39000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05300000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00060540</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>17489.90000000</scheduledInterestAmount>
+    <scheduledInterestAmount>18045.52000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>5999.49000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>5443.87000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>3953978.84000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>3953978.84000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>3948534.97000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>3948534.97000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -6364,8 +6361,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>49</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>09-27-2018</originationDate>
     <originalLoanAmount>4000000.00000000</originalLoanAmount>
@@ -6454,18 +6451,18 @@
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>3682477.74000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>3676577.92000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>22418.80000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05383000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>16518.98000000</scheduledInterestAmount>
+    <scheduledInterestAmount>17042.27000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>5899.82000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>5376.53000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>3676577.92000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>3676577.92000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>3671201.39000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>3671201.39000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -6486,8 +6483,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>50</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Deutsche Bank AG, acting through its New York Branch</originatorName>
     <originationDate>09-18-2018</originationDate>
     <originalLoanAmount>2650000.00000000</originalLoanAmount>
@@ -6546,46 +6543,46 @@
       <mostRecentValuationDate>06-06-2018</mostRecentValuationDate>
       <mostRecentValuationSourceCode>MAI</mostRecentValuationSourceCode>
       <physicalOccupancySecuritizationPercentage>0.92300000</physicalOccupancySecuritizationPercentage>
-      <mostRecentPhysicalOccupancyPercentage>0.69230000</mostRecentPhysicalOccupancyPercentage>
+      <mostRecentPhysicalOccupancyPercentage>0.84620000</mostRecentPhysicalOccupancyPercentage>
       <propertyStatusCode>6</propertyStatusCode>
       <DefeasedStatusCode>N</DefeasedStatusCode>
       <squareFeetLargestTenantNumber>0</squareFeetLargestTenantNumber>
       <squareFeetSecondLargestTenantNumber>0</squareFeetSecondLargestTenantNumber>
       <squareFeetThirdLargestTenantNumber>0</squareFeetThirdLargestTenantNumber>
-      <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsStartDate>01-01-2025</mostRecentFinancialsStartDate>
+      <mostRecentFinancialsEndDate>12-31-2025</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>281011.00000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>589413.00000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
-      <operatingExpensesAmount>132056.99000000</operatingExpensesAmount>
+      <operatingExpensesAmount>311209.93000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>148954.01000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>278203.07000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>140354.51000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>261004.07000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
-      <mostRecentDebtServiceAmount>85938.66000000</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceAmount>171877.32000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.73000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
+      <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.62000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
-      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.63000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
+      <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.52000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
       <mostRecentAnnualLeaseRolloverReviewDate>09-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>2450125.10000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>2446133.35000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>14323.11000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05060000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00053040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>10331.36000000</scheduledInterestAmount>
+    <scheduledInterestAmount>10658.35000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>3991.75000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>3664.76000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>2446133.35000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>2446133.35000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>2442468.59000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>2442468.59000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -6606,8 +6603,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>51</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>Citi Real Estate Funding Inc.</originatorName>
     <originationDate>09-28-2018</originationDate>
     <originalLoanAmount>2600000.00000000</originalLoanAmount>
@@ -6675,39 +6672,39 @@
       <squareFeetSecondLargestTenantNumber>0</squareFeetSecondLargestTenantNumber>
       <squareFeetThirdLargestTenantNumber>0</squareFeetThirdLargestTenantNumber>
       <mostRecentFinancialsStartDate>01-01-2026</mostRecentFinancialsStartDate>
-      <mostRecentFinancialsEndDate>06-30-2026</mostRecentFinancialsEndDate>
+      <mostRecentFinancialsEndDate>09-30-2026</mostRecentFinancialsEndDate>
       <revenueSecuritizationAmount>0.00000000</revenueSecuritizationAmount>
-      <mostRecentRevenueAmount>123199.98000000</mostRecentRevenueAmount>
+      <mostRecentRevenueAmount>184799.97000000</mostRecentRevenueAmount>
       <operatingExpensesSecuritizationAmount>0.00000000</operatingExpensesSecuritizationAmount>
       <operatingExpensesAmount>0.00000000</operatingExpensesAmount>
       <netOperatingIncomeSecuritizationAmount>0.00000000</netOperatingIncomeSecuritizationAmount>
-      <mostRecentNetOperatingIncomeAmount>123199.98000000</mostRecentNetOperatingIncomeAmount>
+      <mostRecentNetOperatingIncomeAmount>184799.97000000</mostRecentNetOperatingIncomeAmount>
       <netCashFlowFlowSecuritizationAmount>0.00000000</netCashFlowFlowSecuritizationAmount>
-      <mostRecentNetCashFlowAmount>122156.98000000</mostRecentNetCashFlowAmount>
+      <mostRecentNetCashFlowAmount>183235.47000000</mostRecentNetCashFlowAmount>
       <netOperatingIncomeNetCashFlowSecuritizationCode>UW</netOperatingIncomeNetCashFlowSecuritizationCode>
-      <mostRecentDebtServiceAmount>86918.40000000</mostRecentDebtServiceAmount>
+      <mostRecentDebtServiceAmount>130377.60000000</mostRecentDebtServiceAmount>
       <debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>0.00000000</debtServiceCoverageNetOperatingIncomeSecuritizationPercentage>
       <mostRecentDebtServiceCoverageNetOperatingIncomePercentage>1.42000000</mostRecentDebtServiceCoverageNetOperatingIncomePercentage>
       <debtServiceCoverageNetCashFlowSecuritizationPercentage>0.00000000</debtServiceCoverageNetCashFlowSecuritizationPercentage>
       <mostRecentDebtServiceCoverageNetCashFlowpercentage>1.41000000</mostRecentDebtServiceCoverageNetCashFlowpercentage>
       <debtServiceCoverageSecuritizationCode>F</debtServiceCoverageSecuritizationCode>
       <mostRecentDebtServiceCoverageCode>F</mostRecentDebtServiceCoverageCode>
-      <mostRecentAnnualLeaseRolloverReviewDate>06-30-2026</mostRecentAnnualLeaseRolloverReviewDate>
+      <mostRecentAnnualLeaseRolloverReviewDate>10-15-2026</mostRecentAnnualLeaseRolloverReviewDate>
     </property>
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
-    <reportPeriodBeginningScheduleLoanBalanceAmount>2322298.26000000</reportPeriodBeginningScheduleLoanBalanceAmount>
+    <reportPeriodBeginningScheduleLoanBalanceAmount>2318126.73000000</reportPeriodBeginningScheduleLoanBalanceAmount>
     <totalScheduledPrincipalInterestDueAmount>14486.40000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.05330000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>10314.87000000</scheduledInterestAmount>
+    <scheduledInterestAmount>10639.56000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
-    <scheduledPrincipalAmount>4171.53000000</scheduledPrincipalAmount>
+    <scheduledPrincipalAmount>3846.84000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
-    <reportPeriodEndActualBalanceAmount>2318126.73000000</reportPeriodEndActualBalanceAmount>
-    <reportPeriodEndScheduledLoanBalanceAmount>2318126.73000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-06-2026</paidThroughDate>
+    <reportPeriodEndActualBalanceAmount>2314279.89000000</reportPeriodEndActualBalanceAmount>
+    <reportPeriodEndScheduledLoanBalanceAmount>2314279.89000000</reportPeriodEndScheduledLoanBalanceAmount>
+    <paidThroughDate>11-06-2026</paidThroughDate>
     <servicingAdvanceMethodCode>2</servicingAdvanceMethodCode>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
@@ -6728,8 +6725,8 @@
     <assetTypeNumber>Prospectus Loan ID</assetTypeNumber>
     <assetNumber>21B</assetNumber>
     <GroupID>1</GroupID>
-    <reportingPeriodBeginningDate>09-12-2026</reportingPeriodBeginningDate>
-    <reportingPeriodEndDate>10-13-2026</reportingPeriodEndDate>
+    <reportingPeriodBeginningDate>10-14-2026</reportingPeriodBeginningDate>
+    <reportingPeriodEndDate>11-12-2026</reportingPeriodEndDate>
     <originatorName>JPMorgan</originatorName>
     <originalLoanAmount>0.00000000</originalLoanAmount>
     <originalTermLoanNumber>0</originalTermLoanNumber>
@@ -6796,17 +6793,17 @@
     <assetAddedIndicator>false</assetAddedIndicator>
     <reportPeriodModificationIndicator>false</reportPeriodModificationIndicator>
     <reportPeriodBeginningScheduleLoanBalanceAmount>3113524.28000000</reportPeriodBeginningScheduleLoanBalanceAmount>
-    <totalScheduledPrincipalInterestDueAmount>12887.40000000</totalScheduledPrincipalInterestDueAmount>
+    <totalScheduledPrincipalInterestDueAmount>13316.98000000</totalScheduledPrincipalInterestDueAmount>
     <reportPeriodInterestRatePercentage>0.04967000</reportPeriodInterestRatePercentage>
     <servicerTrusteeFeeRatePercentage>0.00013040</servicerTrusteeFeeRatePercentage>
-    <scheduledInterestAmount>12887.40000000</scheduledInterestAmount>
+    <scheduledInterestAmount>13316.98000000</scheduledInterestAmount>
     <otherInterestAdjustmentAmount>0.00000000</otherInterestAdjustmentAmount>
     <scheduledPrincipalAmount>0.00000000</scheduledPrincipalAmount>
     <unscheduledPrincipalCollectedAmount>0.00000000</unscheduledPrincipalCollectedAmount>
     <otherPrincipalAdjustmentAmount>0.00000000</otherPrincipalAdjustmentAmount>
     <reportPeriodEndActualBalanceAmount>3113524.28000000</reportPeriodEndActualBalanceAmount>
     <reportPeriodEndScheduledLoanBalanceAmount>3113524.28000000</reportPeriodEndScheduledLoanBalanceAmount>
-    <paidThroughDate>10-01-2026</paidThroughDate>
+    <paidThroughDate>11-01-2026</paidThroughDate>
     <nonRecoverabilityIndicator>false</nonRecoverabilityIndicator>
     <totalPrincipalInterestAdvancedOutstandingAmount>0.00000000</totalPrincipalInterestAdvancedOutstandingAmount>
     <totalTaxesInsuranceAdvancesOutstandingAmount>0.00000000</totalTaxesInsuranceAdvancesOutstandingAmount>
