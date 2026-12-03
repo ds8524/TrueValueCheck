@@ -1,0 +1,46 @@
+document_id,verdict,sale_group,confidence,reason
+2022062100414001,market,2022-06 Manhattan portfolio,high,"Six buildings from three unrelated-looking sellers to one buyer on one day. A portfolio purchase; the per-building prices are an allocation, so it counts as one sale."
+2022062100414002,market,2022-06 Manhattan portfolio,high,"Six buildings from three unrelated-looking sellers to one buyer on one day. A portfolio purchase; the per-building prices are an allocation, so it counts as one sale."
+2022062100414003,market,2022-06 Manhattan portfolio,high,"Six buildings from three unrelated-looking sellers to one buyer on one day. A portfolio purchase; the per-building prices are an allocation, so it counts as one sale."
+2022062100414004,market,2022-06 Manhattan portfolio,high,"Six buildings from three unrelated-looking sellers to one buyer on one day. A portfolio purchase; the per-building prices are an allocation, so it counts as one sale."
+2022062100414005,market,2022-06 Manhattan portfolio,high,"Six buildings from three unrelated-looking sellers to one buyer on one day. A portfolio purchase; the per-building prices are an allocation, so it counts as one sale."
+2022062100414006,market,2022-06 Manhattan portfolio,high,"Six buildings from three unrelated-looking sellers to one buyer on one day. A portfolio purchase; the per-building prices are an allocation, so it counts as one sale."
+2022091200330001,exclude,,medium,"Only a 95% interest changed hands, and the price is a computed figure (11.5M divided by 1.3). Reads as an ownership restructuring, not a market sale."
+2022091200930001,exclude,,medium,Seller and buyer names are nearly identical (273 Leonard LLC to 273 Leonard Street LLC) and the price is a computed figure (10M divided by 1.3) that lands on the appraisal. Reads as a transfer between related companies.
+2022091400057001,exclude,,low,"Same day, same neighbourhood and same naming pattern as two transfers that look related-party. The evidence is indirect, so this is a cautious exclusion."
+2022111400905001,exclude,,medium,Four buildings each priced at exactly 98.55% of their appraised value. Prices set by formula from the appraisal cannot test the appraisal.
+2022111500202001,exclude,,medium,Four buildings each priced at exactly 98.55% of their appraised value. Prices set by formula from the appraisal cannot test the appraisal.
+2022111500536001,exclude,,medium,Four buildings each priced at exactly 98.55% of their appraised value. Prices set by formula from the appraisal cannot test the appraisal.
+2022111600198001,exclude,,medium,Four buildings each priced at exactly 98.55% of their appraised value. Prices set by formula from the appraisal cannot test the appraisal.
+2023060900552001,exclude,,medium,"Seller and buyer are family living trusts and the price is half the appraisal. A CMBS borrower is almost always a company, so this deed is probably for a different property than the loan collateral."
+2023070300407001,exclude,,medium,"The party names refer to 502 East 81st Street, not the loan property, and the deed covers two lots. Probably an address mismatch."
+2023091200078001,market,2023-09 413 South 5th Street,high,"Unrelated-looking seller and buyer, full interest, one lot."
+2024011900633001,market,2024-01 506 East 6th Street,high,"Three co-owner companies sold to one unrelated-looking buyer, full interest."
+2024063000048001,market,2024-06 43 West 27th Street,high,"Sold to an unrelated overseas company, full interest."
+2024122600950001,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950002,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950003,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950004,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950005,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950006,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950007,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950008,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950009,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950010,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950011,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950012,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2024122600950013,market,2024-12 Chelsea portfolio,high,"Thirteen buildings, each sold by its own owner companies to a matching set of new buyer companies with a common prefix. A portfolio purchase; counts as one sale."
+2025070300382001,market,2025-06 Maspeth and Humboldt portfolio,high,Three buildings from one seller group to one buyer group on one day. A portfolio purchase; counts as one sale.
+2025070700297001,market,2025-06 Maspeth and Humboldt portfolio,high,Three buildings from one seller group to one buyer group on one day. A portfolio purchase; counts as one sale.
+2025070700401001,market,2025-06 Maspeth and Humboldt portfolio,high,Three buildings from one seller group to one buyer group on one day. A portfolio purchase; counts as one sale.
+2025101300122001,market,2025-09 364 Lincoln Place,medium,"Seller and buyer are both single-purpose companies named for the address, which is common and does not show a relationship. The price is 22% under the appraisal, so it was not set from it."
+2026021200986001,exclude,,medium,Price is 18% of the appraisal and the property spans several lots (446-450). The deed most likely covers only part of the collateral.
+2026031500024001,market,2026-02 Brooklyn portfolio,medium,"Five buildings from one loan pool sold on one day to different buyer companies at varied discounts. Treated as one sale. Two buyer names resemble the seller names, so this is less certain."
+2026032000308001,market,2026-02 Brooklyn portfolio,medium,"Five buildings from one loan pool sold on one day to different buyer companies at varied discounts. Treated as one sale. Two buyer names resemble the seller names, so this is less certain."
+2026032200005001,market,2026-02 Brooklyn portfolio,medium,"Five buildings from one loan pool sold on one day to different buyer companies at varied discounts. Treated as one sale. Two buyer names resemble the seller names, so this is less certain."
+2026032200008001,market,2026-02 Brooklyn portfolio,medium,"Five buildings from one loan pool sold on one day to different buyer companies at varied discounts. Treated as one sale. Two buyer names resemble the seller names, so this is less certain."
+2026032200011001,market,2026-02 Brooklyn portfolio,medium,"Five buildings from one loan pool sold on one day to different buyer companies at varied discounts. Treated as one sale. Two buyer names resemble the seller names, so this is less certain."
+2026030300598001,exclude,,high,A 79% interest moved between numbered sister companies (92nd Street 1-4 LLC to 92nd Street 4 and 6 LLC). An internal transfer.
+2026062400264001,market,2026-06 65 Ainslie Street,high,Unrelated-looking seller; three co-buyer companies; full interest.
+2026081700752001,exclude,,low,"Price is 30% of an appraisal less than three years old, with nothing in the names to suggest distress. The deed may convey a different interest than the one appraised. A cautious exclusion."
+2026100600923001,market,2026-10 1672 Third Avenue,high,"Sold to an unrelated overseas company, full interest."

@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>True Value Check</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* One page, two views: Overview (the case) and Tool (the loans). Each view keeps its own scoped styles; the bar at the top switches between them. */
+:root{--nav-bg:#13201e;--nav-ink:#f3f5f4;--nav-muted:#a9b9b5;--nav-on:#5fcdc0;--page:#f3f5f4}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--page:#0f1716;color-scheme:dark}}
+:root[data-theme="dark"]{--page:#0f1716;color-scheme:dark}
+html,body{margin:0}
+body{background:var(--page)}
+.topnav{background:var(--nav-bg);color:var(--nav-ink);font-family:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:10px 16px}
+.topnav .brand{font-family:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;font-weight:800;font-size:1.05rem;margin-right:auto}
+.topnav a{color:var(--nav-muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 12px;border-radius:999px;border:1px solid transparent}
+.topnav a[aria-current="page"]{color:var(--nav-bg);background:var(--nav-on)}
+.topnav a:focus-visible{outline:2px solid var(--nav-on);outline-offset:2px}
+.view[hidden]{display:none}
+#overview{--bg:#f3f5f4; --surface:#ffffff; --ink:#13201e; --muted:#586a66; --line:#d3dbd8; --tick:#c3cdca;
+  --accent:#0b6a63; --warn:#b06a00; --crit:#b3261e;
+  --display:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif; --body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #overview{--bg:#0f1716; --surface:#172220; --ink:#e7efed; --muted:#94a6a2; --line:#2a3936; --tick:#34443f;
+  --accent:#5fcdc0; --warn:#f2b254; --crit:#f2867e; color-scheme:dark;}}
+:root[data-theme="dark"] #overview{--bg:#0f1716; --surface:#172220; --ink:#e7efed; --muted:#94a6a2; --line:#2a3936; --tick:#34443f;
+  --accent:#5fcdc0; --warn:#f2b254; --crit:#f2867e; color-scheme:dark;}
+#overview *{box-sizing:border-box}
+#overview{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+#overview .wrap{max-width:760px;margin:0 auto;padding:28px 18px 64px;display:flex;flex-direction:column;gap:56px}
+#overview section{display:flex;flex-direction:column;gap:16px}
+#overview h1{font-family:var(--display);font-weight:800;font-size:clamp(2.1rem,8.2vw,3.7rem);line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+#overview h2{font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,5vw,2rem);line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
+#overview h3{font-family:var(--body);font-weight:600;font-size:1rem;margin:0}
+#overview p{margin:0;max-width:64ch}
+#overview .kicker{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+#overview .lede{font-size:1.13rem;color:var(--muted)}
+#overview .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+#overview a{color:var(--accent)}
+#overview .cta{display:inline-block;align-self:flex-start;font-weight:600;text-decoration:none;color:var(--bg);background:var(--ink);padding:12px 18px;border-radius:6px}
+#overview .cta:focus-visible,#overview button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#overview .tapebox{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:14px}
+#overview .seg{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:22px;padding:3px;align-self:flex-start;gap:2px;max-width:100%}
+#overview .seg button{font:inherit;font-size:.88rem;font-weight:600;color:var(--muted);background:none;border:0;border-radius:999px;padding:7px 11px;cursor:pointer}
+#overview .seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+#overview .tape{display:grid;grid-template-columns:repeat(auto-fill,minmax(9px,1fr));gap:3px}
+#overview .tape i{display:block;height:26px;border-radius:2px;background:var(--tick);transition:background-color .35s ease}
+#overview .tape i.w{background:var(--warn)}
+#overview .tape i.c{background:var(--crit)}
+@media (prefers-reduced-motion: reduce){#overview .tape i{transition:none}}
+#overview .readout{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline}
+#overview .readout b{font-family:var(--display);font-weight:800;font-size:2.2rem;line-height:1}
+#overview .key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.82rem;color:var(--muted)}
+#overview .key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--tick);vertical-align:-1px}
+#overview .key .kw::before{background:var(--warn)}
+#overview .key .kc::before{background:var(--crit)}
+#overview .facts{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--line)}
+@media(min-width:600px){#overview .facts{grid-template-columns:repeat(3,1fr)}}
+#overview .facts div{padding:14px 14px 14px 0;border-bottom:1px solid var(--line)}
+#overview .facts b{display:block;font-family:var(--display);font-weight:800;font-size:1.9rem;line-height:1.1}
+#overview .facts span{color:var(--muted);font-size:.9rem}
+#overview .formula{font-family:var(--mono);font-size:.92rem;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:12px 14px;overflow-x:auto}
+#overview ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+#overview ol.steps li{display:grid;grid-template-columns:2.2rem 1fr;gap:4px 8px;padding:14px 0;border-bottom:1px solid var(--line)}
+#overview ol.steps li>span{font-family:var(--mono);color:var(--accent)}
+#overview ol.steps p{grid-column:2;color:var(--muted)}
+#overview .chartbox{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:12px}
+#overview svg{display:block;width:100%;height:auto}
+#overview svg text{font-family:var(--mono);font-size:10.5px;fill:var(--muted)}
+#overview .tablewrap{overflow-x:auto}
+#overview table{border-collapse:collapse;width:100%;font-size:.93rem}
+#overview th,#overview td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--line)}
+#overview th{color:var(--muted);font-weight:600;font-size:.82rem}
+#overview td.r,#overview th.r{text-align:right}
+#overview ul{margin:0;padding-left:20px;max-width:64ch}
+#overview li{margin-bottom:8px}
+#overview footer{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.88rem;display:flex;flex-direction:column;gap:8px}
+#tool{--bg:#f3f5f6; --surface:#ffffff; --ink:#16242b; --muted:#5d6e76; --line:#d7dee1;
+  --accent:#0c6b6f; --warn:#a86400; --warn-bg:#fbefd9; --crit:#b02a2a; --crit-bg:#f9e1df; --ok:#2f6f45; --ok-bg:#e2f1e6;
+  --display:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif; --body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #tool{--bg:#10191d; --surface:#18252b; --ink:#e6eef0; --muted:#93a5ac; --line:#2c3d44;
+  --accent:#5cc4c2; --warn:#f0b65a; --warn-bg:#3b2e14; --crit:#f08a82; --crit-bg:#43201e; --ok:#7fcb97; --ok-bg:#1b3524; color-scheme:dark;}}
+:root[data-theme="dark"] #tool{--bg:#10191d; --surface:#18252b; --ink:#e6eef0; --muted:#93a5ac; --line:#2c3d44;
+  --accent:#5cc4c2; --warn:#f0b65a; --warn-bg:#3b2e14; --crit:#f08a82; --crit-bg:#43201e; --ok:#7fcb97; --ok-bg:#1b3524; color-scheme:dark;}
+#tool *{box-sizing:border-box}
+#tool{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45}
+#tool .wrap{max-width:860px;margin:0 auto;padding:24px 16px 56px;display:flex;flex-direction:column;gap:24px}
+#tool h1{font-family:var(--display);font-weight:700;font-size:1.75rem;margin:0;text-wrap:balance}
+#tool h2{font-family:var(--display);font-weight:700;font-size:1.15rem;margin:0 0 8px;text-wrap:balance}
+#tool p{margin:0;max-width:65ch}
+#tool .lede{color:var(--muted);margin-top:6px}
+#tool .num{font-variant-numeric:tabular-nums}
+#tool .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+#tool .tile{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+#tool .tile b{display:block;font-family:var(--display);font-size:1.5rem;font-weight:700}
+#tool .tile span{color:var(--muted);font-size:.85rem}
+#tool .panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px}
+#tool .controls{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:620px){#tool .controls{grid-template-columns:1fr 2fr}}
+#tool label{display:block;font-weight:600;font-size:.9rem;margin-bottom:6px}
+#tool input[type=search]{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 10px}
+#tool select{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 10px}
+#tool input[type=range]{width:100%;accent-color:var(--accent)}
+#tool select:focus-visible,#tool input:focus-visible,#tool button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#tool .hint{color:var(--muted);font-size:.85rem;margin-top:4px}
+#tool .counts{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:.95rem}
+#tool .counts b{font-family:var(--display)}
+#tool .list{display:flex;flex-direction:column;gap:8px}
+#tool .row{background:var(--surface);border:1px solid var(--line);border-radius:8px}
+#tool .row>button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:1fr auto;gap:4px 12px;width:100%;padding:12px 14px;cursor:pointer}
+#tool .row>button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+#tool .nm{font-weight:600}
+#tool .sub{color:var(--muted);font-size:.85rem}
+#tool .ltv{text-align:right;white-space:nowrap}
+#tool .pill{display:inline-block;border-radius:999px;padding:2px 9px;font-weight:600;font-size:.9rem}
+#tool .p-ok{background:var(--ok-bg);color:var(--ok)}
+#tool .p-warn{background:var(--warn-bg);color:var(--warn)}
+#tool .p-crit{background:var(--crit-bg);color:var(--crit)}
+#tool .detail{display:none;padding:0 14px 14px;border-top:1px solid var(--line)}
+#tool .row.open .detail{display:block}
+#tool .src{font-size:.8rem;color:var(--muted)}
+#tool .src a{color:var(--accent)}
+#tool dd{max-width:62%}
+#tool .next-h{font-weight:600;font-size:.92rem;margin-top:14px}
+#tool .next{margin:6px 0 0;padding-left:18px;font-size:.92rem;max-width:none}
+#tool .next a{color:var(--accent);font-weight:600}
+#tool .how h3{font-family:var(--body);font-size:.95rem;font-weight:600;margin:14px 0 8px}
+#tool .flow{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:700px){#tool .flow{grid-template-columns:repeat(4,1fr)}}
+#tool .step{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:.9rem}
+#tool .step .sn{font-family:var(--display);font-weight:700;color:var(--accent);font-size:.8rem;display:block;margin-bottom:2px}
+#tool .step b{font-family:var(--display);font-size:1.15rem;display:block}
+#tool dl{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin:12px 0 0;font-size:.92rem}
+#tool dt{color:var(--muted)}
+#tool dd{margin:0;text-align:right}
+#tool .more{font:inherit;font-weight:600;color:var(--accent);background:none;border:1px solid var(--line);border-radius:6px;padding:10px;cursor:pointer}
+#tool .tablewrap{overflow-x:auto}
+#tool table{border-collapse:collapse;width:100%;font-size:.92rem}
+#tool th,#tool td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+#tool th{color:var(--muted);font-weight:600;font-size:.82rem}
+#tool td.r,#tool th.r{text-align:right}
+#tool .neg{color:var(--crit);font-weight:600}
+#tool .pos{color:var(--ok);font-weight:600}
+#tool ul{margin:8px 0 0;padding-left:20px;max-width:65ch}
+#tool li{margin-bottom:6px}
+#tool .tag{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Views"><span class="brand">True Value Check</span><a href="#overview" id="nav-overview">Overview</a><a href="#tool" id="nav-tool">The tool</a></nav>
+<div id="overview" class="view"><main class="wrap">
+
+<section aria-label="Introduction">
+  <span class="kicker">True Value Check · NYC multifamily CMBS</span>
+  <h1>Half of these appraisals are over three years old. The loans still report the old value.</h1>
+  <p class="lede">True Value Check re-marks the value and LTV of New York City apartment loans in CMBS, using public sales records. Each mark below is one of __NLOANS__ real loans.</p>
+  <div class="tapebox">
+    <div class="seg" role="group" aria-label="LTV basis">
+      <button type="button" id="b-rep" aria-pressed="false">As reported</button>
+      <button type="button" id="b-re" aria-pressed="true">Re-marked</button>
+    </div>
+    <div class="tape" id="tape" aria-hidden="true"></div>
+    <div class="readout"><span><b class="mono" id="n80">38</b></span><span id="rtxt">of 281 loans are at 80% LTV or higher once re-marked, and 17 are above 100%.</span></div>
+    <div class="key"><span>Under 80% LTV</span><span class="kw">80% to 100%</span><span class="kc">Above 100%</span></div>
+  </div>
+  <a class="cta" href="#tool">Open the tool</a>
+</section>
+
+<section aria-label="The problem">
+  <span class="kicker">The problem</span>
+  <h2>LTV is only as current as the appraisal behind it</h2>
+  <p>A CMBS loan reports its loan-to-value against an appraisal, usually the one done when the loan was made. Nobody is required to update it until the loan is in trouble.</p>
+  <div class="facts">
+    <div><b class="mono">__MEDAGE__ yrs</b><span>median age of the latest appraisal across __NPROPS__ NYC apartment properties</span></div>
+    <div><b class="mono">__OLD3__%</b><span>were appraised more than three years ago</span></div>
+    <div><b class="mono">__NEW1__%</b><span>were appraised in the last twelve months</span></div>
+  </div>
+  <p>Value is income divided by a cap rate, so value moves when the market's cap rate moves, even if the building's income holds. A building appraised at a 4.5% cap in a market now at 6% has lost a quarter of its value. Its reported 65% LTV is really about 87%.</p>
+  <p>In New York the gap has a specific cause. The 2019 rent law capped how fast rents can rise in rent-stabilized apartments. Prices for older stabilized buildings fell sharply. Market-rate buildings in the same boroughs did not.</p>
+  <div class="chartbox">
+    <h3>Price per unit, pre-1974 apartment buildings, 2019 = 100</h3>
+    <div class="seg" role="group" aria-label="Borough" id="boros"></div>
+    <svg id="chart" viewBox="0 0 360 250" role="img" aria-label="Line chart of the price index for fully stabilized and market-rate buildings"></svg>
+    <p class="mono" style="font-size:.82rem;color:var(--muted)" id="cnote"></p>
+  </div>
+</section>
+
+<section aria-label="The user">
+  <span class="kicker">The user</span>
+  <h2>A credit analyst who has to re-mark these loans by hand</h2>
+  <p>The user is an analyst at a B-piece buyer, a special servicer or a debt fund who watches NYC multifamily CMBS loans. Their job is to know which loans are riskier than the reporting shows.</p>
+  <p>Today that means opening the loan file, looking up recent sales, choosing a cap rate and redoing the LTV, one building at a time. It takes hours per loan, so most loans never get checked. The analyst loses time on the loans they review and money on the ones they don't.</p>
+</section>
+
+<section aria-label="The solution">
+  <span class="kicker">The solution</span>
+  <h2>Re-mark every loan against what buildings have sold for</h2>
+  <ol class="steps">
+    <li><span>01</span><h3>Read the loan files</h3><p>Loan-level data for 321 CMBS trusts comes from public SEC filings. Each NYC property is matched to its city tax lot.</p></li>
+    <li><span>02</span><h3>Measure the market</h3><p>A price-per-unit index is built from about __NSALES__ recorded apartment building sales since 2017. It holds neighborhood, building size and elevator or walk-up constant, and it moves with each building's rent-stabilized unit count.</p></li>
+    <li><span>03</span><h3>Re-mark and rank</h3><p>Each appraisal is moved by how its part of the market has changed since the appraisal year. Loans are ranked by the gap between reported and re-marked LTV.</p></li>
+  </ol>
+  <div class="formula">re-marked value = appraised value × (index today ÷ index in the appraisal year)</div>
+  <p><b>Where AI does the work.</b> Not every recorded deed is a real sale. An AI model reads the buyer and seller names, the price and the share transferred on each deed, and sets aside transfers between related companies, partial interests and prices set by formula. It kept __BN__ of __NCAND__ candidate deeds, and the tool lists every one it left out with the reason.</p>
+</section>
+
+<section aria-label="The evidence">
+  <span class="kicker">The evidence</span>
+  <h2>Tested on buildings that later sold</h2>
+  <p>__BN__ CMBS apartment buildings sold in __EN__ market sales more than a year after their appraisal. For each, the index estimate and the stale appraisal were compared with the actual sale price.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Measure</th><th class="r">Stale appraisal</th><th class="r">Index estimate</th></tr></thead>
+    <tbody>
+      <tr><td>Median miss, by building</td><td class="r mono">__BAPPR__%</td><td class="r mono">__BIDX__%</td></tr>
+      <tr><td>Median miss, by sale</td><td class="r mono">__EAPPR__%</td><td class="r mono">__EIDX__%</td></tr>
+      <tr><td>Closer to the sale price, by sale</td><td class="r mono">__EAC__ of __EN__</td><td class="r mono">__ECL__ of __EN__</td></tr>
+    </tbody>
+  </table></div>
+  <p>Applied to today's loans, the filings show __REP80__ at 80% LTV or higher. Re-marked, __RE80__ are, and __STAB80__ of those are older buildings that are mostly rent-stabilized.</p>
+</section>
+
+<section aria-label="Limits">
+  <span class="kicker">Limits</span>
+  <h2>What this does not show yet</h2>
+  <ul>
+    <li><b>The test is small.</b> __EN__ sales, and one __BIG__-building portfolio accounts for __BIG__ of the __BN__ buildings.</li>
+    <li><b>The AI screen is a judgment.</b> It reads deed names and prices, not the deed documents. Several exclusions removed cases where the appraisal looked accurate, which helps the index in the comparison.</li>
+    <li><b>Newer buildings are the weak spot.</b> For buildings from 1974 or later there are fewer sales, and the index overshot the two newest test sales by about 30%.</li>
+    <li><b>Split loans are left out.</b> LTV is shown only for single-property whole loans, because a filing shows one trust's piece of a larger loan.</li>
+    <li><b>Stabilized unit counts end in 2024.</b> They come from a public compilation of city tax bills.</li>
+  </ul>
+</section>
+
+<footer>
+  <span>Sources: SEC EDGAR Form ABS-EE filings · NYC Department of Finance sales files · ACRIS deeds · PLUTO · city tax bill stabilization counts compiled by JustFix and taxbills.nyc. All public, with no login or purchase.</span>
+  <span>Team: Danil Singh and Cris Loleng.</span>
+  <span>Figures as of __ASOF__. A student project. Nothing here is investment advice.</span>
+</footer>
+</main></div>
+<div id="tool" class="view" hidden><main class="wrap">
+<header>
+  <span class="tag">Proof of concept, NYC multifamily CMBS</span>
+  <h1>True Value Check</h1>
+  <p class="lede">Re-marks the value and LTV of New York City apartment loans whose appraisals have gone stale, using a price index built from __NSALES__ recorded building sales and each building's rent-stabilized unit count.</p>
+  <p class="sub" style="margin-top:10px"><a href="#overview" style="color:var(--accent);font-weight:600">About this project</a></p>
+</header>
+
+<section aria-label="Summary">
+  <div class="tiles">
+    <div class="tile"><b class="num">__NPROPS__</b><span>NYC apartment properties in public CMBS filings</span></div>
+    <div class="tile"><b class="num">__MEDAGE__ yrs</b><span>median age of the latest appraisal</span></div>
+    <div class="tile"><b class="num">__REP80__ to __RE80__</b><span>loans at 80%+ LTV, reported vs re-marked</span></div>
+    <div class="tile"><b class="num">__BIDX__% vs __BAPPR__%</b><span>median miss on sold buildings: index vs stale appraisal</span></div>
+  </div>
+</section>
+
+<section class="panel" aria-label="Controls">
+  <div class="controls">
+    <div>
+      <label for="seg">Building group</label>
+      <select id="seg"></select>
+      <label for="mat" style="margin-top:14px">Loan matures</label>
+      <select id="mat"><option value="0">Any time</option><option value="12">In the next 12 months</option><option value="24">In the next 24 months</option></select>
+      <label for="lsize" style="margin-top:14px">Loan size</label>
+      <select id="lsize"><option value="0-1e12">Any size</option><option value="0-5e6">Under $5M</option><option value="5e6-10e6">$5M to $10M</option><option value="10e6-25e6">$10M to $25M</option><option value="25e6-1e12">Over $25M</option></select>
+      <label for="usize" style="margin-top:14px">Building size</label>
+      <select id="usize"><option value="0-1e9">Any size</option><option value="0-20">Under 20 units</option><option value="20-50">20 to 49 units</option><option value="50-100">50 to 99 units</option><option value="100-1e9">100 units or more</option></select>
+      <label for="q" style="margin-top:14px">Find a loan</label>
+      <input type="search" id="q" placeholder="Name or address" autocomplete="off">
+    </div>
+    <div>
+      <p class="hint" style="margin-top:0">Re-marked value = appraised value × (index today ÷ index in the appraisal year). For buildings from before 1974, the index moves with the share of units that are rent-stabilized on the city tax bill. Newer buildings share one citywide index.</p>
+      <label for="rate" style="margin-top:14px">Refinance rate: <span id="ratev" class="num"></span></label>
+      <input type="range" id="rate" min="5" max="9" step="0.25" value="6.5">
+      <p class="hint">A new loan is the lower of 65% of the re-marked value, or what current NOI covers at 1.35 times debt service on a 30-year schedule. The gap is the balance above that.</p>
+    </div>
+  </div>
+  <div class="counts" id="counts"></div>
+</section>
+
+<section class="panel how" aria-label="How a number is made">
+  <h2>How a number is made</h2>
+  <p class="sub">Two stages. The index is built once from city sales records, then applied to each loan.</p>
+  <h3>Stage 1: build the index</h3>
+  <div class="flow">
+    <div class="step"><span class="sn">STEP 1</span><b class="num">__NSALES__</b>recorded apartment building sales since 2017</div>
+    <div class="step"><span class="sn">STEP 2</span>Compare like with like: same neighborhood, building size, elevator or walk-up</div>
+    <div class="step"><span class="sn">STEP 3</span>Track older buildings by their share of rent-stabilized units, by borough</div>
+    <div class="step"><span class="sn">STEP 4</span>Result: a price-per-unit index for each year, with 2019 set to 100</div>
+  </div>
+  <h3 id="howt">Stage 2: re-mark a loan</h3>
+  <div class="flow" id="howf"></div>
+  <p class="sub" style="margin-top:8px">This example follows the loan you have open, or the first loan in the list.</p>
+</section>
+
+<section aria-label="Loans">
+  <h2>Loans ranked by hidden LTV</h2>
+  <p class="sub" style="margin-bottom:12px">The five largest gaps between reported and re-marked LTV. Tap a loan for the numbers behind it and for what to check next.</p>
+  <div class="list" id="list"></div>
+  <div style="margin-top:12px"><button class="more" id="more" type="button">Show more loans</button></div>
+</section>
+
+<section class="panel" aria-label="Price index">
+  <h2>Apartment building price index, 2019 = 100</h2>
+  <p class="sub">Price per unit from city sales records, held constant for neighborhood, building size and elevator or walk-up. A building that is partly stabilized falls between its two rows.</p>
+  <div class="tablewrap" style="margin-top:10px"><table><thead id="ih"></thead><tbody id="ib"></tbody></table></div>
+</section>
+
+<section class="panel" aria-label="Backtest">
+  <h2>Test on buildings that later sold</h2>
+  <p class="sub">__NCAND__ deeds were recorded on CMBS apartment buildings more than a year after their appraisal. An AI screen read the buyer and seller names on each and kept the ones that look like market sales: __BN__ buildings in __EN__ sales. The index estimate was closer than the appraisal for __BCL__ of __BN__ buildings and __ECL__ of __EN__ sales. Percentages show how far each figure was from the sale price. Tap a sale to see why it was kept.</p>
+  <div class="tablewrap" style="margin-top:10px">
+    <table>
+      <thead><tr><th>Sold</th><th>Property</th><th class="r">Sale price</th><th class="r">Appraisal</th><th class="r">Index estimate</th></tr></thead>
+      <tbody id="bt"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="panel" aria-label="Prediction log">
+  <h2>Prediction log</h2>
+  <p class="sub">Every re-mark is saved with its date and never changed afterward. When a logged building sells, the estimate is scored against the price. The log holds <b class="num">__LOGN__</b> loans, first logged <b class="num">__LOGFIRST__</b>. Scored so far: <b class="num">__LOGSCORED__</b>.</p>
+  <div class="tablewrap" style="margin-top:10px"><table id="lg"></table></div>
+  <p class="sub" style="margin-top:8px">Log fingerprint <span class="num">__LOGHASH__</span>, last entry __LOGLAST__. The fingerprint changes if any logged figure is edited.</p>
+</section>
+
+<section class="panel" aria-label="Sales the screen left out">
+  <h2>Sales the AI screen left out</h2>
+  <p class="sub">__NEXCL__ deeds were set aside because they do not look like market sales. Each verdict is a judgment from the names, price and interest on the deed. It has not been checked against the deed documents.</p>
+  <div class="list" id="ex" style="margin-top:12px"></div>
+</section>
+
+<section class="panel" aria-label="Method and limits">
+  <h2>Method and limits</h2>
+  <ul>
+    <li><b>Sources.</b> Loan data from SEC Form ABS-EE filings of 321 CMBS trusts. Sale prices from the NYC Department of Finance sales files, 2017 to the latest month available. Deeds from ACRIS. Building age and units from PLUTO. Stabilized unit counts from city tax bills, 2017 to 2024, as compiled by JustFix and the taxbills.nyc project.</li>
+    <li><b>Loans shown.</b> Single-property whole loans. Loans split across several trusts are left out because a filing shows only one trust's piece of the balance.</li>
+    <li><b>Index.</b> Each yearly figure carries a margin of roughly 6 to 7 points for older buildings and 11 points for buildings from 1974 or later, where sales are fewer. The newer-building index was the weaker one in the test.</li>
+    <li><b>Rent stabilization.</b> Older stabilized buildings lost about 40% to 50% of their price per unit after the 2019 rent law, while newer stabilized buildings, mostly under tax-break programs, did not. The model applies the stabilization effect to pre-1974 buildings only. A building with no count on its tax bill is treated as market-rate.</li>
+    <li><b>Test size.</b> __EN__ sale events is a small sample, and one portfolio sale accounts for __BIG__ of the __BN__ buildings.</li>
+    <li><b>Owner and borrower.</b> Both come from ACRIS, the city's register of recorded documents. The owner is the buyer named on the latest deed for the tax lot. The borrower is the first party on the largest mortgage or loan agreement recorded on that lot within 45 days of the loan's origination date, or 120 days if none is closer. Each name links to its document. Of __NLOANS__ loans, an owner was found for __OWNN__ (__OWND__ from a deed, the rest from the city property record) and a borrower for __BORN__. Owner and borrower are the same company on __SAMEN__, and on __SOLDN__ the building was sold after the loan was made. Only company names are shown. A deed transfer inside one ownership group can make the owner look new when control has not changed.</li>
+    <li><b>Refinance gap.</b> An estimate from three settings: 65% of re-marked value, 1.35 times debt service and a 30-year schedule at the rate you choose. It uses the current balance, so it overstates the gap on loans that pay down before maturity. Where NOI is not reported, only the value limit applies.</li>
+    <li><b>Prediction log.</b> The log starts on the date shown and proves nothing until logged buildings sell. Its dates come from our own file, so send a copy to someone outside the team to fix the date independently.</li>
+    <li><b>Sale screening.</b> An AI model judged each candidate sale from the buyer and seller names, price and share transferred on the deed. It can be wrong in both directions. Several exclusions rest partly on the price matching the appraisal, which removes cases that favored the appraisal, so read the comparison with that in mind. Address matches have not been reviewed one by one.</li>
+  </ul>
+</section>
+</main></div>
+<script>
+function showView(){const v=location.hash==='#tool'?'tool':'overview';
+  document.getElementById('overview').hidden=v!=='overview';document.getElementById('tool').hidden=v!=='tool';
+  document.getElementById('nav-overview').toggleAttribute('aria-current',v==='overview');document.getElementById('nav-tool').toggleAttribute('aria-current',v==='tool');
+  if(v==='overview')document.getElementById('nav-overview').setAttribute('aria-current','page');else document.getElementById('nav-tool').setAttribute('aria-current','page');
+  window.scrollTo(0,0);}
+window.addEventListener('hashchange',showView);showView();
+</script>
+<script>(function(){
+const T=__TAPE__;const IDX=__IDXS__;
+const $=id=>document.getElementById(id);
+$('tape').innerHTML=T.map(()=>'<i></i>').join('');
+const ticks=[...$('tape').children];
+function setMode(k){
+  const n80=T.filter(t=>t[k]>=.8).length,n100=T.filter(t=>t[k]>=1).length;
+  ticks.forEach((el,i)=>{const v=T[i][k];el.className=v>=1?'c':v>=.8?'w':'';});
+  $('n80').textContent=n80;
+  $('rtxt').textContent=k?'of '+T.length+' loans are at 80% LTV or higher once re-marked, and '+n100+' are above 100%.':'of '+T.length+' loans are at 80% LTV or higher as reported. None is above 100%.'.replace('None is',n100?n100+' are':'None is');
+  $('b-rep').setAttribute('aria-pressed',String(!k));$('b-re').setAttribute('aria-pressed',String(!!k));
+}
+$('b-rep').addEventListener('click',()=>setMode(0));$('b-re').addEventListener('click',()=>setMode(1));setMode(1);
+
+const YRS=IDX.Brooklyn.s.map((_,i)=>2017+i);
+function draw(b){
+  const d=IDX[b],W=360,H=250,l=30,r=118,t=14,bt=26,lo=40,hi=160;
+  const x=i=>l+(W-l-r)*i/(YRS.length-1),y=v=>t+(H-t-bt)*(hi-v)/(hi-lo);
+  const path=a=>a.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join(' ');
+  let s='';
+  [40,70,100,130,160].forEach(v=>{s+='<line x1="'+l+'" x2="'+(W-r)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="var(--line)" stroke-width="1"'+(v===100?'':' stroke-dasharray="2 4"')+'/><text x="'+(l-8)+'" y="'+(y(v)+4)+'" text-anchor="end">'+v+'</text>';});
+  YRS.forEach((yr,i)=>{if(i%3===0||i===YRS.length-1)s+='<text x="'+x(i)+'" y="'+(H-8)+'" text-anchor="middle">'+yr+'</text>';});
+  s+='<line x1="'+x(2)+'" x2="'+x(2)+'" y1="'+t+'" y2="'+(H-bt)+'" stroke="var(--muted)" stroke-width="1" stroke-dasharray="3 3"/><text x="'+(x(2)+6)+'" y="'+(t+10)+'">2019 law</text>';
+  s+='<path d="'+path(d.m)+'" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/><path d="'+path(d.s)+'" fill="none" stroke="var(--crit)" stroke-width="2.5" stroke-linejoin="round"/>';
+  const e=YRS.length-1;let ym=y(d.m[e]),ys=y(d.s[e]);if(Math.abs(ym-ys)<28){const mid=(ym+ys)/2,up=ym<ys;ym=mid+(up?-14:14);ys=mid+(up?14:-14);}
+  s+='<circle cx="'+x(e)+'" cy="'+y(d.m[e])+'" r="4" fill="var(--accent)"/><circle cx="'+x(e)+'" cy="'+y(d.s[e])+'" r="4" fill="var(--crit)"/>';
+  s+='<text x="'+(x(e)+10)+'" y="'+(ym+1)+'" style="fill:var(--accent);font-weight:500">Market-rate</text><text x="'+(x(e)+10)+'" y="'+(ym+14)+'" style="fill:var(--accent)">'+Math.round(d.m[e])+'</text>';
+  s+='<text x="'+(x(e)+10)+'" y="'+(ys+1)+'" style="fill:var(--crit);font-weight:500">Fully stabilized</text><text x="'+(x(e)+10)+'" y="'+(ys+14)+'" style="fill:var(--crit)">'+Math.round(d.s[e])+'</text>';
+  $('chart').innerHTML=s;
+  const chg=v=>{const p=Math.round(v-100);return (p>0?'up ':'down ')+Math.abs(p)+'%';};
+  $('cnote').textContent=b+', 2019 to '+YRS[e]+': fully stabilized '+chg(d.s[e])+', market-rate '+chg(d.m[e])+'. Each yearly figure carries a margin of about 6 to 7 points.';
+  [...$('boros').children].forEach(el=>el.setAttribute('aria-pressed',String(el.textContent===b)));
+}
+$('boros').innerHTML=Object.keys(IDX).map(b=>'<button type="button" aria-pressed="false">'+b+'</button>').join('');
+$('boros').addEventListener('click',e=>{const b=e.target.closest('button');if(b)draw(b.textContent);});
+draw('Brooklyn');
+})();</script>
+<script>(function(){
+const EV=__EV__;const IDX=__IDX__;const CUR=__CUR__;const EXCL=__EXCL__;const SCORED=__SCORED__;
+const fmt$=v=>v>=1e9?'$'+(v/1e9).toFixed(2)+'B':v>=1e6?'$'+(v/1e6).toFixed(1)+'M':'$'+Math.round(v/1e3)+'K';
+const pct=(v,d=0)=>(v*100).toFixed(d)+'%';
+const sg=v=>(v>0?'+':'')+pct(v);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let LOANS=[],shown=5,openKey=null;
+const $=id=>document.getElementById(id);
+const doc=id=>'<a href="https://a836-acris.nyc.gov/DS/DocumentSearch/DocumentDetail?doc_id='+id+'">document '+id+'</a>';
+function pill(x){return x>=1?'p-crit':x>=.8?'p-warn':'p-ok';}
+const TODAY='__TODAY__';
+const mdiff=m=>{if(!m)return null;const[a,b]=m.split('-').map(Number),[c,d]=TODAY.split('-').map(Number);return (a-c)*12+(b-d);};
+function refi(l,val,rate){
+  const i=rate/1200,k=12*i/(1-Math.pow(1+i,-360));
+  const byV=.65*val,byI=l.na?l.na/(1.35*k):null;
+  const loan=byI===null?byV:Math.min(byV,byI);
+  return {loan,gap:Math.max(0,l.b-loan),lim:byI===null?'value (NOI not reported)':byI<byV?'income':'value'};
+}
+function drawHow(rows){
+  const r=rows.find(x=>x.k===openKey)||rows[0];
+  if(!r){$('howf').innerHTML='';return;}
+  const l=r.l,y=Math.min(Math.max(l.vy,2017),CUR);
+  $('howt').textContent='Stage 2: re-mark a loan, using '+l.n;
+  $('howf').innerHTML='<div class="step"><span class="sn">STEP 1</span>Appraised value on file<b class="num">'+fmt$(l.v)+'</b>from '+l.vd+'</div>'
+   +'<div class="step"><span class="sn">STEP 2</span>Index for this kind of building<b class="num">'+Math.round(l.i0)+' to '+Math.round(l.i1)+'</b>'+y+' to '+CUR+', a change of '+sg(l.r-1)+'</div>'
+   +'<div class="step"><span class="sn">STEP 3</span>Appraised value × the change<b class="num">'+fmt$(r.val)+'</b>re-marked value</div>'
+   +'<div class="step"><span class="sn">STEP 4</span>Loan of '+fmt$(l.b)+' ÷ value<b class="num">'+pct(r.ltv)+' LTV</b>against '+pct(r.rep)+' as reported</div>';
+}
+function render(){
+  const t=$('seg').value,q=$('q').value.trim().toLowerCase(),win=+$('mat').value,rate=+$('rate').value;
+  const [l0,l1]=$('lsize').value.split('-').map(Number),[u0,u1]=$('usize').value.split('-').map(Number);
+  $('ratev').textContent=rate.toFixed(2)+'%';
+  const rows=LOANS.filter(l=>(t==='All groups'||l.cl===t)&&(!q||(l.n+' '+l.a).toLowerCase().includes(q))&&(!win||(mdiff(l.m)!==null&&mdiff(l.m)<=win))&&l.b>=l0&&l.b<l1&&l.u>=u0&&l.u<u1)
+    .map(l=>{const val=l.v*l.r;return {l,k:l.id,rep:l.b/l.v,val,ltv:l.b/val,md:mdiff(l.m),rf:refi(l,val,rate)};}).sort((a,b)=>(b.ltv-b.rep)-(a.ltv-a.rep));
+  const c=f=>rows.filter(f).length;
+  const soon=rows.filter(r=>r.md!==null&&r.md<=24&&r.rf.gap>0),short=soon.reduce((a,r)=>a+r.rf.gap,0);
+  $('counts').innerHTML='<span><b class="num">'+rows.length+'</b> '+(rows.length===1?'loan':'loans')+'</span><span><b class="num">'+c(r=>r.rep>=.8)+'</b> at 80%+ LTV as reported</span><span><b class="num">'+c(r=>r.ltv>=.8)+'</b> at 80%+ re-marked</span><span><b class="num">'+c(r=>r.ltv>=1)+'</b> above 100% re-marked</span><span><b class="num">'+soon.length+'</b> due within 24 months with a refinance gap'+(soon.length?', <b class="num">'+fmt$(short)+'</b> in total':'')+'</span>';
+  const when=r=>r.md===null?'':r.md<0?' · matured '+r.l.m:' · matures '+r.l.m;
+  $('list').innerHTML=rows.length?rows.slice(0,shown).map(r=>{const l=r.l,y=Math.min(Math.max(l.vy,2017),CUR);return '<div class="row'+(r.k===openKey?' open':'')+'"><button type="button" data-k="'+esc(r.k)+'" aria-expanded="'+(r.k===openKey)+'">'
+   +'<span><span class="nm">'+esc(l.n)+'</span><br><span class="sub">'+esc(l.bo)+' · '+esc(l.cl.toLowerCase())+' · appraised '+l.vd+' ('+l.age+' yrs ago)'+when(r)+'</span></span>'
+   +'<span class="ltv num"><span class="sub">'+pct(r.rep)+' reported</span><br><span class="pill '+pill(r.ltv)+'">'+pct(r.ltv)+' re-marked</span></span></button>'
+   +'<div class="detail"><dl class="num">'
+   +'<dt>Address</dt><dd>'+esc(l.a)+', '+l.z+'</dd>'
+   +'<dt>Built, units</dt><dd>'+l.yb+', '+l.u+' units</dd>'
+   +'<dt>Rent-stabilized units</dt><dd>'+l.su+' of '+l.u+'</dd>'
+   +'<dt>Loan balance</dt><dd>'+fmt$(l.b)+'</dd>'
+   +'<dt>Latest appraised value</dt><dd>'+fmt$(l.v)+'</dd>'
+   +'<dt>Market change, '+y+' to '+CUR+'</dt><dd>'+sg(l.r-1)+'</dd>'
+   +'<dt>Re-marked value</dt><dd>'+fmt$(r.val)+'</dd>'
+   +(l.ns&&l.na?'<dt>NOI, underwriting to now</dt><dd>'+fmt$(l.ns)+' to '+fmt$(l.na)+' ('+sg(l.na/l.ns-1)+')</dd>':'')
+   +'<dt>Loan matures</dt><dd>'+(l.m||'not reported')+'</dd>'
+   +'<dt>New loan at '+rate.toFixed(2)+'%</dt><dd>'+fmt$(r.rf.loan)+', limited by '+r.rf.lim+'</dd>'
+   +'<dt>Refinance gap</dt><dd>'+(r.rf.gap>0?fmt$(r.rf.gap):'none')+'</dd>'
+   +(l.lg?'<dt>Re-mark logged '+l.ld+'</dt><dd>'+fmt$(l.lg)+'</dd>':'')
+   +'<dt>Owner of record</dt><dd>'+(l.on?esc(l.on)+'<br><span class="src">'+(l.os==='deed'?'buyer on the latest deed, '+l.odt+' · '+doc(l.od):'city property record (PLUTO); no deed found')+'</span>':'not found as a company name')+'</dd>'
+   +'<dt>Borrower</dt><dd>'+(l.br?esc(l.br)+'<br><span class="src">borrower on the mortgage recorded '+l.mdt+' · '+doc(l.md)+'</span>':'not found: no mortgage recorded on this lot near the loan date')+'</dd>'
+   +(l.le?'<dt>Lender on that mortgage</dt><dd>'+esc(l.le)+'</dd>':'')
+   +(l.br&&l.on?'<dt>Owner and borrower</dt><dd>'+(l.sm?'the same company':l.sold?'differ: the building was sold after the loan was made, so the loan was likely taken over by the buyer':'names differ; check the records')+'</dd>':'')
+   +'<dt>Trust</dt><dd>'+esc(l.tr)+'</dd></dl>'
+   +'<p class="next-h">What to do next</p><ul class="next">'
+   +'<li><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(l.a+', '+l.bo+', NY '+l.z)+'">See the building on Google Maps</a></li>'
+   +'<li><a href="https://a836-acris.nyc.gov/bblsearch/bblsearch.asp?borough='+l.id[0]+'&block='+(+l.id.slice(1,6))+'&lot='+(+l.id.slice(6))+'">Pull its deeds and mortgages on ACRIS</a> to confirm the owner and the lender</li>'
+   +'<li><a href="https://apps.dos.ny.gov/publicInquiry/">Look up the owner company with the New York Department of State</a> for its filing address and agent</li>'
+   +'<li><a href="https://www.propertyshark.com/">Search PropertyShark</a> for ownership contacts (needs an account)</li>'
+   +'</ul></div></div>';}).join(''):'<p class="sub">No loans match. Clear the search or widen the filters.</p>';
+  $('more').style.display=rows.length>shown?'':'none';$('more').textContent='Show the other '+(rows.length-5)+' loans';
+  drawHow(rows);
+}
+$('list').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;openKey=openKey===b.dataset.k?null:b.dataset.k;render();});
+['seg','mat','lsize','usize'].forEach(i=>$(i).addEventListener('change',()=>{shown=5;render();}));
+$('q').addEventListener('input',()=>{shown=5;render();});
+$('rate').addEventListener('input',render);
+$('more').addEventListener('click',()=>{shown=1e9;render();});
+const YS=[...new Set([2017,2019,2021,2023,2025,CUR])];
+$('ih').innerHTML='<tr><th>Segment</th>'+YS.map(y=>'<th class="r">'+y+'</th>').join('')+'<th class="r">Since 2019</th></tr>';
+$('ib').innerHTML=Object.keys(IDX).map(s=>'<tr><td>'+esc(s)+'</td>'+YS.map(y=>'<td class="r num">'+Math.round(IDX[s][y])+'</td>').join('')+'<td class="r num '+(IDX[s][CUR]<IDX[s][2019]?'neg':'pos')+'">'+sg(IDX[s][CUR]/IDX[s][2019]-1)+'</td></tr>').join('');
+$('bt').innerHTML=EV.map((e,i)=>'<tr data-i="'+i+'" style="cursor:pointer"><td class="num">'+e.d+'</td><td>'+esc(e.nm)+(e.n>1?' + '+(e.n-1)+' more':'')+'</td><td class="r num">'+fmt$(e.sale)+'</td><td class="r num">'+fmt$(e.appr)+' ('+sg(e.ea)+')</td><td class="r num">'+fmt$(e.pred)+' ('+sg(e.ei)+')</td></tr><tr data-w="'+i+'" hidden><td colspan="5" style="white-space:normal;color:var(--muted)">'+esc(e.why||'')+(e.cf?' Confidence: '+esc(e.cf)+'.':'')+'</td></tr>').join('');
+$('bt').addEventListener('click',e=>{const r=e.target.closest('tr[data-i]');if(!r)return;const w=$('bt').querySelector('tr[data-w="'+r.dataset.i+'"]');w.hidden=!w.hidden;});
+$('ex').innerHTML=EXCL.map(x=>'<div class="row" style="padding:12px 14px"><span class="nm">'+esc(x.nm)+'</span> <span class="sub num">· '+x.d+' · '+fmt$(x.pr)+' · '+pct(x.ra)+' of appraisal</span><p class="sub" style="margin-top:4px">'+esc(x.why)+'</p></div>').join('');
+$('lg').innerHTML=SCORED.length?'<thead><tr><th>Building</th><th>Logged</th><th>Sold</th><th class="r">Estimate</th><th class="r">Sale price</th><th class="r">Miss</th></tr></thead><tbody>'+SCORED.map(x=>'<tr><td>'+esc(x.nm)+'</td><td class="num">'+x.ld+'</td><td class="num">'+x.sd+'</td><td class="r num">'+fmt$(x.est)+'</td><td class="r num">'+fmt$(x.sale)+'</td><td class="r num">'+(x.v==='market'?sg(x.miss):'awaiting sale screen')+'</td></tr>').join('')+'</tbody>':'<tbody><tr><td style="white-space:normal;color:var(--muted)">No logged building has sold yet. Sales will appear here as deeds are recorded.</td></tr></tbody>';
+fetch('loans.json').then(r=>r.json()).then(d=>{LOANS=d;
+  $('seg').innerHTML=['All groups',...[...new Set(d.map(l=>l.cl))].sort()].map(t=>'<option>'+esc(t)+'</option>').join('');
+  render();}).catch(()=>{$('list').innerHTML='<p class="sub">The loan data did not load. Reload the page to try again.</p>';});
+})();</script>
+</body>
+</html>
