@@ -103,6 +103,9 @@ The index is price per unit from city sales, held constant for neighborhood, bui
 For buildings from before 1974 it moves with the share of units that are rent-stabilized, by borough. Newer buildings share one citywide index.
 LTV is shown only for single-property whole loans, because a filing shows only one trust's piece of a split loan.
 
+## The map
+The tool draws one dot per building from the latitude and longitude in the city property record (PLUTO). It uses the Leaflet library and OpenStreetMap map tiles, both free and with no key. The dots follow the filters, and tapping one opens that loan. Each loan also has its own link (`#loan-` plus the tax lot number), and the filtered list downloads as a CSV file.
+
 ## The demo video
 The page plays `docs/demo.mp4`, with `docs/demo-poster.jpg` as its cover image. Both are plain files. The pipeline does not rebuild them, so if the numbers change after a refresh, the video has to be re-recorded.
 

@@ -177,7 +177,7 @@ def step_city():
         if os.path.exists(df): Dd = pd.concat([pd.read_csv(df, dtype=str)[Dd.columns], Dd.astype(str)], ignore_index=True)
         Dd.to_csv(df, index=False); open(bf, "a").write("\n".join(todo) + "\n")
     mf = sorted(set(P[P.ptype == "MF"].bbl))
-    pl = pd.DataFrame([r for x in pmap(lambda c: soql("64uk-42ks", "bbl in(%s)" % ",".join(c), "bbl,yearbuilt,unitsres,ownername"), chunks(mf, 100)) for r in x])
+    pl = pd.DataFrame([r for x in pmap(lambda c: soql("64uk-42ks", "bbl in(%s)" % ",".join(c), "bbl,yearbuilt,unitsres,ownername,latitude,longitude"), chunks(mf, 100)) for r in x])
     pl["bbl"] = pl.bbl.astype(float).astype("int64").astype(str); pl.drop_duplicates("bbl").to_csv(D + "/pluto_mf.csv", index=False)
     print("city: %d deed rows, %d multifamily lots in PLUTO" % (len(pd.read_csv(df)), len(pl)))
 
@@ -352,6 +352,11 @@ def step_app():
                   v=round(x.val_last), vd=x.val_last_date.strftime("%Y-%m"), vy=int(x.val_last_date.year), age=round(x.age, 1), r=round(x.r, 4), yb=int(x.yb), ns=num(x.noi_sec), na=num(x.noi_ann),
                   id=x.bbl, m=(x.mat.strftime("%Y-%m") if x.mat == x.mat else None), i0=round(x.i0, 1), i1=round(x.i1, 1), ow=(x.ow if isinstance(x.ow, str) else None))
              for x in d.rename(columns={"name": "name_"}).itertuples()]
+    xy = pd.read_csv(D + "/pluto_mf.csv", dtype=str).drop_duplicates("bbl").set_index("bbl")       # map position of each tax lot
+    for l in loans:
+        try: l["la"], l["lo"] = round(float(xy.at[l["id"], "latitude"]), 5), round(float(xy.at[l["id"], "longitude"]), 5)
+        except (KeyError, ValueError, TypeError): l["la"] = l["lo"] = None
+        if l["la"] != l["la"] or l["lo"] != l["lo"]: l["la"] = l["lo"] = None
     own = {}
     if os.path.exists(D + "/owners.csv"):
         own = pd.read_csv(D + "/owners.csv", dtype=str).fillna("").drop_duplicates("bbl").set_index("bbl").to_dict("index")
