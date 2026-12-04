@@ -38,6 +38,11 @@ body{background:var(--page)}
 #overview .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
 #overview a{color:var(--accent)}
 #overview .cta{display:inline-block;align-self:flex-start;font-weight:600;text-decoration:none;color:var(--bg);background:var(--ink);padding:12px 18px;border-radius:6px}
+#overview .ctas{display:flex;flex-wrap:wrap;gap:10px}
+#overview .cta.alt{color:var(--ink);background:transparent;box-shadow:inset 0 0 0 2px var(--ink)}
+#demo{scroll-margin-top:16px}
+#overview .videobox{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px}
+#overview .videobox video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:6px;background:#13201e}
 #overview .cta:focus-visible,#overview button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 #overview .tapebox{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:14px}
 #overview .seg{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:22px;padding:3px;align-self:flex-start;gap:2px;max-width:100%}
@@ -160,10 +165,17 @@ body{background:var(--page)}
       <button type="button" id="b-re" aria-pressed="true">Re-marked</button>
     </div>
     <div class="tape" id="tape" aria-hidden="true"></div>
-    <div class="readout"><span><b class="mono" id="n80">38</b></span><span id="rtxt">of 281 loans are at 80% LTV or higher once re-marked, and 17 are above 100%.</span></div>
+    <div class="readout"><span><b class="mono" id="n80">36</b></span><span id="rtxt">of 280 loans are at 80% LTV or higher once re-marked.</span></div>
     <div class="key"><span>Under 80% LTV</span><span class="kw">80% to 100%</span><span class="kc">Above 100%</span></div>
   </div>
-  <a class="cta" href="#tool">Open the tool</a>
+  <div class="ctas"><a class="cta" href="#tool">Open the tool</a><a class="cta alt" href="#demo">Watch the 3-minute demo</a></div>
+</section>
+
+<section aria-label="Demo video" id="demo">
+  <span class="kicker">The demo</span>
+  <h2>See it in three minutes</h2>
+  <p>A narrated walkthrough of the problem, the tool and one real loan, with captions on screen.</p>
+  <div class="videobox"><video controls preload="none" playsinline poster="demo-poster.jpg"><source src="demo.mp4" type="video/mp4">Your browser cannot play this video. <a href="demo.mp4">Download the demo</a>.</video></div>
 </section>
 
 <section aria-label="The problem">
@@ -242,7 +254,7 @@ body{background:var(--page)}
   <span class="tag">Proof of concept, NYC multifamily CMBS</span>
   <h1>True Value Check</h1>
   <p class="lede">Re-marks the value and LTV of New York City apartment loans whose appraisals have gone stale, using a price index built from 8,285 recorded building sales and each building's rent-stabilized unit count.</p>
-  <p class="sub" style="margin-top:10px"><a href="#overview" style="color:var(--accent);font-weight:600">About this project</a></p>
+  <p class="sub" style="margin-top:10px"><a href="#overview" style="color:var(--accent);font-weight:600">About this project</a> · <a href="#demo" style="color:var(--accent);font-weight:600">Watch the 3-minute demo</a></p>
 </header>
 
 <section aria-label="Summary">
@@ -350,7 +362,8 @@ function showView(){const v=location.hash==='#tool'?'tool':'overview';
   document.getElementById('overview').hidden=v!=='overview';document.getElementById('tool').hidden=v!=='tool';
   document.getElementById('nav-overview').toggleAttribute('aria-current',v==='overview');document.getElementById('nav-tool').toggleAttribute('aria-current',v==='tool');
   if(v==='overview')document.getElementById('nav-overview').setAttribute('aria-current','page');else document.getElementById('nav-tool').setAttribute('aria-current','page');
-  window.scrollTo(0,0);}
+  const dm=document.getElementById('demo');if(location.hash==='#demo'&&dm)dm.scrollIntoView();else window.scrollTo(0,0);
+  if(v!=='overview'){const vd=document.querySelector('#demo video');if(vd)vd.pause();}}
 window.addEventListener('hashchange',showView);showView();
 </script>
 <script>(function(){
