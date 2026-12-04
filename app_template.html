@@ -487,7 +487,7 @@ function render(){
   $('list').innerHTML=rows.length?rows.slice(0,shown).map(r=>{const l=r.l,y=Math.min(Math.max(l.vy,2017),CUR);return '<div class="row'+(r.k===openKey?' open':'')+'"><button type="button" data-k="'+esc(r.k)+'" aria-expanded="'+(r.k===openKey)+'">'
    +'<span><span class="nm">'+esc(l.n)+'</span><br><span class="sub">'+esc(l.bo)+' · '+esc(l.cl.toLowerCase())+' · appraised '+l.vd+' ('+l.age+' yrs ago)'+when(r)+'</span></span>'
    +'<span class="ltv num"><span class="sub">'+pct(r.rep)+' reported</span><br><span class="pill '+pill(r.ltv)+'">'+pct(r.ltv)+' re-marked</span></span></button>'
-   +'<div class="detail"><dl class="num">'
+   +'<div class="detail">'+(l.la?'<p style="margin:0 0 12px"><a class="more" style="display:inline-block;text-decoration:none" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+l.la+','+l.lo+'" target="_blank" rel="noopener">See this building in Street View</a></p>':'')+'<dl class="num">'
    +'<dt>Address</dt><dd>'+esc(l.a)+', '+l.z+'</dd>'
    +'<dt>Built, units</dt><dd>'+l.yb+', '+l.u+' units</dd>'
    +'<dt>Rent-stabilized units</dt><dd>'+l.su+' of '+l.u+'</dd>'
