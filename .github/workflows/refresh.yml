@@ -1,0 +1,51 @@
+# Rebuilds the data and the page once a month and publishes the result.
+# Needs one repository secret, SEC_CONTACT, holding a name and email (for example: Jane Doe jane@school.edu).
+# The SEC asks automated tools to identify themselves; the secret keeps that email out of the public code.
+name: Monthly data refresh
+
+on:
+  schedule:
+    - cron: "17 9 3 * *"        # the 3rd of each month, 09:17 UTC
+  workflow_dispatch:             # also runnable by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Stop if the SEC contact is missing
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: |
+          case "$SEC_CONTACT" in
+            *@*) echo "SEC contact is set." ;;
+            *) echo "::error::Add a repository secret named SEC_CONTACT (a name and an email) under Settings, Secrets and variables, Actions."; exit 1 ;;
+          esac
+      - name: Fetch new filings, sales and deeds, then rebuild
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+          TVC_STRICT: "1"          # a jump of more than 15% in the headline counts fails the run, so nothing is published
+        run: python pipeline.py refresh
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs data
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Monthly data refresh, $(date -u +%Y-%m)"
+            git push
+          fi

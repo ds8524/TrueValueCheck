@@ -103,6 +103,13 @@ The index is price per unit from city sales, held constant for neighborhood, bui
 For buildings from before 1974 it moves with the share of units that are rent-stabilized, by borough. Newer buildings share one citywide index.
 LTV is shown only for single-property whole loans, because a filing shows only one trust's piece of a split loan.
 
+## Automatic monthly refresh
+`.github/workflows/refresh.yml` runs `python pipeline.py refresh` on the 3rd of every month and publishes the result to the site. It can also be started by hand from the repository's Actions tab ("Monthly data refresh", then "Run workflow"). A full run takes about 15 minutes.
+
+It needs one repository secret named `SEC_CONTACT`, holding a name and an email. The SEC asks automated tools to identify themselves, and the secret keeps that email out of the public code. Without it the run stops before it contacts the SEC.
+
+What the monthly run updates: the loan files, the city sales and deeds, the price index, every re-mark, owners and borrowers, the map, and the prediction log. What it does not do: judge new deeds. A new deed on a listed building waits as "unscreened" and is left out of the test until someone adds a verdict for it to `data/sale_screen.csv`. If the number of loans, sales or properties moves by more than 15% in one month, the run fails and publishes nothing, and GitHub emails the repository owner.
+
 ## The map
 The tool draws one dot per building from the latitude and longitude in the city property record (PLUTO). It uses the Leaflet library and OpenStreetMap map tiles, both free and with no key. The dots follow the filters, and tapping one opens that loan. Each loan also has its own link (`#loan-` plus the tax lot number), and the filtered list downloads as a CSV file.
 

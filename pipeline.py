@@ -414,24 +414,25 @@ WATCH = ["NLOANS","NPROPS","NSALES","REP80","RE80","RE100","BN","EN","BIDX","BAP
 def compare():
     """Print what changed since the previous run, so a bad download is noticed before it is published."""
     a, b = D + "/summary_prev.json", D + "/summary.json"
-    if not (os.path.exists(a) and os.path.exists(b)): return
-    old, new = json.load(open(a)), json.load(open(b)); print("-- changes since the last run")
+    if not (os.path.exists(a) and os.path.exists(b)): return False
+    old, new = json.load(open(a)), json.load(open(b)); print("-- changes since the last run"); bad = False
     for k in WATCH:
         if old.get(k) != new.get(k): print("   %-10s %s -> %s" % (k, old.get(k), new.get(k)))
     num = lambda v: float(str(v).replace(",", "")) if v is not None else 0.0
     for k in ("NLOANS","NSALES","NPROPS"):
-        if num(old.get(k)) and abs(num(new.get(k)) / num(old.get(k)) - 1) > 0.15: print("   CHECK: %s moved more than 15%%. Look at the data before publishing." % k)
+        if num(old.get(k)) and abs(num(new.get(k)) / num(old.get(k)) - 1) > 0.15: bad = True; print("   CHECK: %s moved more than 15%%. Look at the data before publishing." % k)
     if all(old.get(k) == new.get(k) for k in WATCH): print("   no change in the headline numbers")
+    return bad
 
 def refresh():
-    """Fetch new SEC filings and new deeds, rebuild everything, and report what changed. Does not publish."""
+    """Fetch new SEC filings and new deeds, rebuild everything, and report what changed. Publishing is a separate step."""
     import shutil
     if "@" not in CONTACT: sys.exit('A refresh contacts the SEC. Set your contact first, for example:  export SEC_CONTACT="Your Name you@school.edu"')
     if os.path.exists(D + "/summary.json"): shutil.copy(D + "/summary.json", D + "/summary_prev.json")
     for f in ("trusts.json", "acris_deeds.csv", "acris_bbls_done.txt"):                       # forces a new trust list and a full re-read of deeds
         if os.path.exists(D + "/" + f): os.remove(D + "/" + f)
     for name, fn in STEPS.items(): print("--", name); fn()
-    compare()
+    if compare() and os.environ.get("TVC_STRICT"): sys.exit("Stopped: a headline count moved more than 15%. Nothing was published.")   # the scheduled run sets TVC_STRICT
 
 STEPS = dict(trusts=step_trusts, edgar=step_edgar, panel=step_panel, city=step_city, index=step_index, screen=step_screen, owners=step_owners, app=step_app)
 if __name__ == "__main__":
