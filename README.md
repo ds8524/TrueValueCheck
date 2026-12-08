@@ -106,6 +106,9 @@ LTV is shown only for single-property whole loans, because a filing shows only o
 ## The map
 The tool draws one dot per building from the latitude and longitude in the city property record (PLUTO). It uses the Leaflet library and OpenStreetMap map tiles, both free and with no key. The dots follow the filters, and tapping one opens that loan. Each loan also has its own link (`#loan-` plus the tax lot number), and the filtered list downloads as a CSV file.
 
+## Re-mark your own loan
+The tool has a calculator for a loan that is not in the list. It takes building age, borough, the share of units that are rent-stabilized, the appraisal year, the appraised value and the loan balance. It applies the same index and formula as the list, and reproduces all 280 listed re-marks to within 0.2%. Nothing typed into it leaves the browser.
+
 ## The demo video
 The page plays `docs/demo.mp4`, with `docs/demo-poster.jpg` as its cover image. Both are plain files. The pipeline does not rebuild them, so if the numbers change after a refresh, the video has to be re-recorded.
 

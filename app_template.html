@@ -113,6 +113,13 @@ body{background:var(--page)}
 #tool label{display:block;font-weight:600;font-size:.9rem;margin-bottom:6px}
 #tool input[type=search]{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 10px}
 #tool select{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 10px}
+#tool input[type=text],#tool input[type=number]{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 10px}
+#tool .cgrid{display:grid;grid-template-columns:1fr;gap:14px;margin:14px 0}
+@media(min-width:620px){#tool .cgrid{grid-template-columns:repeat(3,1fr)}}
+#tool .cgrid :disabled{opacity:.45}
+#tool #cout .tile b .pill{font-size:1.25rem;padding:2px 12px}
+#tool #calc{scroll-margin-top:16px}
+#tool #cout .tile b .p-ok{color:var(--ok)}#tool #cout .tile b .p-warn{color:var(--warn)}#tool #cout .tile b .p-crit{color:var(--crit)}
 #tool input[type=range]{width:100%;accent-color:var(--accent)}
 #tool select:focus-visible,#tool input:focus-visible,#tool button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #tool .hint{color:var(--muted);font-size:.85rem;margin-top:4px}
@@ -267,7 +274,7 @@ body{background:var(--page)}
   <span class="tag">Proof of concept, NYC multifamily CMBS</span>
   <h1>True Value Check</h1>
   <p class="lede">Re-marks the value and LTV of New York City apartment loans whose appraisals have gone stale, using a price index built from __NSALES__ recorded building sales and each building's rent-stabilized unit count.</p>
-  <p class="sub" style="margin-top:10px"><a href="#overview" style="color:var(--accent);font-weight:600">About this project</a> · <a href="#demo" style="color:var(--accent);font-weight:600">Watch the 3-minute demo</a></p>
+  <p class="sub" style="margin-top:10px"><a href="#overview" style="color:var(--accent);font-weight:600">About this project</a> · <a href="#demo" style="color:var(--accent);font-weight:600">Watch the 3-minute demo</a> · <a href="#tool" id="tocalc" style="color:var(--accent);font-weight:600">Re-mark your own loan</a></p>
 </header>
 
 <section aria-label="Summary">
@@ -330,6 +337,21 @@ body{background:var(--page)}
   <p class="sub" style="margin-bottom:12px">The five largest gaps between reported and re-marked LTV. Tap a loan for the numbers behind it and for what to check next.</p>
   <div class="list" id="list"></div>
   <div class="btnrow"><button class="more" id="more" type="button">Show more loans</button><button class="more" id="csv" type="button">Download this list (CSV)</button></div>
+</section>
+
+<section class="panel" aria-label="Re-mark your own loan" id="calc">
+  <h2>Re-mark your own loan</h2>
+  <p class="sub">Type in any apartment building loan in the Bronx, Brooklyn, Manhattan or Queens. It uses the same price index and formula as the list above. The numbers shown at the start are an example.</p>
+  <div class="cgrid">
+    <div><label for="cAge">Building age</label><select id="cAge"><option value="old">Built before 1974</option><option value="new">Built 1974 or later</option></select></div>
+    <div><label for="cBo">Borough</label><select id="cBo"><option>Bronx</option><option>Brooklyn</option><option>Manhattan</option><option>Queens</option></select></div>
+    <div><label for="cSh">Rent-stabilized units, % of all units</label><input type="number" id="cSh" min="0" max="100" step="1" value="100" inputmode="numeric"></div>
+    <div><label for="cY">Year of the appraisal</label><select id="cY"></select></div>
+    <div><label for="cV">Appraised value</label><input type="text" id="cV" value="$10,000,000" inputmode="decimal" autocomplete="off"></div>
+    <div><label for="cB">Loan balance</label><input type="text" id="cB" value="$6,500,000" inputmode="decimal" autocomplete="off"></div>
+  </div>
+  <div id="cout" aria-live="polite"></div>
+  <p class="hint" id="cnote" style="margin-top:12px"></p>
 </section>
 
 <section class="panel" aria-label="Price index">
@@ -521,6 +543,25 @@ $('q').addEventListener('input',()=>{shown=5;render();});
 $('rate').addEventListener('input',render);
 $('more').addEventListener('click',()=>{shown=1e9;render();});
 $('csv').addEventListener('click',csv);
+function money(t){t=String(t).trim().toLowerCase().replace(/[$,\s]/g,'');const m=t.match(/^(\d*\.?\d+)(k|m|mm|b)?$/);if(!m)return NaN;return parseFloat(m[1])*({k:1e3,m:1e6,mm:1e6,b:1e9}[m[2]]||1);}
+function calc(){
+  const isNew=$('cAge').value==='new',bo=$('cBo').value,y=$('cY').value,v=money($('cV').value),b=money($('cB').value);
+  let sh=parseFloat($('cSh').value);$('cBo').disabled=$('cSh').disabled=isNew;
+  if(!isNew&&!(sh>=0&&sh<=100)){$('cout').innerHTML='<p class="sub">Enter a rent-stabilized share between 0 and 100.</p>';$('cnote').textContent='';return;}
+  if(!(v>0)||!(b>0)){$('cout').innerHTML='<p class="sub">Enter the appraised value and the loan balance as dollar amounts, such as 10,000,000 or 10m.</p>';$('cnote').textContent='';return;}
+  sh=sh/100;
+  const ix=yr=>isNew?IDX['Built 1974 or later, citywide'][yr]:Math.exp((1-sh)*Math.log(IDX[bo+', pre-1974, market-rate'][yr])+sh*Math.log(IDX[bo+', pre-1974, fully stabilized'][yr]));
+  const i0=ix(y),i1=ix(CUR),r=i1/i0,val=v*r,rep=b/v,ltv=b/val;
+  $('cout').innerHTML='<div class="tiles">'
+   +'<div class="tile"><b class="num">'+Math.round(i0)+' to '+Math.round(i1)+'</b><span>price index, '+y+' to '+CUR+' ('+(Math.abs(r-1)<.005?'no change':sg(r-1))+')</span></div>'
+   +'<div class="tile"><b class="num">'+fmt$(val)+'</b><span>re-marked value, from '+fmt$(v)+' appraised</span></div>'
+   +'<div class="tile"><b class="num"><span class="pill '+pill(rep)+'">'+pct(rep)+'</span></b><span>LTV on the appraisal</span></div>'
+   +'<div class="tile"><b class="num"><span class="pill '+pill(ltv)+'">'+pct(ltv)+'</span></b><span>LTV on the re-marked value</span></div></div>';
+  $('cnote').textContent='Re-marked value = '+fmt$(v)+' × ('+i1.toFixed(1)+' ÷ '+i0.toFixed(1)+'). '+(isNew?'Buildings from 1974 or later share one citywide index, so borough and stabilized share do not apply. ':'')+'This is an estimate for screening, not an appraisal. In our test on sold buildings the index missed the sale price by a median of __BIDX__%.';
+}
+(function(){let o='';for(let yr=2017;yr<=CUR;yr++)o+='<option'+(yr===2021?' selected':'')+'>'+yr+'</option>';$('cY').innerHTML=o;
+  ['cAge','cBo','cY'].forEach(i=>$(i).addEventListener('change',calc));['cSh','cV','cB'].forEach(i=>$(i).addEventListener('input',calc));
+  $('tocalc').addEventListener('click',e=>{e.preventDefault();$('calc').scrollIntoView();});calc();})();
 window.addEventListener('hashchange',fromHash);window.addEventListener('load',()=>{if(LOANS.length){render();fromHash();}});
 const YS=[...new Set([2017,2019,2021,2023,2025,CUR])];
 $('ih').innerHTML='<tr><th>Segment</th>'+YS.map(y=>'<th class="r">'+y+'</th>').join('')+'<th class="r">Since 2019</th></tr>';
