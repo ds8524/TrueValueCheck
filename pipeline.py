@@ -293,6 +293,20 @@ def company_names(names):
     out = sorted({n.strip() for n in names if isinstance(n, str) and ENTITY.search(n)})
     return " ; ".join(out[:3]) if out else ""
 
+# ---- 4d. Housing code violations (a condition signal, not part of the re-mark) ----
+def step_hpd():
+    """Count each listed building's housing code violations from the city housing agency (HPD): open ones by class, and those found in the last 12 months."""
+    f = D + "/hpd.csv"
+    if os.path.exists(f): print("hpd: using the saved counts"); return
+    M = mf_panel(); ids = sorted(set(M.bbl)); since = (TODAY - datetime.timedelta(days=365)).isoformat()
+    inl = lambda c: ",".join("'%s'" % i for i in c); rows = {i: dict(bbl=i, open_a=0, open_b=0, open_c=0, open_other=0, new_12m=0, ever=0) for i in ids}
+    for c in chunks(ids, 70):
+        for r in soql("wvxf-dwi5", "bbl in(%s)" % inl(c), "bbl,class,violationstatus,count(*) as n", "&$group=bbl,class,violationstatus"):
+            n = int(r["n"]); rows[r["bbl"]]["ever"] += n
+            if r.get("violationstatus") == "Open": rows[r["bbl"]]["open_" + ({"A": "a", "B": "b", "C": "c"}.get(r.get("class"), "other"))] += n
+        for r in soql("wvxf-dwi5", "bbl in(%s) and inspectiondate>'%sT00:00:00'" % (inl(c), since), "bbl,count(*) as n", "&$group=bbl"): rows[r["bbl"]]["new_12m"] += int(r["n"])
+    pd.DataFrame(list(rows.values())).to_csv(f, index=False); print("hpd: %d buildings, %d with an open violation" % (len(rows), sum(1 for r in rows.values() if r["open_a"] + r["open_b"] + r["open_c"] + r["open_other"])))
+
 def step_owners():
     """For each current apartment loan, find the owner on the latest recorded deed and the borrower on the mortgage recorded at origination."""
     M = mf_panel(); c = M[M.cur].sort_values("fin_end", ascending=False).drop_duplicates(["bbl","orig_date"])[["bbl","orig_date","name"]]
@@ -357,6 +371,9 @@ def step_app():
         try: l["la"], l["lo"] = round(float(xy.at[l["id"], "latitude"]), 5), round(float(xy.at[l["id"], "longitude"]), 5)
         except (KeyError, ValueError, TypeError): l["la"] = l["lo"] = None
         if l["la"] != l["la"] or l["lo"] != l["lo"]: l["la"] = l["lo"] = None
+    hp = pd.read_csv(D + "/hpd.csv", dtype=str).set_index("bbl").to_dict("index") if os.path.exists(D + "/hpd.csv") else {}   # open violations, class C, new in 12 months
+    for l in loans:
+        h = hp.get(l["id"]); l["ho"], l["hc"], l["hn"] = (int(h["open_a"]) + int(h["open_b"]) + int(h["open_c"]) + int(h["open_other"]), int(h["open_c"]), int(h["new_12m"])) if h else (None, None, None)
     own = {}
     if os.path.exists(D + "/owners.csv"):
         own = pd.read_csv(D + "/owners.csv", dtype=str).fillna("").drop_duplicates("bbl").set_index("bbl").to_dict("index")
@@ -429,12 +446,12 @@ def refresh():
     import shutil
     if "@" not in CONTACT: sys.exit('A refresh contacts the SEC. Set your contact first, for example:  export SEC_CONTACT="Your Name you@school.edu"')
     if os.path.exists(D + "/summary.json"): shutil.copy(D + "/summary.json", D + "/summary_prev.json")
-    for f in ("trusts.json", "acris_deeds.csv", "acris_bbls_done.txt"):                       # forces a new trust list and a full re-read of deeds
+    for f in ("trusts.json", "acris_deeds.csv", "acris_bbls_done.txt", "hpd.csv"):                       # forces a new trust list and a full re-read of deeds
         if os.path.exists(D + "/" + f): os.remove(D + "/" + f)
     for name, fn in STEPS.items(): print("--", name); fn()
     if compare() and os.environ.get("TVC_STRICT"): sys.exit("Stopped: a headline count moved more than 15%. Nothing was published.")   # the scheduled run sets TVC_STRICT
 
-STEPS = dict(trusts=step_trusts, edgar=step_edgar, panel=step_panel, city=step_city, index=step_index, screen=step_screen, owners=step_owners, app=step_app)
+STEPS = dict(trusts=step_trusts, edgar=step_edgar, panel=step_panel, city=step_city, index=step_index, screen=step_screen, hpd=step_hpd, owners=step_owners, app=step_app)
 if __name__ == "__main__":
     os.makedirs(D, exist_ok=True); arg = sys.argv[1] if len(sys.argv) > 1 else "all"
     if arg == "refresh": refresh(); sys.exit()

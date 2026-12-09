@@ -103,6 +103,11 @@ The index is price per unit from city sales, held constant for neighborhood, bui
 For buildings from before 1974 it moves with the share of units that are rent-stabilized, by borough. Newer buildings share one citywide index.
 LTV is shown only for single-property whole loans, because a filing shows only one trust's piece of a split loan.
 
+## Housing violations
+`python pipeline.py hpd` counts each building's housing code violations from the city housing agency's public records (NYC Open Data, dataset `wvxf-dwi5`): open ones by class, and those found in the last 12 months. The counts are saved in `data/hpd.csv`, shown on each loan and in the download, and refreshed by the monthly run. They are a condition signal only and do not enter the re-mark. A violation stays open until the owner certifies the repair, so some open items are already fixed.
+
+We also checked the city's own "market value" for each building (Department of Finance, dataset `8y4t-faws`) as a possible second opinion on value, and left it out. For these buildings it runs at about a quarter of the appraised value, and its change since the appraisal year has almost no relation to the change in sale prices (correlation 0.06 across 206 loans appraised since 2021). It is a figure made for tax bills, not a price.
+
 ## Automatic monthly refresh
 `.github/workflows/refresh.yml` runs `python pipeline.py refresh` on the 3rd of every month and publishes the result to the site. It can also be started by hand from the repository's Actions tab ("Monthly data refresh", then "Run workflow"). A full run takes about 15 minutes.
 

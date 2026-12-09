@@ -340,6 +340,13 @@ body{background:var(--page)}
   <div class="btnrow"><button class="more" id="more" type="button">Show more loans</button><button class="more" id="csv" type="button">Download this list (CSV)</button></div>
 </section>
 
+<section class="panel" aria-label="Housing violations">
+  <h2>A second signal: housing violations</h2>
+  <p class="sub" style="margin-bottom:12px">Open housing code violations on each building, from the city housing agency (HPD). They are not part of the re-mark. They are an independent sign of a building under strain.</p>
+  <div class="tiles" id="hpdt"></div>
+  <p class="hint" id="hpdn" style="margin-top:12px"></p>
+</section>
+
 <section class="panel" aria-label="Re-mark your own loan" id="calc">
   <h2>Re-mark your own loan</h2>
   <p class="sub">Type in any apartment building loan in the Bronx, Brooklyn, Manhattan or Queens. It uses the same price index and formula as the list above. The numbers shown at the start are an example.</p>
@@ -494,8 +501,8 @@ function fromHash(){const m=location.hash.match(/^#loan-(\d+)$/);
   if(!document.querySelector('#list .row.open')){$('seg').value='All groups';$('mat').value='0';$('lsize').value='0-1e12';$('usize').value='0-1e9';$('q').value='';openLoan(m[1]);}
 }
 function csv(){const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';
-  const head=['Name','Address','Zip','Borough','Building group','Units','Rent-stabilized units','Year built','Loan balance','Appraised value','Appraisal date','Reported LTV','Re-marked value','Re-marked LTV','Loan matures','Owner of record','Borrower','Lender','Trust','Tax lot (BBL)'];
-  const body=ROWS.map(r=>{const l=r.l;return [l.n,l.a,l.z,l.bo,l.cl,l.u,l.su,l.yb,l.b,l.v,l.vd,r.rep.toFixed(3),Math.round(r.val),r.ltv.toFixed(3),l.m,l.on,l.br,l.le,l.tr,l.id].map(q).join(',');});
+  const head=['Name','Address','Zip','Borough','Building group','Units','Rent-stabilized units','Year built','Loan balance','Appraised value','Appraisal date','Reported LTV','Re-marked value','Re-marked LTV','Loan matures','Owner of record','Borrower','Lender','Trust','Tax lot (BBL)','Open housing violations','Open class C violations','Violations found in last 12 months'];
+  const body=ROWS.map(r=>{const l=r.l;return [l.n,l.a,l.z,l.bo,l.cl,l.u,l.su,l.yb,l.b,l.v,l.vd,r.rep.toFixed(3),Math.round(r.val),r.ltv.toFixed(3),l.m,l.on,l.br,l.le,l.tr,l.id,l.ho,l.hc,l.hn].map(q).join(',');});
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([[head.map(q).join(','),...body].join('\n')],{type:'text/csv'}));a.download='true-value-check-loans.csv';document.body.appendChild(a);a.click();a.remove();}
 function render(){
   const t=$('seg').value,q=$('q').value.trim().toLowerCase(),win=+$('mat').value,rate=+$('rate').value;
@@ -514,6 +521,7 @@ function render(){
    +'<dt>Address</dt><dd>'+esc(l.a)+', '+l.z+'</dd>'
    +'<dt>Built, units</dt><dd>'+l.yb+', '+l.u+' units</dd>'
    +'<dt>Rent-stabilized units</dt><dd>'+l.su+' of '+l.u+'</dd>'
+   +(l.ho!=null?'<dt>Open housing violations</dt><dd>'+l.ho+(l.ho?' ('+(l.ho/l.u).toFixed(2)+' per unit), '+l.hc+' immediately hazardous':'')+'<br><span class="src">city housing agency (HPD) records · '+l.hn+' found in the last 12 months</span></dd>':'')
    +'<dt>Loan balance</dt><dd>'+fmt$(l.b)+'</dd>'
    +'<dt>Latest appraised value</dt><dd>'+fmt$(l.v)+'</dd>'
    +'<dt>Market change, '+y+' to '+CUR+'</dt><dd>'+sg(l.r-1)+'</dd>'
@@ -532,6 +540,7 @@ function render(){
    +'<li><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(l.a+', '+l.bo+', NY '+l.z)+'">See the building on Google Maps</a></li>'
    +'<li><a href="https://a836-acris.nyc.gov/bblsearch/bblsearch.asp?borough='+l.id[0]+'&block='+(+l.id.slice(1,6))+'&lot='+(+l.id.slice(6))+'">Pull its deeds and mortgages on ACRIS</a> to confirm the owner and the lender</li>'
    +'<li><a href="https://apps.dos.ny.gov/publicInquiry/">Look up the owner company with the New York Department of State</a> for its filing address and agent</li>'
+   +'<li><a href="https://hpdonline.nyc.gov/hpdonline/">Look up the building on HPD Online</a> to read each housing violation</li>'
    +'<li><a href="https://www.propertyshark.com/">Search PropertyShark</a> for ownership contacts (needs an account)</li>'
    +'<li><a href="#loan-'+l.id+'">Link to this loan</a>: copy it to send someone straight here</li>'
    +'</ul></div></div>';}).join(''):'<p class="sub">No loans match. Clear the search or widen the filters.</p>';
@@ -573,6 +582,12 @@ $('ex').innerHTML=EXCL.map(x=>'<div class="row" style="padding:12px 14px"><span 
 $('lg').innerHTML=SCORED.length?'<thead><tr><th>Building</th><th>Logged</th><th>Sold</th><th class="r">Estimate</th><th class="r">Sale price</th><th class="r">Miss</th></tr></thead><tbody>'+SCORED.map(x=>'<tr><td>'+esc(x.nm)+'</td><td class="num">'+x.ld+'</td><td class="num">'+x.sd+'</td><td class="r num">'+fmt$(x.est)+'</td><td class="r num">'+fmt$(x.sale)+'</td><td class="r num">'+(x.v==='market'?sg(x.miss):'awaiting sale screen')+'</td></tr>').join('')+'</tbody>':'<tbody><tr><td style="white-space:normal;color:var(--muted)">No logged building has sold yet. Sales will appear here as deeds are recorded.</td></tr></tbody>';
 fetch('loans.json').then(r=>r.json()).then(d=>{LOANS=d;
   $('seg').innerHTML=['All groups',...[...new Set(d.map(l=>l.cl))].sort()].map(t=>'<option>'+esc(t)+'</option>').join('');
+  (function(){const H=d.filter(l=>l.ho!=null);if(!H.length)return;const med=a=>{a=a.slice().sort((x,y)=>x-y);const n=a.length;return n?(n%2?a[(n-1)/2]:(a[n/2-1]+a[n/2])/2):0;};
+    const lt=l=>l.b/(l.v*l.r),F=H.filter(l=>lt(l)>=.8),N=H.filter(l=>lt(l)<.8),pu=G=>med(G.map(l=>l.ho/l.u)),hz=G=>G.filter(l=>l.hc>0).length/Math.max(1,G.length);
+    $('hpdt').innerHTML='<div class="tile"><b class="num">'+pu(F).toFixed(2)+'</b><span>open violations per unit, median, on the '+F.length+' loans at 80%+ LTV re-marked</span></div>'
+     +'<div class="tile"><b class="num">'+pu(N).toFixed(2)+'</b><span>open violations per unit, median, on the other '+N.length+' loans</span></div>'
+     +'<div class="tile"><b class="num">'+pct(hz(F))+' vs '+pct(hz(N))+'</b><span>share with an open immediately hazardous (class C) violation</span></div>';
+    $('hpdn').textContent='Counts are per building, as recorded by HPD when this page was last refreshed. A violation stays open until the owner certifies the repair, so some open items are already fixed. Each loan in the list shows its own count.';})();
   render();fromHash();}).catch(()=>{$('list').innerHTML='<p class="sub">The loan data did not load. Reload the page to try again.</p>';});
 })();</script>
 </body>
