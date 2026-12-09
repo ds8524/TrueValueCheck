@@ -140,6 +140,14 @@ body{background:var(--page)}
 #tool .row.open .detail{display:block}
 #tool .src{font-size:.8rem;color:var(--muted)}
 #tool .src a{color:var(--accent)}
+#tool .acts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+#tool .acts .more{display:inline-block;text-decoration:none;font-size:.92rem;padding:8px 10px}
+#sheet{display:none}
+@media print{html,body{margin:0!important;padding:0!important;background:#fff!important}body>*:not(#sheet){display:none!important}
+ #sheet{display:block;font-family:Georgia,"Times New Roman",serif;color:#000;background:#fff;font-size:10.5pt;line-height:1.38;max-width:17cm;margin:0 auto}
+ #sheet h1{font-size:19pt;margin:0 0 2pt}#sheet .k{font-family:Arial,sans-serif;font-size:8.5pt;letter-spacing:1.5px;text-transform:uppercase;color:#444;margin-bottom:10pt}
+ #sheet table{border-collapse:collapse;width:100%;margin:10pt 0;font-family:Arial,sans-serif;font-size:10pt}#sheet td{border-bottom:1px solid #bbb;padding:3pt 2pt;vertical-align:top}#sheet td:last-child{text-align:right;font-weight:bold}
+ #sheet p{margin:0 0 6pt}#sheet .f{font-family:Arial,sans-serif;font-size:8.5pt;color:#444;margin-top:10pt;border-top:1px solid #000;padding-top:6pt}}
 #tool dd{max-width:62%}
 #tool .next-h{font-weight:600;font-size:.92rem;margin-top:14px}
 #tool .next{margin:6px 0 0;padding-left:18px;font-size:.92rem;max-width:none}
@@ -463,7 +471,7 @@ let LOANS=[],shown=5,openKey=null,ROWS=[],MAP=null,DOTS=null,fitKey='';
 const $=id=>document.getElementById(id);
 const doc=id=>'<a href="https://a836-acris.nyc.gov/DS/DocumentSearch/DocumentDetail?doc_id='+id+'">document '+id+'</a>';
 function pill(x){return x>=1?'p-crit':x>=.8?'p-warn':'p-ok';}
-const TODAY='2026-12';
+const TODAY='2026-12';const MISS=10/100;
 const mdiff=m=>{if(!m)return null;const[a,b]=m.split('-').map(Number),[c,d]=TODAY.split('-').map(Number);return (a-c)*12+(b-d);};
 function refi(l,val,rate){
   const i=rate/1200,k=12*i/(1-Math.pow(1+i,-360));
@@ -501,8 +509,8 @@ function fromHash(){const m=location.hash.match(/^#loan-(\d+)$/);
   if(!document.querySelector('#list .row.open')){$('seg').value='All groups';$('mat').value='0';$('lsize').value='0-1e12';$('usize').value='0-1e9';$('q').value='';openLoan(m[1]);}
 }
 function csv(){const q=v=>'"'+String(v==null?'':v).replace(/"/g,'""')+'"';
-  const head=['Name','Address','Zip','Borough','Building group','Units','Rent-stabilized units','Year built','Loan balance','Appraised value','Appraisal date','Reported LTV','Re-marked value','Re-marked LTV','Loan matures','Owner of record','Borrower','Lender','Trust','Tax lot (BBL)','Open housing violations','Open class C violations','Violations found in last 12 months'];
-  const body=ROWS.map(r=>{const l=r.l;return [l.n,l.a,l.z,l.bo,l.cl,l.u,l.su,l.yb,l.b,l.v,l.vd,r.rep.toFixed(3),Math.round(r.val),r.ltv.toFixed(3),l.m,l.on,l.br,l.le,l.tr,l.id,l.ho,l.hc,l.hn].map(q).join(',');});
+  const head=['Name','Address','Zip','Borough','Building group','Units','Rent-stabilized units','Year built','Loan balance','Appraised value','Appraisal date','Reported LTV','Re-marked value','Re-marked LTV','Loan matures','Owner of record','Borrower','Lender','Trust','Tax lot (BBL)','Open housing violations','Open class C violations','Violations found in last 12 months','Re-marked LTV, low','Re-marked LTV, high','Cap rate at appraisal','Cap rate at re-mark'];
+  const body=ROWS.map(r=>{const l=r.l;return [l.n,l.a,l.z,l.bo,l.cl,l.u,l.su,l.yb,l.b,l.v,l.vd,r.rep.toFixed(3),Math.round(r.val),r.ltv.toFixed(3),l.m,l.on,l.br,l.le,l.tr,l.id,l.ho,l.hc,l.hn,(r.ltv/(1+MISS)).toFixed(3),(r.ltv/(1-MISS)).toFixed(3),l.ns?(l.ns/l.v).toFixed(4):'',l.na?(l.na/r.val).toFixed(4):''].map(q).join(',');});
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([[head.map(q).join(','),...body].join('\n')],{type:'text/csv'}));a.download='true-value-check-loans.csv';document.body.appendChild(a);a.click();a.remove();}
 function render(){
   const t=$('seg').value,q=$('q').value.trim().toLowerCase(),win=+$('mat').value,rate=+$('rate').value;
@@ -517,7 +525,7 @@ function render(){
   $('list').innerHTML=rows.length?rows.slice(0,shown).map(r=>{const l=r.l,y=Math.min(Math.max(l.vy,2017),CUR);return '<div class="row'+(r.k===openKey?' open':'')+'"><button type="button" data-k="'+esc(r.k)+'" aria-expanded="'+(r.k===openKey)+'">'
    +'<span><span class="nm">'+esc(l.n)+'</span><br><span class="sub">'+esc(l.bo)+' · '+esc(l.cl.toLowerCase())+' · appraised '+l.vd+' ('+l.age+' yrs ago)'+when(r)+'</span></span>'
    +'<span class="ltv num"><span class="sub">'+pct(r.rep)+' reported</span><br><span class="pill '+pill(r.ltv)+'">'+pct(r.ltv)+' re-marked</span></span></button>'
-   +'<div class="detail">'+(l.la?'<p style="margin:0 0 12px"><a class="more" style="display:inline-block;text-decoration:none" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+l.la+','+l.lo+'" target="_blank" rel="noopener">See this building in Street View</a></p>':'')+'<dl class="num">'
+   +'<div class="detail"><p class="acts">'+(l.la?'<a class="more" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+l.la+','+l.lo+'" target="_blank" rel="noopener">See this building in Street View</a>':'')+'<button type="button" class="more" data-s="print">Print a one-page summary</button><button type="button" class="more" data-s="copy">Copy the summary as text</button></p><dl class="num">'
    +'<dt>Address</dt><dd>'+esc(l.a)+', '+l.z+'</dd>'
    +'<dt>Built, units</dt><dd>'+l.yb+', '+l.u+' units</dd>'
    +'<dt>Rent-stabilized units</dt><dd>'+l.su+' of '+l.u+'</dd>'
@@ -525,8 +533,10 @@ function render(){
    +'<dt>Loan balance</dt><dd>'+fmt$(l.b)+'</dd>'
    +'<dt>Latest appraised value</dt><dd>'+fmt$(l.v)+'</dd>'
    +'<dt>Market change, '+y+' to '+CUR+'</dt><dd>'+sg(l.r-1)+'</dd>'
-   +'<dt>Re-marked value</dt><dd>'+fmt$(r.val)+'</dd>'
-   +(l.ns&&l.na?'<dt>NOI, underwriting to now</dt><dd>'+fmt$(l.ns)+' to '+fmt$(l.na)+' ('+sg(l.na/l.ns-1)+')</dd>':'')
+   +'<dt>Re-marked value</dt><dd>'+fmt$(r.val)+'<br><span class="src">likely range '+fmt$(r.val*(1-MISS))+' to '+fmt$(r.val*(1+MISS))+'</span></dd>'
+   +'<dt>Re-marked LTV</dt><dd>'+pct(r.ltv)+'<br><span class="src">likely range '+pct(r.ltv/(1+MISS))+' to '+pct(r.ltv/(1-MISS))+' · in our test, half of the buildings sold within '+pct(MISS)+' of the estimate</span></dd>'
+   +(l.ns&&l.na?'<dt>NOI, underwriting to now</dt><dd>'+fmt$(l.ns)+' to '+fmt$(l.na)+' ('+sg(l.na/l.ns-1)+')</dd>'
+     +'<dt>Implied cap rate</dt><dd>'+pct(l.ns/l.v,1)+' at the appraisal, '+pct(l.na/r.val,1)+' at the re-mark<br><span class="src">underwritten NOI ÷ appraised value, then current NOI ÷ re-marked value</span></dd>':'')
    +'<dt>Loan matures</dt><dd>'+(l.m||'not reported')+'</dd>'
    +'<dt>New loan at '+rate.toFixed(2)+'%</dt><dd>'+fmt$(r.rf.loan)+', limited by '+r.rf.lim+'</dd>'
    +'<dt>Refinance gap</dt><dd>'+(r.rf.gap>0?fmt$(r.rf.gap):'none')+'</dd>'
@@ -553,6 +563,25 @@ $('q').addEventListener('input',()=>{shown=5;render();});
 $('rate').addEventListener('input',render);
 $('more').addEventListener('click',()=>{shown=1e9;render();});
 $('csv').addEventListener('click',csv);
+function summary(r){const l=r.l,rate=+$('rate').value,y=Math.min(Math.max(l.vy,2017),CUR),lo=r.val*(1-MISS),hi=r.val*(1+MISS);
+  const facts=[['Loan balance',fmt$(l.b)],['Appraised value, '+l.vd,fmt$(l.v)],['LTV as reported',pct(r.rep)],['Market change, '+y+' to '+CUR,sg(l.r-1)],['Re-marked value',fmt$(r.val)+' (likely '+fmt$(lo)+' to '+fmt$(hi)+')'],['Re-marked LTV',pct(r.ltv)+' (likely '+pct(r.ltv/(1+MISS))+' to '+pct(r.ltv/(1-MISS))+')']];
+  if(l.ns&&l.na){facts.push(['NOI, underwriting to now',fmt$(l.ns)+' to '+fmt$(l.na)+' ('+sg(l.na/l.ns-1)+')']);facts.push(['Implied cap rate',pct(l.ns/l.v,1)+' at the appraisal, '+pct(l.na/r.val,1)+' at the re-mark']);}
+  facts.push(['Loan matures',l.m||'not reported']);facts.push(['New loan at '+rate.toFixed(2)+'%',fmt$(r.rf.loan)]);facts.push(['Refinance gap',r.rf.gap>0?fmt$(r.rf.gap):'none']);
+  if(l.ho!=null)facts.push(['Open housing violations',l.ho+(l.ho?', '+l.hc+' immediately hazardous':'')]);
+  const p=[];
+  p.push(l.n+' is a '+l.u+'-unit apartment building at '+l.a+', '+l.bo+', built in '+l.yb+'. '+l.su+' of its '+l.u+' units are rent-stabilized. It backs a '+fmt$(l.b)+' loan held in '+l.tr+(l.m?', maturing '+l.m:'')+'.');
+  p.push('The filings report an LTV of '+pct(r.rep)+', measured against a '+fmt$(l.v)+' appraisal from '+l.vd+'. Since '+y+', sale prices for buildings of this kind have moved '+sg(l.r-1)+'. Re-marked, the building is worth about '+fmt$(r.val)+', which puts the loan at '+pct(r.ltv)+' LTV. The likely range is '+pct(r.ltv/(1+MISS))+' to '+pct(r.ltv/(1-MISS))+'.');
+  if(l.ns&&l.na)p.push('Net operating income has gone from '+fmt$(l.ns)+' at underwriting to '+fmt$(l.na)+' now ('+sg(l.na/l.ns-1)+'). That implies a cap rate of '+pct(l.ns/l.v,1)+' at the appraisal and '+pct(l.na/r.val,1)+' at the re-marked value.');
+  p.push(r.rf.gap>0?'At a '+rate.toFixed(2)+'% rate, a new loan would be about '+fmt$(r.rf.loan)+', which leaves the current balance '+fmt$(r.rf.gap)+' short of a refinance.':'At a '+rate.toFixed(2)+'% rate, a new loan of about '+fmt$(r.rf.loan)+' would cover the current balance.');
+  if(l.ho!=null)p.push('City housing records show '+l.ho+' open violations on the building'+(l.ho?', '+l.hc+' of them immediately hazardous, and ':', and ')+l.hn+' found in the last 12 months.');
+  if(l.on||l.br)p.push((l.on?'Owner of record: '+l.on+'. ':'')+(l.br?'Borrower on the recorded mortgage: '+l.br+'. ':'')+(l.le?'Lender on that mortgage: '+l.le+'.':''));
+  const foot='A screening estimate from public records, not an appraisal. Figures as of '+TODAY+'. Source: https://ds8524.github.io/TrueValueCheck/#loan-'+l.id;
+  return {l,facts,p,foot};}
+$('list').addEventListener('click',e=>{const b=e.target.closest('button[data-s]');if(!b)return;const r=ROWS.find(x=>x.k===openKey);if(!r)return;const S=summary(r);
+  if(b.dataset.s==='print'){let sh=document.getElementById('sheet');if(!sh){sh=document.createElement('div');sh.id='sheet';document.body.appendChild(sh);}
+    sh.innerHTML='<div class="k">True Value Check · loan summary</div><h1>'+esc(S.l.n)+'</h1><p>'+esc(S.l.a)+', '+esc(S.l.bo)+', NY '+S.l.z+'</p><table>'+S.facts.map(f=>'<tr><td>'+esc(f[0])+'</td><td>'+esc(f[1])+'</td></tr>').join('')+'</table>'+S.p.map(t=>'<p>'+esc(t)+'</p>').join('')+'<p class="f">'+esc(S.foot)+'</p>';window.print();}
+  else{const txt=[S.l.n+' ('+S.l.a+', '+S.l.bo+')','',...S.p,'',...S.facts.map(f=>f[0]+': '+f[1]),'',S.foot].join('\n');const done=()=>{const o=b.textContent;b.textContent='Copied';setTimeout(()=>{b.textContent=o;},1500);};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(done,()=>{window.prompt('Copy the summary:',txt);});else window.prompt('Copy the summary:',txt);}});
 function money(t){t=String(t).trim().toLowerCase().replace(/[$,\s]/g,'');const m=t.match(/^(\d*\.?\d+)(k|m|mm|b)?$/);if(!m)return NaN;return parseFloat(m[1])*({k:1e3,m:1e6,mm:1e6,b:1e9}[m[2]]||1);}
 function calc(){
   const isNew=$('cAge').value==='new',bo=$('cBo').value,y=$('cY').value,v=money($('cV').value),b=money($('cB').value);
@@ -566,7 +595,7 @@ function calc(){
    +'<div class="tile"><b class="num">'+Math.round(i0)+' to '+Math.round(i1)+'</b><span>price index, '+y+' to '+CUR+' ('+(Math.abs(r-1)<.005?'no change':sg(r-1))+')</span></div>'
    +'<div class="tile"><b class="num">'+fmt$(val)+'</b><span>re-marked value, from '+fmt$(v)+' appraised</span></div>'
    +'<div class="tile"><b class="num"><span class="pill '+pill(rep)+'">'+pct(rep)+'</span></b><span>LTV on the appraisal</span></div>'
-   +'<div class="tile"><b class="num"><span class="pill '+pill(ltv)+'">'+pct(ltv)+'</span></b><span>LTV on the re-marked value</span></div></div>';
+   +'<div class="tile"><b class="num"><span class="pill '+pill(ltv)+'">'+pct(ltv)+'</span></b><span>LTV on the re-marked value, likely range '+pct(ltv/(1+MISS))+' to '+pct(ltv/(1-MISS))+'</span></div></div>';
   $('cnote').textContent='Re-marked value = '+fmt$(v)+' × ('+i1.toFixed(1)+' ÷ '+i0.toFixed(1)+'). '+(isNew?'Buildings from 1974 or later share one citywide index, so borough and stabilized share do not apply. ':'')+'This is an estimate for screening, not an appraisal. In our test on sold buildings the index missed the sale price by a median of 10%.';
 }
 (function(){let o='';for(let yr=2017;yr<=CUR;yr++)o+='<option'+(yr===2021?' selected':'')+'>'+yr+'</option>';$('cY').innerHTML=o;

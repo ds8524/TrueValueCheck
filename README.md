@@ -103,6 +103,9 @@ The index is price per unit from city sales, held constant for neighborhood, bui
 For buildings from before 1974 it moves with the share of units that are rent-stabilized, by borough. Newer buildings share one citywide index.
 LTV is shown only for single-property whole loans, because a filing shows only one trust's piece of a split loan.
 
+## Ranges, cap rates and the loan summary
+Every re-mark is shown with a likely range. The range is the estimate plus or minus the median miss from the test on sold buildings (10% today), so half of the tested buildings sold inside it. Each loan that reports income also shows an implied cap rate twice: underwritten NOI over the appraised value, and current NOI over the re-marked value. Each open loan has two buttons, one that prints a one-page summary and one that copies the same summary as text. The summary is filled in from the loan's own figures; no AI model writes it.
+
 ## Housing violations
 `python pipeline.py hpd` counts each building's housing code violations from the city housing agency's public records (NYC Open Data, dataset `wvxf-dwi5`): open ones by class, and those found in the last 12 months. The counts are saved in `data/hpd.csv`, shown on each loan and in the download, and refreshed by the monthly run. They are a condition signal only and do not enter the re-mark. A violation stays open until the owner certifies the repair, so some open items are already fixed.
 
