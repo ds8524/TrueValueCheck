@@ -161,10 +161,42 @@ body{background:var(--page)}
 #tool dl{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin:12px 0 0;font-size:.92rem}
 #tool dt{color:var(--muted)}
 #tool dd{margin:0;text-align:right}
-#tool #map{height:340px;border:1px solid var(--line);border-radius:8px;background:var(--surface);z-index:0}
-#tool .mapkey{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:.85rem;color:var(--muted)}
+#tool .mapbox{background:#0e1a1d;border-radius:14px;overflow:hidden;color:#e9f1f2}
+#tool .maptop{padding:16px 16px 12px}
+#tool .mapbox h2{color:#e9f1f2;margin:0 0 10px}
+#tool .mscore{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+#tool .mscore b{font-family:var(--display);font-weight:800;font-size:3rem;line-height:1;color:#ff6b5e}
+#tool .mscore b.calm{color:#6fd39a}
+#tool .mscore span{font-size:.9rem;color:#a8bcc0;max-width:16em}
+#tool .mctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#tool .mseg{display:inline-flex;border:1px solid #2f4a50;border-radius:999px;overflow:hidden}
+#tool .mseg button{font:inherit;font-weight:600;font-size:.9rem;border:0;background:none;padding:9px 15px;color:#a8bcc0;cursor:pointer}
+#tool .mseg button[aria-pressed=true]{background:#5fcdc0;color:#0e1a1d}
+#tool .mseg button:focus-visible,#tool .mchk input:focus-visible{outline:2px solid #fff;outline-offset:-3px}
+#tool label.mchk{display:inline-flex;gap:6px;align-items:center;margin:0;font-size:.9rem;font-weight:600;color:#a8bcc0}
+#tool #map,#tool #map3d{height:430px;background:#0e1a1d;z-index:0}
+@media(min-width:620px){#tool #map,#tool #map3d{height:500px}}
+#tool #map[hidden],#tool #map3d[hidden]{display:none}
+#tool .leaflet-container{font:inherit;background:#0e1a1d}
+#tool #map .leaflet-tile-pane{filter:invert(1) grayscale(1) brightness(.62) contrast(1.25);opacity:.75}
+#tool #map .leaflet-control-attribution{background:rgba(14,26,29,.8);color:#8aa0a5}#tool #map .leaflet-control-attribution a{color:#8aa0a5}
+#tool #map .leaflet-bar a{background:#16282c;color:#e9f1f2;border-color:#2f4a50}
+#tool .mtag{background:rgba(14,26,29,.82);border:1px solid #2f4a50;color:#e9f1f2;border-radius:8px;padding:3px 8px;font-size:.78rem;font-weight:600;white-space:nowrap;box-shadow:none;pointer-events:none}
+#tool .mtag b{color:#ff8b80;font-family:var(--display)}
+#tool .mtag:before{display:none}
+#tool .mapkey{display:flex;flex-wrap:wrap;gap:6px 16px;padding:12px 16px 4px;font-size:.85rem;color:#a8bcc0}
 #tool .mapkey i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
-#tool .leaflet-container{font:inherit}
+#tool .mapkey b{color:#fff}
+#tool .mnote{padding:0 16px 16px;margin:6px 0 0;font-size:.8rem;color:#8aa0a5;max-width:none}
+#tool .mcard{color:#16262b;font-family:var(--body);font-size:.85rem;line-height:1.4;min-width:200px}
+#tool .mcard b.n{font-family:var(--display);font-size:1rem;display:block;margin-bottom:2px}
+#tool .mcard .m{color:#5d6f75;font-size:.8rem;margin-bottom:8px}
+#tool .mcard table{border-collapse:collapse;width:100%}#tool .mcard td{padding:2px 0;border:0}#tool .mcard td:last-child{text-align:right;font-weight:600}
+#tool .mcard button{display:block;width:100%;margin-top:10px;font:inherit;font-weight:600;font-size:.9rem;background:#0c6b6f;color:#fff;border:0;border-radius:6px;padding:8px;cursor:pointer}
+#tool .maplibregl-popup-content{padding:12px 14px;border-radius:10px}
+@keyframes mpulse{0%{stroke-opacity:.55;stroke-width:2}100%{stroke-opacity:0;stroke-width:16}}
+#tool #map path.hot{animation:mpulse 1.8s ease-out infinite}
+@media (prefers-reduced-motion: reduce){#tool #map path.hot{animation:none}}
 #tool .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 #tool .more{font:inherit;font-weight:600;color:var(--accent);background:none;border:1px solid var(--line);border-radius:6px;padding:10px;cursor:pointer}
 #tool .tablewrap{overflow-x:auto}
@@ -335,10 +367,21 @@ body{background:var(--page)}
 </section>
 
 <section aria-label="Map">
-  <h2>Where the loans are</h2>
-  <p class="sub" style="margin-bottom:12px">One dot per building, colored by re-marked LTV. The map follows the filters above. Tap a dot to open that loan in the list below.</p>
-  <div id="map" role="application" aria-label="Map of the loans in the list. Every loan on the map is also in the list below."></div>
-  <div class="mapkey"><span><i style="background:#2f6f45"></i>Under 80% LTV</span><span><i style="background:#c77700"></i>80% to 100%</span><span><i style="background:#b02a2a"></i>Above 100%</span><span id="mapn"></span></div>
+  <div class="mapbox" id="mapbox">
+    <div class="maptop">
+      <h2>Where the risk is</h2>
+      <div class="mscore"><b class="num" id="mbig"></b><span id="mbigt"></span></div>
+      <div class="mctl">
+        <div class="mseg" role="group" aria-label="Which LTV the map shows"><button type="button" id="mRep" aria-pressed="false">As reported</button><button type="button" id="mRe" aria-pressed="true">Re-marked</button></div>
+        <div class="mseg" role="group" aria-label="Map view" id="mviews"><button type="button" id="m3d" aria-pressed="false">3D</button><button type="button" id="mflat" aria-pressed="true">Flat</button></div>
+        <label class="mchk"><input type="checkbox" id="mflag"> Flagged only</label>
+      </div>
+    </div>
+    <div id="map3d" hidden role="application" aria-label="3D map of the loans. Each bar is a building and a taller bar is a higher LTV. Every loan on the map is also in the list below."></div>
+    <div id="map" role="application" aria-label="Map of the loans. Every loan on the map is also in the list below."></div>
+    <div class="mapkey" id="mapkey"></div>
+    <p class="mnote" id="mnote"></p>
+  </div>
 </section>
 
 <section aria-label="Loans">
@@ -490,20 +533,77 @@ function drawHow(rows){
    +'<div class="step"><span class="sn">STEP 4</span>Loan of '+fmt$(l.b)+' ÷ value<b class="num">'+pct(r.ltv)+' LTV</b>against '+pct(r.rep)+' as reported</div>';
 }
 function openLoan(k){openKey=k;if(ROWS.findIndex(r=>r.k===k)>=shown)shown=1e9;render();const el=document.querySelector('#list .row.open');if(el)el.scrollIntoView({block:'start'});}
-function drawMap(rows){
-  if(!window.L||!$('map'))return;
-  if(!MAP){MAP=L.map('map',{scrollWheelZoom:false}).setView([40.75,-73.93],11);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(MAP);DOTS=L.layerGroup().addTo(MAP);}
-  DOTS.clearLayers();
-  const pts=rows.filter(r=>r.l.la&&r.l.lo).sort((a,b)=>a.ltv-b.ltv);
-  pts.forEach(r=>{const open=r.k===openKey;L.circleMarker([r.l.la,r.l.lo],{radius:open?10:6,color:open?'#13201e':'#fff',weight:open?3:1,fillColor:r.ltv>=1?'#b02a2a':r.ltv>=.8?'#c77700':'#2f6f45',fillOpacity:.9})
-    .bindTooltip(esc(r.l.n)+': '+pct(r.rep)+' reported, '+pct(r.ltv)+' re-marked').on('click',()=>openLoan(r.k)).addTo(DOTS);});
-  $('mapn').textContent=pts.length+' of '+rows.length+' loans shown on the map';
+let MMODE='re',MVIEW=null,GL=null,GLok=false,glT=1,glRaf=0,POP=null,fit3='',TAGS=false;
+const MC={ok:'#3fae76',warn:'#ffb84d',crit:'#ff5a4d'},mcls=x=>x>=1?'crit':x>=.8?'warn':'ok',mval=r=>MMODE==='rep'?r.rep:r.ltv;
+const REDUCE=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+const BORO=[['Bronx',40.868,-73.845,'right'],['Manhattan',40.8,-74.005,'center'],['Brooklyn',40.655,-74.03,'left'],['Queens',40.735,-73.83,'right']];
+const boroTag=b=>{const a=IDX[b+', pre-1974, fully stabilized'];if(!a)return '';const v=Math.round(a[CUR]*100/a[2019]-100);return esc(b)+' <b>'+(v<0?'−':'+')+Math.abs(v)+'%</b>';};
+function glCan(){try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'));}catch(e){return false;}}
+function mPts(){let p=ROWS.filter(r=>r.l.la&&r.l.lo);if($('mflag').checked)p=p.filter(r=>mval(r)>=.8);return p;}
+function mBounds(p){const q=(a,f)=>{a=a.slice().sort((x,y)=>x-y);return a[Math.round(f*(a.length-1))];},la=p.map(r=>r.l.la),lo=p.map(r=>r.l.lo),t=p.length>20?.04:0;
+  let s=q(la,t),n=q(la,1-t),w=q(lo,t),e=q(lo,1-t);if(n-s<.012){s-=.006;n+=.006;}if(e-w<.016){w-=.008;e+=.008;}return [[s,w],[n,e]];}
+function mCard(r){const l=r.l;return '<div class="mcard"><b class="n">'+esc(l.n)+'</b><div class="m">'+esc(l.bo)+' · '+l.u+' units · '+fmt$(l.b)+' loan</div><table><tr><td>LTV in the filings</td><td><span class="pill '+pill(r.rep)+'">'+pct(r.rep)+'</span></td></tr><tr><td>LTV re-marked</td><td><span class="pill '+pill(r.ltv)+'">'+pct(r.ltv)+'</span></td></tr><tr><td>Appraised</td><td>'+l.vd+'</td></tr>'+(l.ho!=null?'<tr><td>Open violations</td><td>'+l.ho+'</td></tr>':'')+'</table><button type="button" data-open="'+esc(r.k)+'">Open this loan</button></div>';}
+function mHead(){const all=ROWS.filter(r=>r.l.la&&r.l.lo),c={ok:0,warn:0,crit:0};all.forEach(r=>{c[mcls(mval(r))]++;});const n=c.warn+c.crit,sq=MVIEW==='3d'?'border-radius:2px;':'';
+  $('mbig').textContent=n;$('mbig').className='num'+(MMODE==='rep'?' calm':'');
+  $('mbigt').textContent=(n===1?'loan':'loans')+' at 80% LTV or higher'+(MMODE==='rep'?', according to the filings':' once re-marked')+(all.length<LOANS.length?', among the '+all.length+' in the current filter':'');
+  $('mapkey').innerHTML=(MVIEW==='3d'?'<span>Taller bar = higher LTV</span>':'')+'<span><i style="'+sq+'background:'+MC.ok+'"></i>Under 80%: <b class="num">'+c.ok+'</b></span><span><i style="'+sq+'background:'+MC.warn+'"></i>80% to 100%: <b class="num">'+c.warn+'</b></span><span><i style="'+sq+'background:'+MC.crit+'"></i>Above 100%: <b class="num">'+c.crit+'</b></span>';
+  $('mnote').textContent='Borough tags show the price change since 2019 for fully stabilized older buildings. Tap a building for its numbers.'+(MVIEW==='3d'?' On a phone, use two fingers to move the 3D map.':'');
+  $('mRep').setAttribute('aria-pressed',MMODE==='rep');$('mRe').setAttribute('aria-pressed',MMODE==='re');$('m3d').setAttribute('aria-pressed',MVIEW==='3d');$('mflat').setAttribute('aria-pressed',MVIEW==='flat');}
+function drawFlat(){
+  if(!window.L)return;
+  if(!MAP){MAP=L.map('map',{scrollWheelZoom:false,zoomSnap:.25}).setView([40.75,-73.93],11);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(MAP);DOTS=L.layerGroup().addTo(MAP);
+    BORO.forEach(b=>{const t=boroTag(b[0]);if(t)L.tooltip({permanent:true,direction:'center',className:'mtag',interactive:false}).setLatLng([b[1],b[2]]).setContent(t).addTo(MAP);});}
+  DOTS.clearLayers();const pts=mPts().slice().sort((a,b)=>mval(a)-mval(b));
+  pts.forEach(r=>{const k=mcls(mval(r)),p=[r.l.la,r.l.lo],open=r.k===openKey;let m;
+    if(k==='ok'&&!open)m=L.circleMarker(p,{radius:3.6,stroke:false,fillColor:MC.ok,fillOpacity:.6});
+    else{if(k!=='ok')L.circleMarker(p,{radius:k==='crit'?7:6,color:MC[k],weight:2,opacity:.5,fill:false,interactive:false,className:k==='crit'?'hot':''}).addTo(DOTS);
+      m=L.circleMarker(p,{radius:open?9:k==='crit'?7:6,color:open?'#fff':'#0e1a1d',weight:open?3:1.5,fillColor:MC[k],fillOpacity:1});}
+    m.bindPopup(mCard(r),{maxWidth:260,minWidth:210}).addTo(DOTS);});
   const fk=pts.map(r=>r.k).sort().join();
-  if(fk!==fitKey&&pts.length){fitKey=fk;MAP.invalidateSize();MAP.fitBounds(L.latLngBounds(pts.map(r=>[r.l.la,r.l.lo])).pad(.08),{maxZoom:15});}
+  if(fk!==fitKey&&pts.length){fitKey=fk;MAP.invalidateSize();MAP.fitBounds(mBounds(pts),{maxZoom:15,padding:[18,18]});}
 }
+function glData(t){const half=(la,lo,m)=>{const dy=m/111320,dx=m/(111320*Math.cos(la*Math.PI/180));return [[[lo-dx,la-dy],[lo+dx,la-dy],[lo+dx,la+dy],[lo-dx,la+dy],[lo-dx,la-dy]]];};
+  return {type:'FeatureCollection',features:mPts().map(r=>{const x=r.rep+(r.ltv-r.rep)*t,k=mcls(x);return {type:'Feature',geometry:{type:'Polygon',coordinates:half(r.l.la,r.l.lo,k==='ok'?150:230)},properties:{h:Math.max(.05,x)*2600,k:k,key:r.k,o:r.k===openKey}};})};}
+function draw3d(){
+  if(!GL||!GLok)return;const src=GL.getSource('loans');if(!src)return;
+  const to=MMODE==='re'?1:0;cancelAnimationFrame(glRaf);
+  if(REDUCE||Math.abs(to-glT)<.001){glT=to;src.setData(glData(glT));}
+  else{const from=glT,t0=performance.now();(function step(now){const p=Math.min(1,(now-t0)/900),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;glT=from+(to-from)*e;src.setData(glData(glT));if(p<1)glRaf=requestAnimationFrame(step);})(t0);}
+  const pts=mPts(),fk=pts.map(r=>r.k).sort().join();
+  if(fk!==fit3&&pts.length){fit3=fk;GL.resize();const b=mBounds(pts);GL.fitBounds([[b[0][1],b[0][0]],[b[1][1],b[1][0]]],{pitch:58,bearing:-28,padding:20,duration:0,maxZoom:14.5});}
+}
+function init3d(){
+  const fail=()=>{GLok=false;$('m3d').hidden=true;setMView('flat',true);};
+  if(GL)return;if(!glCan())return fail();
+  const go=()=>{try{
+    GL=new maplibregl.Map({container:'map3d',center:[-73.925,40.755],zoom:10.15,pitch:58,bearing:-28,attributionControl:{compact:true},cooperativeGestures:true,
+      style:{version:8,sources:{osm:{type:'raster',tiles:['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],tileSize:256,attribution:'&copy; OpenStreetMap contributors'}},
+        layers:[{id:'bg',type:'background',paint:{'background-color':'#0e1a1d'}},{id:'osm',type:'raster',source:'osm',paint:{'raster-saturation':-1,'raster-brightness-max':.42,'raster-brightness-min':.02,'raster-contrast':.25,'raster-opacity':.9}}]}});
+    GL.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-left');GL.scrollZoom.disable();
+    GL.on('error',()=>{});
+    GL.on('load',()=>{GLok=true;glT=MMODE==='re'?1:0;GL.addSource('loans',{type:'geojson',data:glData(glT)});
+      GL.addLayer({id:'bars',type:'fill-extrusion',source:'loans',paint:{'fill-extrusion-height':['get','h'],'fill-extrusion-base':0,'fill-extrusion-color':['case',['get','o'],'#ffffff',['match',['get','k'],'crit',MC.crit,'warn',MC.warn,MC.ok]],'fill-extrusion-opacity':.92}});
+      BORO.forEach(b=>{const t=boroTag(b[0]);if(!t)return;const el=document.createElement('div');el.className='mtag';el.innerHTML=t;new maplibregl.Marker({element:el,anchor:b[3]}).setLngLat([b[2],b[1]]).addTo(GL);});
+      GL.on('click','bars',e=>{const f=e.features&&e.features[0];if(!f)return;const r=ROWS.find(x=>x.k===f.properties.key);if(!r)return;if(POP)POP.remove();POP=new maplibregl.Popup({maxWidth:'270px',anchor:'bottom'}).setLngLat([r.l.lo,r.l.la]).setHTML(mCard(r)).addTo(GL);GL.easeTo({center:[r.l.lo,r.l.la],offset:[0,130],duration:REDUCE?0:400});});
+      GL.on('mouseenter','bars',()=>{GL.getCanvas().style.cursor='pointer';});GL.on('mouseleave','bars',()=>{GL.getCanvas().style.cursor='';});
+      fit3='';draw3d();window.__gl=true;});
+  }catch(e){fail();}};
+  if(window.maplibregl)return go();
+  const c=document.createElement('link');c.rel='stylesheet';c.href='https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css';document.head.appendChild(c);
+  const j=document.createElement('script');j.src='https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js';j.onload=go;j.onerror=fail;document.head.appendChild(j);
+}
+function setMView(v,quiet){MVIEW=v;$('map3d').hidden=v!=='3d';$('map').hidden=v!=='flat';if(!quiet){try{localStorage.setItem('tvcMap',v);}catch(e){}}
+  if(v==='3d'){init3d();if(GL)setTimeout(()=>{GL.resize();},30);}else if(MAP)setTimeout(()=>{MAP.invalidateSize();},30);
+  mHead();if(MVIEW==='3d')draw3d();else drawFlat();}
+function drawMap(rows){
+  if(!$('map'))return;
+  if(!MVIEW){let v=null;try{v=localStorage.getItem('tvcMap');}catch(e){}if(v!=='3d'&&v!=='flat')v=glCan()?'3d':'flat';if(v==='3d'&&!glCan())v='flat';if(!glCan())$('m3d').hidden=true;setMView(v,true);return;}
+  mHead();if(MVIEW==='3d')draw3d();else drawFlat();
+}
+function mapResize(){if(MVIEW==='3d'&&GL){GL.resize();fit3='';draw3d();}else if(MAP){MAP.invalidateSize();fitKey='';drawFlat();}}
 function fromHash(){const m=location.hash.match(/^#loan-(\d+)$/);
-  if(MAP)setTimeout(()=>{MAP.invalidateSize();if(DOTS&&DOTS.getLayers().length)MAP.fitBounds(L.featureGroup(DOTS.getLayers()).getBounds().pad(.08),{maxZoom:15});},60);
+  setTimeout(mapResize,60);
   if(!m||!LOANS.length)return;
   openLoan(m[1]);
   if(!document.querySelector('#list .row.open')){$('seg').value='All groups';$('mat').value='0';$('lsize').value='0-1e12';$('usize').value='0-1e9';$('q').value='';openLoan(m[1]);}
@@ -563,6 +663,9 @@ $('q').addEventListener('input',()=>{shown=5;render();});
 $('rate').addEventListener('input',render);
 $('more').addEventListener('click',()=>{shown=1e9;render();});
 $('csv').addEventListener('click',csv);
+$('mRep').addEventListener('click',()=>{MMODE='rep';drawMap(ROWS);});$('mRe').addEventListener('click',()=>{MMODE='re';drawMap(ROWS);});
+$('m3d').addEventListener('click',()=>setMView('3d'));$('mflat').addEventListener('click',()=>setMView('flat'));$('mflag').addEventListener('change',()=>drawMap(ROWS));
+$('mapbox').addEventListener('click',e=>{const b=e.target.closest('button[data-open]');if(!b)return;if(POP){POP.remove();POP=null;}if(MAP)MAP.closePopup();openLoan(b.dataset.open);});
 function summary(r){const l=r.l,rate=+$('rate').value,y=Math.min(Math.max(l.vy,2017),CUR),lo=r.val*(1-MISS),hi=r.val*(1+MISS);
   const facts=[['Loan balance',fmt$(l.b)],['Appraised value, '+l.vd,fmt$(l.v)],['LTV as reported',pct(r.rep)],['Market change, '+y+' to '+CUR,sg(l.r-1)],['Re-marked value',fmt$(r.val)+' (likely '+fmt$(lo)+' to '+fmt$(hi)+')'],['Re-marked LTV',pct(r.ltv)+' (likely '+pct(r.ltv/(1+MISS))+' to '+pct(r.ltv/(1-MISS))+')']];
   if(l.ns&&l.na){facts.push(['NOI, underwriting to now',fmt$(l.ns)+' to '+fmt$(l.na)+' ('+sg(l.na/l.ns-1)+')']);facts.push(['Implied cap rate',pct(l.ns/l.v,1)+' at the appraisal, '+pct(l.na/r.val,1)+' at the re-mark']);}
