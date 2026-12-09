@@ -597,11 +597,11 @@ function setMView(v,quiet){MVIEW=v;$('map3d').hidden=v!=='3d';$('map').hidden=v!
   if(v==='3d'){init3d();if(GL)setTimeout(()=>{GL.resize();},30);}else if(MAP)setTimeout(()=>{MAP.invalidateSize();},30);
   mHead();if(MVIEW==='3d')draw3d();else drawFlat();}
 function drawMap(rows){
-  if(!$('map'))return;
+  if(!$('map')||!$('mapbox').offsetWidth)return;
   if(!MVIEW){let v=null;try{v=localStorage.getItem('tvcMap');}catch(e){}if(v!=='3d'&&v!=='flat')v=glCan()?'3d':'flat';if(v==='3d'&&!glCan())v='flat';if(!glCan())$('m3d').hidden=true;setMView(v,true);return;}
   mHead();if(MVIEW==='3d')draw3d();else drawFlat();
 }
-function mapResize(){if(MVIEW==='3d'&&GL){GL.resize();fit3='';draw3d();}else if(MAP){MAP.invalidateSize();fitKey='';drawFlat();}}
+function mapResize(){if(!MVIEW){drawMap(ROWS);return;}if(MVIEW==='3d'&&GL){GL.resize();requestAnimationFrame(()=>{GL.resize();fit3='';draw3d();});}else if(MAP){MAP.invalidateSize();fitKey='';drawFlat();}}
 function fromHash(){const m=location.hash.match(/^#loan-(\d+)$/);
   setTimeout(mapResize,60);
   if(!m||!LOANS.length)return;
